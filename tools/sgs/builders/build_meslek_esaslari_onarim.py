@@ -128,7 +128,8 @@ _PATCHES = {
             'E': 'Meslek mensupları muhbirlere tanınan haklardan yararlanamaz',
         },
         'D',
-        '3568 md. 43: meslek mensupları ve yanlarında çalışanlar, işleri dolayısıyla öğrendikleri bilgi ve sırları ifşa edemez, kendi yararlarına kullanamaz ve muhbirlere tanınan hak ve menfaatlerden yararlanamazlar. Ancak adli veya idari her türlü inceleme ve soruşturma bu hükmün dışındadır ve tanıklık sırrın ifşası sayılmaz. Yükümlülük iş ilişkisi bittikten sonra da sürer.',
+        "3568 md. 43: meslek mensupları ve yanlarında çalışanlar, işleri dolayısıyla öğrendikleri bilgi ve sırları ifşa edemez, muhbirlere tanınan hak ve menfaatlerden yararlanamaz; suç teşkil eden hâlleri ise yetkili mercilere duyurmak zorundadır. Adli veya idari inceleme ve soruşturma bu yasağın dışındadır; TANIKLIK sırrın ifşası sayılmaz. Etik İlkeler Yönetmeliği'ne göre gizli bilgi kişisel çıkar için de kullanılamaz (Ek md. 12) ve gizlilik, iş ilişkisi sona erdikten sonra da sürer (Ek md. 13).",
+        '3568 sayılı Kanun md. 43; Etik İlkeler Yönetmeliği Ek md. 12, 13',
     ),
     # düzey 3
     '0008': patch(
@@ -146,16 +147,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0009': patch(
-        'Bir meslek mensubu, mesleki faaliyetini yürütmek için işyeri açmadan yalnızca evinden hizmet vermeyi ve ayrıca ikinci bir ilde şube büro açmayı planlamaktadır. Buna göre büro açma yükümlülüğü bakımından aşağıdakilerden hangisi yanlıştır?',
+        'Bir meslek mensubu, mesleki faaliyetini bireysel olarak kendi bürosunda yürütmekte ve ikinci bir ilde şube büro açmayı planlamaktadır. Buna göre büro açma yükümlülüğü bakımından aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Meslek mensubu mesleki faaliyeti için büro açmakla yükümlüdür',
             'B': 'Büro yerine posta adresi bildirmek yükümlülüğü karşılamaz',
             'C': "Büro açma yükümlülüğü hem SMMM'leri hem YMM'leri bağlar",
             'D': 'Büro, belirlenen büro standartlarına uygun olmalıdır',
-            'E': 'Meslek mensubu ikinci bir ilde şube büro açabilir',
+            'E': 'Bireysel çalışan meslek mensubu ikinci bir ilde şube büro açabilir',
         },
         'E',
-        "Meslek mevzuatı uyarınca meslek mensupları mesleki faaliyetlerini sürdürebilmek için büro açmak ve büro standartlarına uymak zorundadır; posta adresi bildirimi bunun yerine geçmez. Yükümlülük SMMM'leri ve YMM'leri birlikte bağlar. Her meslek mensubu yalnızca bir büro edinebilir; şube niteliğinde ikinci büro açamaz.",
+        'Çalışma Usul ve Esasları Yönetmeliği md. 14: her meslek mensubu, faaliyetine başlamadan önce oda bilgisinde işyeri açmak zorundadır ve birden fazla bürosu olamaz. Başka ilde şube açma imkânı, o ilde koşulları taşıyan bir ortak görevlendiren MESLEK ŞİRKETLERİNE tanınmıştır; bireysel çalışanı kapsamaz. Ev-ofis ve paylaşımlı ofis kullanımının şartlarını belirleme yetkisi 14.01.2026 değişikliğiyle Birlik Yönetim Kuruluna verilmiştir.',
+        'Çalışma Usul ve Esasları Hakkında Yönetmelik md. 14',
     ),
     # düzey 2
     '0010': patch(
@@ -213,17 +215,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0014': patch(
-        'Bir yeminli mali müşavir, tasdik yetkisini kullanmayacağını belirterek bir holdingde tam zamanlı hizmet akdiyle çalışmayı ve aynı zamanda bir muhasebe bürosuna ortak olmayı planlamaktadır. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Çalışanlar listesine kayıtlı bir yeminli mali müşavir, unvanını ve tasdik yetkisini kullanmayı sürdürürken bir holdingin mesleki işlerini tam zamanlı hizmet akdiyle yürütmeyi ve bir muhasebe bürosuna ortak olmayı planlamaktadır. Buna göre aşağıdakilerden hangisi doğrudur?',
         {
             'A': 'Bağımlı çalışabilir ancak muhasebe bürosuna ortak olamaz',
-            'B': "Her iki plan da hukuka uygundur; tasdik yetkisi kullanılmadığı sürece md. 45'teki yasaklar doğmaz",
+            'B': "Her iki plan da hukuka uygundur; md. 45'teki yasaklar SMMM'lere ilişkindir",
             'C': 'Muhasebe bürosuna ortak olabilir ancak bağımlı çalışamaz',
-            'D': 'Her iki plan da hukuka aykırıdır; YMM bağımlı çalışamaz ve muhasebe bürosuna ortak olamaz',
+            'D': 'Her iki plan da hukuka aykırıdır; bu koşullarda ne hizmet akdi ne büro ortaklığı mümkündür',
             'E': 'Her iki plan da odanın izniyle hukuka uygun hâle gelir',
         },
         'D',
-        "3568 md. 45: yeminli mali müşavirler mesleklerini yalnızca BAĞIMSIZ olarak yürütür; gerçek ve tüzel kişilere tabi ve işyerlerine bağlı olarak hizmet akdiyle çalışamazlar. Aynı madde YMM'lerin muhasebe bürosu açmasını ve muhasebe bürolarına ORTAK OLMASINI da yasaklar. Her iki yasak da tasdik yetkisinin kullanılıp kullanılmamasından bağımsızdır ve oda izniyle aşılamaz.",
-        '3568 sayili SMMM ve YMM Kanunu',
+        "3568 md. 45: yeminli mali müşavirler, bu unvan ve tasdik yetkisiyle md. 2'deki işleri yürütmek amacıyla gerçek ve tüzel kişilere bağlı olarak HİZMET AKDİ ile çalışamaz; Çalışma Usul ve Esasları Yönetmeliği md. 44 bu yasağı çalışanlar listesine kayıtlı olanlar için düzenler. Muhasebe bürosu açma ve muhasebe bürolarına ORTAK OLMA yasağı ise md. 2'dedir. Ortağı olunan mesleki şirkette ve bağımsız denetim ekiplerinde çalışma hizmet akdi yasağının dışındadır; holding bu istisnaya girmez. Oda izni de yasakları kaldırmaz.",
+        '3568 sayılı Kanun md. 2, 45; Çalışma Usul ve Esasları Hakkında Yönetmelik md. 44',
     ),
     # düzey 2
     '0015': patch(
@@ -315,12 +317,13 @@ _PATCHES = {
         {
             'A': 'Kanun SMMM ve YMM mesleklerini düzenler',
             'B': 'Mevcut serbest muhasebecilerin kazanılmış hakları korunmuştur',
-            'C': 'YMM unvanı mesleğe ilk girişte doğrudan kazanılamaz',
+            'C': 'YMM olabilmek için kural olarak en az on yıl SMMM olarak çalışmış olmak gerekir',
             'D': 'Unvanlar, kanunda aranan şartlar taşınarak kazanılır',
             'E': 'Mesleğe yeni girecekler serbest muhasebeci unvanını kullanabilir',
         },
         'E',
-        "3568 md. 1: Kanun serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik mesleklerini düzenler. 5786 sayılı Kanun'la serbest muhasebeci unvanıyla mesleğe yeni giriş kapanmış, mevcut serbest muhasebecilerin kazanılmış hakları korunmuştur. YMM unvanı ilk girişte kazanılamaz; md. 9'daki çalışma süresi ve sınav şartları aranır.",
+        "3568 md. 1: Kanun serbest muhasebeci mali müşavirlik ve yeminli mali müşavirlik mesleklerini düzenler. 5786 sayılı Kanun'la serbest muhasebeci unvanıyla mesleğe yeni giriş kapanmış, mevcut serbest muhasebecilerin kazanılmış hakları korunmuştur. YMM olabilmek için en az on yıl SMMM'lik yapmış olmak, sınavı vermek ve ruhsat almak gerekir; vergi inceleme yetkisiyle geçen kamu hizmeti gibi bazı süreler SMMM'likte geçmiş sayılır (md. 9).",
+        '3568 sayılı Kanun md. 1, 9, geçici md. 11',
     ),
     # düzey 3
     '0022': patch(
@@ -355,14 +358,14 @@ _PATCHES = {
         'Bir yeminli mali müşavir, bir mükellefin mali tablolarının ve beyannamelerinin mevzuata, muhasebe ilkelerine ve standartlarına uygunluğunu inceleyip onaylamıştır. Buna göre bu işlem bakımından aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Tasdik, mali tablo ve beyannamelerin mevzuata ve muhasebe standartlarına uygunluğunun onaylanmasıdır',
-            'B': 'Tasdik, finansal tabloların bir bütün olarak gerçeğe uygunluğu hakkında görüş bildirilmesidir',
+            'B': 'Tasdik edilen şirketin bağımsız denetim yükümlülüğü kendiliğinden sona erer',
             'C': 'Tasdik yetkisi yeminli mali müşavirlere aittir',
             'D': 'Tasdikin kapsamı ilgili mevzuatla belirlenir',
             'E': 'Yanlış tasdik hâlinde YMM, mükellefle birlikte müteselsilen sorumlu olur',
         },
         'B',
-        '3568 md. 12: tasdik, mali tabloların ve beyannamelerin mevzuat hükümleri, muhasebe ilkeleri ile standartlarına UYGUNLUĞUNUN ve hesapların denetim standartlarına göre incelendiğinin onaylanmasıdır. Finansal tablolar hakkında bir bütün olarak GÖRÜŞ BİLDİRME ise BAĞIMSIZ DENETİMdir ve ayrı bir mevzuata tabidir; ikisi karıştırılmamalıdır.',
-        '3568 sayili SMMM ve YMM Kanunu',
+        '3568 md. 12: tasdik, mali tabloların ve beyannamelerin mevzuat hükümleri, muhasebe prensipleri ile muhasebe standartlarına UYGUNLUĞUNUN ve hesapların denetim standartlarına göre incelendiğinin onaylanmasıdır. BAĞIMSIZ DENETİM ayrı bir mevzuata tabidir; YMM tasdiki onun yerine geçmez. Tasdikin doğru olmaması hâlinde YMM, tasdikin kapsamıyla sınırlı olarak ziyaa uğratılan vergi ve cezalardan mükellefle birlikte müteselsilen sorumlu olur.',
+        '3568 sayılı Kanun md. 12',
     ),
     # düzey 3
     '0025': patch(
@@ -443,8 +446,8 @@ _PATCHES = {
             'E': 'Meslek mensubunun sorumluluğu beyannameyi süresinde vermekle sınırlıdır',
         },
         'B',
-        'VUK mükerrer md. 227: beyannameyi imzalayan meslek mensupları, imzaladıkları beyannamelerde yer alan bilgilerin DEFTER KAYITLARINA ve bu kayıtların dayanağını oluşturan BELGELERE uygun olmamasından sorumludur. Sorumluluk belgelerin maddi gerçeği yansıtıp yansıtmadığını araştırmayı kapsamaz; şekli ve kayıtsal uygunlukla sınırlıdır.',
-        '3568 sayili SMMM ve YMM Kanunu',
+        'VUK mükerrer md. 227: beyannameyi imzalayan meslek mensubu, beyannamedeki bilgilerin DEFTER KAYITLARINA ve bu kayıtların dayanağı BELGELERE uygun olmamasından doğan vergi ziyaından mükellefle birlikte müteselsilen sorumludur. Bu hüküm belgelerin gerçekliğini araştırma konusunda genel bir yükümlülük getirmez; ancak bilerek kullanılan ya da dış araştırma gerektirmeden yanıltıcı olduğu anlaşılabilen belgeler ile iş hacmiyle orantısız veya ticari teamüle aykırı belgelerden de sorumluluk doğabilir (4 sıra no.lu imza tebliği).',
+        '213 sayılı VUK mükerrer md. 227; Vergi Beyannamelerinin SM ve SMMM’lerce İmzalanması Hakkında Genel Tebliğ (Sıra No: 4)',
     ),
     # düzey 2
     '0031': patch(
@@ -646,14 +649,14 @@ _PATCHES = {
         'Bir meslek mensubu ile iş sahibi arasında, üç yıl süreyle muhasebe hizmeti verilmesine ilişkin yazılı bir sözleşme yapılmıştır. Sözleşmede meslek mensubunun belirli bir vergi avantajı sağlayacağı da taahhüt edilmiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Sözleşmeye konulan sonuç taahhüdü, meslek mensubunun mevzuattan doğan kanuni sorumluluğunu değiştirmez',
-            'B': 'Meslek mensubu iş sahibinin talimatıyla değil mevzuatla bağlıdır',
+            'B': 'Meslek mensubu, iş sahibinin mevzuata aykırı talimatlarıyla bağlı değildir',
             'C': 'İlişki kural olarak vekâlet sözleşmesidir',
             'D': 'İlişki eser sözleşmesi olduğundan meslek mensubu taahhüt ettiği sonucu sağlamakla yükümlüdür',
             'E': 'Meslek mensubu belirli bir sonucu değil, işi özenle görmeyi üstlenir',
         },
         'D',
-        'Meslek mensubu ile iş sahibi arasındaki ilişki kural olarak VEKÂLET sözleşmesidir (TBK md. 502 vd.): meslek mensubu belirli bir SONUCU değil, işi özenle görmeyi üstlenir. Eser sözleşmesinde ise sonuç taahhüt edilir. Sözleşmeye konulan sonuç kaydı, meslek mensubunun mevzuattan doğan yükümlülüklerini ve sorumluluğunu değiştirmez.',
-        '3568 sayili SMMM ve YMM Kanunu',
+        'Meslek mensubu ile iş sahibi arasındaki ilişki kural olarak VEKÂLET sözleşmesidir (TBK md. 502 vd.): meslek mensubu belirli bir SONUCU değil, işi özenle görmeyi üstlenir. Eser sözleşmesinde ise sonuç taahhüt edilir. Vekil kural olarak açık talimata uyar (md. 505); ancak emredici hükümlere aykırı talimat meslek mensubunu bağlamaz (md. 27). Sözleşmeye konulan sonuç kaydı, meslek mensubunun mevzuattan doğan yükümlülüklerini ve sorumluluğunu değiştirmez.',
+        '6098 sayılı TBK md. 27, 502, 505, 506',
     ),
     # düzey 1
     '0046': patch(
@@ -684,7 +687,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0048': patch(
-        'Dört meslek mensubu mesleği birlikte yürütmek istemektedir. Ortaklardan üçü serbest muhasebeci mali müşavir, biri ise meslek mensubu olmayan bir yatırımcıdır. Grup, ortaklık bürosu ya da şirket kurmayı değerlendirmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Dört kişi, muhasebe mesleğini birlikte yürütecek bir ortaklık kurmak istemektedir. Ortaklardan üçü serbest muhasebeci mali müşavir, biri ise meslek mensubu olmayan bir yatırımcıdır. Grup, ortaklık bürosu ya da şirket kurmayı değerlendirmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Meslek mensupları mesleği ortaklık bürosu ya da şirket biçiminde birlikte yürütebilir',
             'B': 'Bu birlikteliklerde ortakların tamamının meslek mensubu olması gerekir',
@@ -694,7 +697,7 @@ _PATCHES = {
         },
         'C',
         '3568 ve ilgili yönetmelik: meslek mensupları mesleklerini ortaklık bürosu ya da şirket biçiminde birlikte yürütebilir; ancak bu yapılarda ORTAKLARIN TAMAMI meslek mensubu olmak zorundadır. Meslek dışından sermayedar ortak alınamaz. Ayrıca her meslek mensubu tek büro edinebilir.',
-        '3568 sayili SMMM ve YMM Kanunu',
+        '3568 sayılı Kanun md. 45; Çalışma Usul ve Esasları Hakkında Yönetmelik md. 3, 14, 30',
     ),
     # düzey 0
     '0049': patch(
@@ -809,16 +812,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0057': patch(
-        'Bir meslek mensubu, başka bir meslek mensubunun sürmekte olan müşterisini devralmak istemektedir. Önceki meslek mensubunun ücret alacağı henüz ödenmemiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir meslek mensubu, başka bir meslek mensubuyla sözleşmesi sona eren iş sahibinin işlerini devralmak istemektedir. Önceki meslek mensubunun ücret alacağı henüz ödenmemiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'İşi devralan meslek mensubu önceki meslektaşına yazılı bildirimde bulunur',
-            'B': 'Bildirim, işi kabul etmeden önce yapılmalıdır',
-            'C': 'Önceki meslektaşın ücret alacağının bulunup bulunmadığı araştırılır',
+            'A': 'Meslek mensubu, gerek duyarsa önceki meslek mensubundan bilgi alarak işi kabul eder',
+            'B': 'Ücret borcunu ödememiş iş sahibine hizmet vermek haksız rekabet sayılır',
+            'C': 'Meslek mensubu, getirilen iş teklifini gerekçe göstermeden reddedebilir',
             'D': 'İş devri için oda kararı gerekmez',
             'E': 'Önceki meslek mensubunun ücret alacağı işi devralana geçer',
         },
         'E',
-        'Meslek ahlak kuralları ve Haksız Rekabet Yönetmeliği: bir meslektaşın işini devralmak isteyen meslek mensubu, işi kabul etmeden önce önceki meslek mensubuna yazılı bildirimde bulunur ve ücret alacağının bulunup bulunmadığını araştırır. Oda kararı gerekmez; önceki meslek mensubunun alacağı ise yeni meslek mensubuna geçmez.',
+        'Çalışma Usul ve Esasları Yönetmeliği md. 23: meslek mensubu, gerek duyması hâlinde müşteriyi önceki meslek mensubundan sorup öğrenerek işi kabul eder; iş teklifini gerekçe göstermeden reddedebilir. Haksız Rekabet ve Reklam Yasağı Yönetmeliği, bir meslek mensubuna olan ücret borcunu ödememiş iş sahibine hizmet vermeyi haksız rekabet sayar. Önceki meslek mensubunun ücret ALACAĞI kendisinde kalır; işi devralana geçmez.',
+        'Çalışma Usul ve Esasları Hakkında Yönetmelik md. 23; Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 7',
     ),
     # düzey 2
     '0058': patch(
@@ -850,7 +854,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0060': patch(
-        'Meslek hukuku esasları ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. Meslek mensupları işleri dolayısıyla öğrendikleri sırları ifşa edemez. II. Meslek mensubunun tanıklık yapması sırrın ifşası sayılır. III. Meslek mensupları arasında haksız rekabet serbesttir. IV. Yeminli mali müşavirler mesleklerini yalnızca bağımsız olarak yürütür.',
+        'Meslek hukuku esasları ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. Meslek mensupları işleri dolayısıyla öğrendikleri sırları ifşa edemez. II. Meslek mensubunun tanıklık yapması sırrın ifşası sayılır. III. Meslek mensupları arasında haksız rekabet serbesttir. IV. Yeminli mali müşavirler muhasebe bürolarına ortak olamaz.',
         {
             'A': 'Yalnız II',
             'B': 'III ve IV',
@@ -859,8 +863,8 @@ _PATCHES = {
             'E': 'I ve IV',
         },
         'C',
-        'II YANLIŞ: 3568 md. 43 uyarınca adli veya idari inceleme ve soruşturmalar sır saklama hükmünün kapsamı dışındadır ve TANIKLIK sırrın ifşası sayılmaz. III YANLIŞ: Haksız Rekabet Yönetmeliği meslek mensupları arasında haksız rekabeti yasaklar. I (md. 43) ve IV (md. 45) doğrudur.',
-        '3568 sayili SMMM ve YMM Kanunu',
+        'II YANLIŞ: 3568 md. 43 uyarınca adli veya idari inceleme ve soruşturmalar sır saklama hükmünün kapsamı dışındadır ve TANIKLIK sırrın ifşası sayılmaz. III YANLIŞ: Haksız Rekabet ve Reklam Yasağı Yönetmeliği meslek mensupları arasında haksız rekabeti yasaklar. I (md. 43) ve IV (md. 2) doğrudur.',
+        '3568 sayılı Kanun md. 2, 43',
     ),
 }
 

@@ -603,11 +603,11 @@ _PATCHES = {
             'B': 'Yaya ile boyacı arasında sözleşme ilişkisi yoktur',
             'C': 'Yayanın zararı haksız fiil hükümlerine göre giderilir',
             'D': 'Borca aykırılıkta boyacı kusursuzluğunu ispat etmelidir',
-            'E': 'Ev sahibine karşı sorumluluk da haksız fiil hükümlerine tabidir',
+            'E': 'Ev sahibinin zararı yalnız haksız fiil hükümlerine göre giderilebilir',
         },
         'E',
-        'Ev sahibiyle boyacı arasında sözleşme bulunduğundan mobilya zararı borca aykırılık (TBK m. 112) hükümlerine tabidir ve kusur karine olarak kabul edilir. Yaya ile boyacı arasında sözleşme yoktur; bu zarar haksız fiil (TBK m. 49) hükümlerine göre giderilir.',
-        '6098 sayılı TBK m. 49, 112',
+        'Ev sahibiyle boyacı arasında sözleşme bulunduğundan mobilya zararı borca aykırılık (TBK m. 112) hükümlerine göre istenebilir ve kusur karine olarak kabul edilir. Aynı olay haksız fiil de oluşturabilir; bu hâlde sorumluluk sebepleri yarışır (m. 60). Bu nedenle zararın yalnız haksız fiile dayanacağı söylenemez. Yaya ile boyacı arasında sözleşme yoktur; onun zararı haksız fiil (m. 49) hükümlerine göre giderilir.',
+        '6098 sayılı TBK m. 49, 60, 112',
     ),
     # düzey 3
     '0042': patch(

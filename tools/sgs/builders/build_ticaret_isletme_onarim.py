@@ -92,16 +92,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0005': patch(
-        "Bir tacir, ticari işletmesiyle ilgili işlemleri kendi ad ve soyadıyla yapmakta, ticaret unvanını kullanmamaktadır.\n\nTTK'ya göre ticaret unvanıyla ilgili aşağıdakilerden hangisi yanlıştır?",
+        "Bir gerçek kişi tacir, ad ve soyadına 'Yapı Market' ekini koyarak oluşturduğu ticaret unvanını tescil ettirmiştir. Tacir, işletmesiyle ilgili işlemleri bu eki kullanmadan yapmaktadır.\n\nTTK'ya göre ticaret unvanıyla ilgili aşağıdakilerden hangisi yanlıştır?",
         {
             'A': 'Tacir işletmesine ilişkin işlemleri ticaret unvanıyla yapar',
             'B': 'İşletmeye ilişkin belgeler unvan altında imzalanır',
             'C': 'Tescil edilen unvan işletmenin görülebilecek yerine yazılır',
             'D': 'Unvan kullanma yükümlülüğü gerçek kişi tacirleri de bağlar',
-            'E': 'Tacir işlemlerini dilerse ad ve soyadıyla yapabilir',
+            'E': 'Tacir, tescilli unvanındaki eki kullanmadan da işlem yapabilir',
         },
         'E',
-        'TTK md. 39: her tacir, ticari işletmesine ilişkin işlemleri ticaret unvanıyla yapmak ve işletmesiyle ilgili senetlerle diğer belgeleri bu unvan altında imzalamak zorundadır. Tescil edilen ticaret unvanı, işletmenin görülebilecek bir yerine okunaklı biçimde yazılır. Yükümlülük gerçek ve tüzel kişi tacirlerin tamamını bağlar.',
+        'TTK md. 41: gerçek kişi tacirin ticaret unvanı, kısaltılmadan yazılan adı ve soyadı ile varsa eklerden oluşur; ek de unvanın parçasıdır. md. 39: her tacir, ticari işletmesine ilişkin işlemleri ticaret unvanıyla yapmak ve işletmesiyle ilgili senetlerle diğer belgeleri bu unvan altında imzalamak zorundadır. Tescil edilen unvan, işletmenin görülebilecek bir yerine okunaklı biçimde yazılır.',
+        '6102 sayılı TTK md. 39, 41',
     ),
     # düzey 3
     '0006': patch(
@@ -276,12 +277,12 @@ _PATCHES = {
             'A': 'Yasal temsilci, işletmenin sahibi olmadığı için tacir sayılmaz',
             'B': 'İşletmeyi küçük adına işleten yasal temsilci tacir sıfatını kazanır',
             'C': 'Tacir sıfatı temsil edilen küçüğe aittir',
-            'D': 'Ceza ve disiplin sorumlulukları yasal temsilciye aittir',
+            'D': 'Yasal temsilci, ceza hükümleri yönünden tacir gibi sorumlu olur',
             'E': 'Küçük, ergin olduğunda tacir sıfatını sürdürebilir',
         },
         'B',
-        'TTK md. 13: küçük ve kısıtlılara ait ticari işletmeyi bunların adına işleten yasal temsilci, işletmenin sahibi olmadığı için TACİR SAYILMAZ; tacir sıfatı temsil edilene aittir. Ceza ve disiplin sorumlulukları ise temsilciye yüklenmiştir.',
-        '6102 sayili Turk Ticaret Kanunu',
+        'TTK md. 13: küçük ve kısıtlılara ait ticari işletmeyi bunların adına işleten yasal temsilci TACİR SAYILMAZ; tacir sıfatı temsil edilene aittir. Ancak yasal temsilci, ceza hükümlerinin uygulanması yönünden tacir gibi sorumlu olur.',
+        '6102 sayılı TTK md. 13',
     ),
     # düzey 2
     '0019': patch(
@@ -368,7 +369,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0025': patch(
-        'Bir tacir, ticari defterlerini tutmakta ancak açılış ve kapanış onaylarını yaptırmamaktadır. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir tacir, ticari defterlerini fiziki ortamda tutmakta ancak açılış ve kapanış onaylarını yaptırmamaktadır. Buna göre aşağıdakilerden hangisi doğrudur?',
         {
             'A': 'Onay yalnız şirketin kuruluşunda bir kez yapılır',
             'B': 'Defterlerin onaylanması tacirin tercihine bırakılmıştır',
@@ -377,8 +378,8 @@ _PATCHES = {
             'E': 'Açılış ve kapanış onayı tüzel kişi tacirlere özgü olup gerçek kişi tacirleri bağlamaz',
         },
         'D',
-        'TTK md. 64: fiziki ortamda tutulan yevmiye defteri, defterikebir ve envanter defteri ile ilgili diğer defterlerin AÇILIŞ onayları kuruluş sırasında ve her faaliyet dönemi başında, KAPANIŞ onayları ise kanunda belirtilen sürelerde yapılır. Onaylar zorunludur ve tüm tacirleri bağlar.',
-        '6102 sayili Turk Ticaret Kanunu',
+        'TTK md. 64/3: fiziki ortamda tutulan yevmiye defteri, defterikebir, envanter defteri ve yönetim kurulu karar defteri kullanılmaya başlanmadan önce AÇILIŞ onayına tabidir; izleyen dönemlerde bu onay, dönemin ilk ayından önceki ayın sonuna kadar yaptırılır. Pay defteri ile genel kurul toplantı ve müzakere defteri, yeterli yaprağı varsa yeni açılış onayı olmadan kullanılabilir. KAPANIŞ onayı yevmiye defterinde izleyen dönemin altıncı, yönetim kurulu karar defterinde birinci ayının sonuna kadar yaptırılır. HMK md. 222/2, defterin delil sayılması için kanuni onayların yaptırılmış olmasını arar.',
+        '6102 sayılı TTK md. 64; 6100 sayılı HMK md. 222',
     ),
     # düzey 2
     '0026': patch(
@@ -399,14 +400,14 @@ _PATCHES = {
         'Bir uyuşmazlıkta tacirin ticari defterlerinin delil olarak kullanılması gündeme gelmiştir. Buna göre aşağıdakilerden hangisi doğrudur?',
         {
             'A': 'Ticari defterler sahibi lehine delil olamaz, aleyhine olabilir',
-            'B': 'Ticari defterler kesin delil sayılır ve mahkemeyi bağlar',
+            'B': 'Ticari defterler koşul aranmaksızın kesin delil sayılır ve mahkemeyi bağlar',
             'C': 'Ticari defterler, usulüne uygun tutulmuş olsa dahi uyuşmazlıklarda delil olarak dikkate alınamaz',
             'D': 'Ticari defterlerin delil değeri tacir olmayanlarla uyuşmazlıklarda doğar',
             'E': 'Koşullar gerçekleşirse sahibi lehine de delil olabilir',
         },
         'E',
-        'Ticari defterlerin ispat gücü, usul hukuku ve TTK hükümleri çerçevesinde belirlenir: usulüne uygun tutulan defterler sahibi ALEYHİNE delil olabileceği gibi, kanunda öngörülen koşullar gerçekleştiğinde LEHİNE de delil oluşturabilir. Defterler kesin delil değildir; mahkemenin değerlendirmesine tabidir.',
-        '6102 sayili Turk Ticaret Kanunu',
+        'HMK md. 222: ticari defterlerin delil sayılması için eksiksiz ve usulüne uygun tutulmuş, onayları yaptırılmış ve kayıtları birbirini doğrulamış olması gerekir. Bu defterlerin sahibi LEHİNE delil olması ayrıca karşı tarafın defterleriyle ve kesin delillerle ilgili koşullara bağlıdır. Onayları bulunmayan ve kayıtları birbirini doğrulamayan defterler ise sahibi ALEYHİNE delil olur.',
+        '6100 sayılı HMK md. 222',
     ),
     # düzey 2
     '0028': patch(
@@ -467,15 +468,15 @@ _PATCHES = {
     '0032': patch(
         'Bir tacir, tutacağı defterleri ve bunların ispat gücünü belirlemeye çalışmaktadır. Buna göre ticari defterler bakımından aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Her tacir yevmiye defteri, defterikebir ve envanter defteri tutar',
+            'A': 'Anonim şirket yevmiye defteri, defterikebir ve envanter defteri tutar',
             'B': 'Ticari defterler sahibi lehine delil oluşturamaz',
             'C': 'Anonim şirketler ayrıca pay defteri ve karar defteri tutar',
             'D': 'Defterler ve dayanak belgeler kanunda öngörülen süre boyunca saklanır',
             'E': 'Defterlerin açılış ve kapanış onayları kanunda düzenlenmiştir',
         },
         'B',
-        'Usulüne uygun tutulan ticari defterler sahibi ALEYHİNE delil oluşturabileceği gibi, kanunda öngörülen koşullar gerçekleştiğinde LEHİNE de delil oluşturabilir; değerlendirme mahkemeye aittir.',
-        '6102 sayili Turk Ticaret Kanunu',
+        "HMK md. 222: usulüne uygun tutulan ticari defterler, kanunda öngörülen koşullar gerçekleştiğinde sahibi LEHİNE de delil oluşturabilir; bu nedenle lehe delil olamayacağı söylenemez. Tutulacak defterler ile açılış ve kapanış onayları TTK md. 64'te, saklama süresi md. 82'de düzenlenmiştir.",
+        '6102 sayılı TTK md. 64, 82; 6100 sayılı HMK md. 222',
     ),
     # düzey 0
     '0033': patch(
@@ -552,14 +553,14 @@ _PATCHES = {
         'Bir işletmede ticari temsilci, ticari vekil ve acente birlikte görev yapmaktadır. Buna göre tacir yardımcıları bakımından aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Acente, bağımsız bir tacir yardımcısıdır',
-            'B': 'Ticari vekil, temsilci sıfatı olmaksızın belirli işler için yetkilendirilir',
+            'B': 'Ticari vekil, ticari temsilcilik yetkisi verilmeksizin yetkilendirilen kişidir',
             'C': 'Ticari temsilci ve ticari vekil, bu sıfatları nedeniyle tacir sayılır',
             'D': 'Ticari temsilci işletmeyi yönetme ve temsil yetkisiyle donatılmıştır',
             'E': 'Tacir yardımcılarının yetkileri kapsam bakımından farklılaşır',
         },
         'C',
-        'Tacir yardımcıları (TBK md. 547 vd. ve TTK md. 102 vd.) işletme sahibi adına iş görür; bu sıfatları TACİR OLMALARINI SAĞLAMAZ. Tacir sıfatı, işletmeyi kendi adına işletene aittir (TTK md. 12). Acente ise kendi ticari işletmesi bulunan bağımsız bir yardımcıdır.',
-        '6102 sayili Turk Ticaret Kanunu',
+        'Ticari temsilci (TBK md. 547) ve ticari vekil (TBK md. 551) işletme sahibi adına hareket eder; bu sıfatlar TACİR OLMALARINI SAĞLAMAZ. Tacir, bir ticari işletmeyi kısmen de olsa kendi adına işleten kişidir (TTK md. 12). Ticari vekile ticari temsilcilik yetkisi verilmez; yetkisi işletmenin alışılmış işlemlerini kapsar. Acente ise bağımsız bir tacir yardımcısıdır (TTK md. 102).',
+        '6098 sayılı TBK md. 547, 551; 6102 sayılı TTK md. 12, 102',
     ),
     # düzey 2
     '0039': patch(
@@ -596,11 +597,12 @@ _PATCHES = {
             'A': 'Tacir sıfatı küçüğe aittir',
             'B': 'Küçük ancak ergin olduğunda tacir sıfatını kazanır',
             'C': 'Vasi işletmenin sahibi olmadığından tacir sayılmaz',
-            'D': 'Ceza sorumluluğu yasal temsilciye aittir',
-            'E': 'Disiplin sorumluluğu yasal temsilciye aittir',
+            'D': 'Vasi, ceza hükümleri yönünden tacir gibi sorumlu olur',
+            'E': 'Tacir sıfatından doğan iflasa tabi olma sonucu vasiye bağlanmaz',
         },
         'B',
-        'TTK md. 13: küçük ve kısıtlılara ait ticari işletmeyi bunların adına işleten yasal temsilci, işletmenin sahibi olmadığı için tacir sayılmaz; tacir sıfatı temsil edilene aittir ve erginliği beklemez. Ceza ve disiplin sorumlulukları bakımından ise yasal temsilci sorumludur.',
+        'TTK md. 13: küçüğe ait ticari işletmeyi onun adına işleten yasal temsilci tacir sayılmaz; tacir sıfatı temsil edilene aittir ve erginliği beklemez. Ancak yasal temsilci, ceza hükümlerinin uygulanması yönünden tacir gibi sorumlu olur. İflasa tabi olmak tacir sıfatının sonucudur (md. 18/1); vasi tacir olmadığından bu sonuç ona bağlanmaz.',
+        '6102 sayılı TTK md. 13, 18',
     ),
     # düzey 3
     '0042': patch(
@@ -673,7 +675,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0047': patch(
-        "Bir uyuşmazlıkta uygulanacak hükümler tartışılmaktadır: TTK'da özel bir hüküm yoktur, ancak ticari örf ve âdet ile genel hükümler gündeme gelmiştir. Buna göre aşağıdakilerden hangisi doğrudur?",
+        "Bir uyuşmazlıkta uygulanacak hükümler tartışılmaktadır: ticari bir iş hakkında uygulanacak ticari hüküm yoktur, ancak ticari örf ve âdet ile genel hükümler gündeme gelmiştir. Buna göre aşağıdakilerden hangisi doğrudur?",
         {
             'A': 'Ticari örf ve âdet uygulanır; bulunmadığı hâllerde de genel hükümlere gidilemez',
             'B': 'Doğrudan genel hükümlere gidilir; ticari örf ve âdet uygulanmaz',
@@ -682,8 +684,8 @@ _PATCHES = {
             'E': 'Önce ticari örf ve âdete, yoksa genel hükümlere başvurulur',
         },
         'E',
-        'TTK md. 1 ve 2: ticari hükümlerle düzenlenmemiş konularda TİCARİ ÖRF VE ÂDETE, bu da yoksa genel hükümlere göre karar verilir. Ticari örf ve âdet, ancak tacirler arasında ya da bir bölgede yerleşmişse uygulanır; bunu bilmeyenlere karşı da uygulanabilmesi için tacir olmaları gerekir.',
-        '6102 sayili Turk Ticaret Kanunu',
+        'TTK md. 1/2: hakkında ticari hüküm bulunmayan ticari işlerde mahkeme önce TİCARİ ÖRF VE ÂDETE, bu da yoksa genel hükümlere göre karar verir. md. 2: bir bölgeye veya ticaret dalına özgü ticari örf ve âdet genel olanlara üstün tutulur; tacir olmayanlar hakkında ise ancak bilmeleri veya bilmelerinin gerekmesi hâlinde uygulanır.',
+        '6102 sayılı TTK md. 1, 2',
     ),
     # düzey 2
     '0048': patch(
@@ -857,14 +859,14 @@ _PATCHES = {
         'Bir tacir, tescili gerektiği hâlde tescil ettirmediği bir hususu iyiniyetli bir üçüncü kişiye karşı ileri sürmek istemektedir. Buna göre ticari defterler ve ticaret sicili bakımından aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Tescil ve ilan edilen hususlar kural olarak üçüncü kişilere karşı ileri sürülebilir',
-            'B': 'Her tacir yevmiye defteri, defterikebir ve envanter defteri tutar',
+            'B': 'Anonim şirket yevmiye defteri, defterikebir ve envanter defteri tutar',
             'C': 'Ticaret sicili alenidir',
             'D': 'Ticaret siciline tescil edilmemiş bir husus, iyiniyetli üçüncü kişilere karşı ileri sürülebilir',
             'E': 'Defterlerin açılış ve kapanış onayları kanunda düzenlenmiştir',
         },
         'D',
-        'TTK md. 36: tescili gerekirken tescil edilmemiş ya da tescil edilip de ilanı gerekirken ilan edilmemiş hususlar, ancak bunları BİLEN kişilere karşı ileri sürülebilir; İYİNİYETLİ üçüncü kişilere karşı ileri sürülemez.',
-        '6102 sayili Turk Ticaret Kanunu',
+        'TTK md. 36/4: tescili zorunlu olduğu hâlde tescil edilmemiş veya ilanı zorunlu iken ilan olunmamış bir husus, ancak bunu BİLDİKLERİ VEYA BİLMELERİ GEREKTİĞİ ispat edilirse üçüncü kişilere karşı ileri sürülebilir. İyiniyetli üçüncü kişiye karşı ileri sürülemez.',
+        '6102 sayılı TTK md. 36, 64',
     ),
 }
 
