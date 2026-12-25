@@ -415,7 +415,7 @@ _PATCHES = {
     ),
     # düzey 1
     '0028': patch(
-        'Eğitim düzeyinin, işverene adayın verimliliği hakkında bilgi aktardığı ve böylece iş piyasasındaki bilgi asimetrisini azalttığı yaklaşım aşağıdakilerden hangisidir?',
+        'Bir iş arayanın, verimliliğini işverene göstermek için kendi isteğiyle maliyetli bir eğitimi tamamlaması ve böylece iş piyasasındaki bilgi asimetrisini azaltması aşağıdakilerden hangisiyle açıklanır?',
         {
             'A': 'Rant kollama',
             'B': 'Ahlaki tehlike',
@@ -723,7 +723,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0050': patch(
-        'Bir genel müdürlüğün yöneticileri, birimin çıktısı değişmediği hâlde her yıl daha büyük ödenek talep etmekte ve bunu birimin prestiji ile personel sayısıyla gerekçelendirmektedir. Bu davranışı açıklayan model hangisidir?',
+        'Bir genel müdürlüğün yöneticileri, birimin prestijini ve kendi yetkilerini artırmak için her yıl alabilecekleri en büyük ödeneği talep etmekte; hizmet, toplum için etkin olan düzeyin üzerinde üretilmektedir. Bu davranışı açıklayan model hangisidir?',
         {
             'A': 'Niskanen bürokrasi modeli',
             'B': 'Peacock-Wiseman yaklaşımı',

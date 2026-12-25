@@ -46,8 +46,8 @@ _PATCHES = {
             'E': 'Standart hükmü uygulanır',
         },
         'E',
-        "Kavramsal Çerçeve SP1.2'ye göre Çerçeve **bir standart değildir** ve hiçbir standardı veya standarttaki bir hükmü geçersiz kılmaz; çelişki hâlinde **standart** uygulanır.",
-        'Kavramsal Çerçeve (2018) SP1.2',
+        "Kavramsal Çerçeve SA1.2'ye göre Çerçeve **bir standart değildir** ve hiçbir standardı veya standarttaki bir hükmü geçersiz kılmaz; çelişki hâlinde **standart** uygulanır.",
+        'Kavramsal Çerçeve (2018) SA1.2',
     ),
     # düzey 3
     '0002': patch(
@@ -68,13 +68,13 @@ _PATCHES = {
         'Bir işletmenin yayımladığı yıllık satış hasılatı bilgisi, analistlerin gelecek yıl satışlarını tahmin etmesinde kullanılmakta; aynı bilgi, analistlerin geçen yıl yaptıkları tahminlerin doğru olup olmadığını görmelerini de sağlamaktadır. Bu bilginin ikinci işlevi hangi kavramla ifade edilir?',
         {
             'A': 'Doğrulanabilirlik',
-            'B': 'Teyit değeri',
+            'B': 'Doğrulama değeri',
             'C': 'Karşılaştırılabilirlik',
             'D': 'Tahmin değeri',
             'E': 'Zamanında sunum',
         },
         'B',
-        "Kavramsal Çerçeve 2.9'a göre finansal bilgi, önceki değerlendirmeler hakkında geri bildirim sağlıyorsa (onları teyit ediyor veya değiştiriyorsa) **teyit değerine** sahiptir; gelecek sonuçların tahmininde kullanılabiliyorsa tahmin değerine sahiptir.",
+        "Kavramsal Çerçeve 2.9'a göre finansal bilgi, önceki değerlendirmeler hakkında geri bildirim sağlıyorsa (onları doğruluyor veya değiştiriyorsa) **doğrulama değerine** sahiptir; gelecek sonuçların tahmininde kullanılabiliyorsa tahmin değerine sahiptir.",
         'Kavramsal Çerçeve (2018) 2.7-2.10',
     ),
     # düzey 3
@@ -121,7 +121,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0007': patch(
-        'Bir işletme, yıllık finansal tablolarını yasal süre içinde ancak dönem sonundan 11 ay sonra yayımlamaktadır; bu gecikme nedeniyle yatırımcılar kararlarını çoğunlukla diğer kaynaklardan edindikleri bilgiye göre vermektedir. Bu durum en çok hangi destekleyici niteliksel özelliği zayıflatır?',
+        'Bir işletme, yıllık finansal tablolarını dönem sonundan ancak 11 ay sonra yayımlamaktadır; bu gecikme nedeniyle yatırımcılar kararlarını çoğunlukla diğer kaynaklardan edindikleri bilgiye göre vermektedir. Bu durum en çok hangi destekleyici niteliksel özelliği zayıflatır?',
         {
             'A': 'Zamanında sunum',
             'B': 'Tarafsızlık',
@@ -214,8 +214,8 @@ _PATCHES = {
             'E': 'Nakdin artırılması',
         },
         'B',
-        "Kavramsal Çerçeve 5.26'ya göre finansal tablo dışı bırakma, işlemden **sonra elde tutulan varlık ve borçları** ve bu işlemle işletmenin bunlarda meydana gelen değişikliği gerçeğe uygun sunmayı amaçlar; önemli riskler elde tutuluyorsa devir tümüyle tablo dışı bırakma sonucunu doğurmayabilir.",
-        'Kavramsal Çerçeve (2018) 5.26-5.28',
+        "Kavramsal Çerçeve 5.27'ye göre finansal tablo dışı bırakma hükümleri, işlemden **sonra elde tutulan varlık ve borçları** ve bu işlemle işletmenin bunlarda meydana gelen değişikliği gerçeğe uygun sunmayı amaçlar; 5.29-5.30'a göre işletme önemli riskleri taşımayı sürdürüyorsa varlığı kontrol etmeye devam ediyor olabilir; bu durumda varlık tablo dışı bırakılmaz.",
+        'Kavramsal Çerçeve (2018) 5.27, 5.29-5.30',
     ),
     # düzey 3
     '0014': patch(
@@ -228,8 +228,8 @@ _PATCHES = {
             'E': '490.000',
         },
         'B',
-        "Kavramsal Çerçeve 6.12 ve 6.14'e göre gerçeğe uygun değer bir **çıkış fiyatıdır** ve varlığın satışında katlanılacak **işlem maliyetleri düşülmez**: **520.000 ₺**.",
-        'Kavramsal Çerçeve (2018) 6.12-6.14',
+        "Kavramsal Çerçeve 6.12 ve 6.16'ya göre gerçeğe uygun değer bir **çıkış fiyatıdır** ve varlığın satışında katlanılacak **işlem maliyetleri düşülmez**: **520.000 ₺**.",
+        'Kavramsal Çerçeve (2018) 6.12, 6.16',
     ),
     # düzey 3
     '0015': patch(
@@ -261,7 +261,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0017': patch(
-        "Bir işletme, finansal durum tablosunda binlerce müşterisine ait alacakları tek satırda 'ticari alacaklar' olarak göstermiştir. Kavramsal Çerçeve'de ortak özelliklere sahip varlıkların aynı sınıfa dâhil edilmesi hangi kavramla ifade edilir?",
+        "Bir işletme, finansal durum tablosunu hazırlarken varlıklarını niteliklerine ve faaliyetlerindeki işlevlerine göre ayırmış; stokları, ticari alacakları ve maddi duran varlıkları ayrı gruplarda göstermiştir. Kavramsal Çerçeve'de kalemlerin sunum amacıyla benzer özelliklerine göre gruplanması hangi kavramla ifade edilir?",
         {
             'A': 'Netleştirme',
             'B': 'Tablo dışı bırakma',
@@ -270,8 +270,8 @@ _PATCHES = {
             'E': 'Ölçüm',
         },
         'D',
-        "Kavramsal Çerçeve 7.7'ye göre **sınıflandırma**, varlık, borç, özkaynak, gelir veya giderin sunum ve açıklama amacıyla **ortak özellikler temelinde** gruplanmasıdır; özellikler arasında kalemin niteliği, işletmedeki rolü ve nasıl ölçüldüğü bulunur.",
-        'Kavramsal Çerçeve (2018) 7.20',
+        "Kavramsal Çerçeve 7.7'ye göre **sınıflandırma**, varlık, borç, özkaynak, gelir veya giderin sunum ve açıklama amacıyla **benzer özelliklerine göre** gruplanmasıdır; özellikler arasında kalemin niteliği, işletmedeki rolü ve nasıl ölçüldüğü bulunur.",
+        'Kavramsal Çerçeve (2018) 7.7',
     ),
     # düzey 3
     '0018': patch(
@@ -284,8 +284,8 @@ _PATCHES = {
             'E': '14.000',
         },
         'C',
-        "Kavramsal Çerçeve 8.5'e göre finansal sermaye sabit satın alma gücü birimiyle ölçülürse kâr, dönem boyunca **yatırılan satın alma gücündeki artışı** gösterir: dönem başı sermaye 10.000 × 1,10 = 11.000 ₺; kâr 15.000 − 11.000 = **4.000 ₺**.",
-        'Kavramsal Çerçeve (2018) 8.3-8.5',
+        "Kavramsal Çerçeve 8.7'ye göre finansal sermaye sabit satın alma gücü birimiyle ölçülürse kâr, dönem boyunca **yatırılan satın alma gücündeki artışı** gösterir: dönem başı sermaye 10.000 × 1,10 = 11.000 ₺; kâr 15.000 − 11.000 = **4.000 ₺**.",
+        'Kavramsal Çerçeve (2018) 8.3, 8.7',
     ),
     # düzey 2
     '0019': patch(
@@ -327,7 +327,7 @@ _PATCHES = {
         },
         'A',
         "TMS 8 p. 11'e göre yönetim yargıda bulunurken önce benzer konuları düzenleyen TFRS'lere, sonra **Kavramsal Çerçeve'deki varlık, borç, gelir ve gider tanımlarına, finansal tablolara alma ölçütlerine ve ölçüm kavramlarına** başvurur. Sektör uygulamaları ancak bunlarla çelişmedikçe dikkate alınabilir (p. 12).",
-        'Kavramsal Çerçeve (2018) SP1.1; TMS 8 p. 10-11',
+        'Kavramsal Çerçeve (2018) SA1.1; TMS 8 p. 10-12',
     ),
     # düzey 3
     '0022': patch(
@@ -446,13 +446,13 @@ _PATCHES = {
         "Bir işletme bir tedarikçiyle, gelecek ay belirli bir fiyattan hammadde almak üzere sözleşme yapmıştır. Tarafların hiçbiri henüz kendi yükümlülüğünü yerine getirmemiştir. Kavramsal Çerçeve'de bu tür sözleşmeler nasıl adlandırılır?",
         {
             'A': 'Garanti sözleşmesi',
-            'B': 'Koşullu sözleşme',
-            'C': 'İfa edilmemiş sözleşme',
+            'B': 'Hizmet sözleşmesi',
+            'C': 'Müeccel sözleşme',
             'D': 'Kiralama sözleşmesi',
             'E': 'Türev sözleşme',
         },
         'C',
-        "Kavramsal Çerçeve 4.56'ya göre **ifa edilmemiş sözleşme**, taraflardan hiçbirinin yükümlülüklerini yerine getirmediği veya her iki tarafın yükümlülüklerini eşit ölçüde kısmen yerine getirdiği sözleşme ya da sözleşmenin bir kısmıdır; ekonomik kaynağı değiştirme hakkı ve mükellefiyeti birlikte bir varlık veya borç oluşturur.",
+        "Kavramsal Çerçeve 4.56'ya göre **müeccel sözleşme** (ifa edilmemiş sözleşme), taraflardan hiçbirinin yükümlülüklerini yerine getirmediği veya her iki tarafın yükümlülüklerini eşit ölçüde kısmen yerine getirdiği sözleşme ya da sözleşmenin bir kısmıdır; ekonomik kaynağı değiştirme hakkı ve mükellefiyeti birlikte bir varlık veya borç oluşturur.",
         'Kavramsal Çerçeve (2018) 4.56-4.57',
     ),
     # düzey 3
@@ -583,7 +583,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0040': patch(
-        'Aşağıdakilerden hangileri doğrudur?\n\nI. Teyit değeri, bilginin gelecek sonuçların tahmininde kullanılabilmesidir\n\nII. Doğrulanabilirlik, gözlemcilerin tam olarak aynı tutarda uzlaşmasını gerektirir\n\nIII. Genel olarak bilgi eskidikçe faydası azalır',
+        'Aşağıdakilerden hangileri doğrudur?\n\nI. Doğrulama değeri, bilginin gelecek sonuçların tahmininde kullanılabilmesidir\n\nII. Doğrulanabilirlik, gözlemcilerin tam olarak aynı tutarda uzlaşmasını gerektirir\n\nIII. Genel olarak bilgi eskidikçe faydası azalır',
         {
             'A': 'I, II ve III',
             'B': 'Yalnız I',
@@ -592,7 +592,7 @@ _PATCHES = {
             'E': 'I ve II',
         },
         'D',
-        "Kavramsal Çerçeve 2.33'e göre bilgi eskidikçe faydası azalır (III). 2.8-2.9'a göre gelecek sonuçların tahmininde kullanılabilme **tahmin değeridir**, teyit değeri önceki değerlendirmelere geri bildirimdir (I yanlış); 2.30'a göre doğrulanabilirlik **tam uzlaşma gerektirmez** (II yanlış).",
+        "Kavramsal Çerçeve 2.33'e göre bilgi eskidikçe faydası azalır (III). 2.8-2.9'a göre gelecek sonuçların tahmininde kullanılabilme **tahmin değeridir**, doğrulama değeri önceki değerlendirmelere geri bildirimdir (I yanlış); 2.30'a göre doğrulanabilirlik **tam uzlaşma gerektirmez** (II yanlış).",
         'Kavramsal Çerçeve (2018) 2.9, 2.30, 2.33',
     ),
     # düzey 2
@@ -671,12 +671,12 @@ _PATCHES = {
         {
             'A': 'Raporlar iş ve ekonomik faaliyetler hakkında makul bilgiye sahip kullanıcılar için hazırlanır',
             'B': 'Karmaşık bilgiler açık ve öz sunulmalıdır',
-            'C': 'Karmaşık bilgilerin raporlardan çıkarılması anlaşılabilirliği sağlar',
+            'C': 'Karmaşık bilgilerin çıkarılması raporları daha faydalı kılar',
             'D': 'Kullanıcılar gerektiğinde danışmana başvurabilir',
             'E': 'Bu uygulama raporları eksik bırakır',
         },
         'C',
-        "Kavramsal Çerçeve 2.35-2.36'ya göre bazı olgular doğası gereği karmaşıktır; **bunlara ilişkin bilgilerin raporlardan çıkarılması raporları eksik ve yanıltıcı yapar**. Raporlar iş ve ekonomik faaliyetler hakkında makul bilgiye sahip kullanıcılar için hazırlanır; gerekirse danışmandan yardım alınabilir.",
+        "Kavramsal Çerçeve 2.35-2.36'ya göre bazı olgular doğası gereği karmaşıktır; bunlara ilişkin bilgilerin çıkarılması kalan bilgilerin anlaşılmasını kolaylaştırabilir, ancak **raporlar eksik kalır ve yanıltıcı olabilir**. Raporlar iş ve ekonomik faaliyetler hakkında makul bilgiye sahip kullanıcılar için hazırlanır; gerekirse danışmandan yardım alınabilir.",
         'Kavramsal Çerçeve (2018) 2.34-2.36',
     ),
     # düzey 2
@@ -709,7 +709,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0049': patch(
-        'Bir işletme gelecek yıl işe alacağı çalışanlara ücret ödemeyi planlamakta ve bunun için bütçe ayırmaktadır. Henüz hiçbir çalışanla sözleşme yapılmamış ve bir hizmet alınmamıştır. Bu plan borç tanımının hangi unsurunu karşılamaz?',
+        'Bir işletme, gelecek ay işe başlayacak bir çalışanla iş sözleşmesi imzalamış ve ona aylık ücret ödemeyi üstlenmiştir. Çalışandan henüz hizmet alınmamıştır. Kavramsal Çerçeve\'ye göre bu ücret ödemesi, borç tanımının hangi unsurunu henüz karşılamaz?',
         {
             'A': 'Nakit ödeme',
             'B': 'Ekonomik kaynak devri',
@@ -718,7 +718,7 @@ _PATCHES = {
             'E': 'Geçmiş olayların sonucu olma',
         },
         'E',
-        "Kavramsal Çerçeve 4.43'e göre mevcut mükellefiyet ancak işletme **ekonomik faydalar elde etmiş veya bir işlem yapmış** ve bunun sonucunda devretmek zorunda kalacağı bir durumdaysa geçmiş olayların sonucu olarak var olur. Henüz hizmet alınmadığından mükellefiyet doğmamıştır.",
+        "Kavramsal Çerçeve 4.43'e göre mevcut mükellefiyet ancak işletme **ekonomik fayda elde etmiş veya bir edimde bulunmuş** ve bunun sonucunda aksi hâlde devretmek zorunda kalmayacağı bir ekonomik kaynağı devretmek zorundaysa ya da zorunda kalabilecekse geçmiş olayların sonucu olarak var olur. Çerçeve borç için 'yükümlülük' terimini kullanır. 4.47'ye göre sözleşme imzalanmış olsa da çalışandan **hizmet alınana kadar** ücret ödeme konusunda mevcut bir mükellefiyet yoktur.",
         'Kavramsal Çerçeve (2018) 4.43-4.47',
     ),
     # düzey 3
@@ -858,8 +858,8 @@ _PATCHES = {
             'E': 'Yalnız I',
         },
         'C',
-        "Kavramsal Çerçeve 6.14'e göre gerçeğe uygun değerden işlem maliyetleri düşülmez (I); 6.7'ye göre tarihî maliyet amortisman, itfa ve değer düşüklüğüyle güncellenir (II); 6.21'e göre cari maliyet giriş değeridir (III).",
-        'Kavramsal Çerçeve (2018) 6.4-6.7, 6.14, 6.21',
+        "Kavramsal Çerçeve 6.16'ya göre gerçeğe uygun değerden işlem maliyetleri düşülmez (I); 6.7'ye göre tarihî maliyet amortisman, itfa ve değer düşüklüğüyle güncellenir (II); 6.21'e göre cari maliyet giriş değeridir (III).",
+        'Kavramsal Çerçeve (2018) 6.4-6.7, 6.16, 6.21',
     ),
     # düzey 3
     '0060': patch(

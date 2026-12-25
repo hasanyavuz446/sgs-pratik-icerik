@@ -10,7 +10,7 @@ Denetim turu (gerçek denetim bloğu 73-88 ile ölçüldü). Paket baştan yazı
 IKI KAPI: §5 boy (beraberlik + oncul secicileri DAHIL) · §1 bilissel duzey
 (60'lik pakette duzey 0 <=6, duzey 0+1 <=24, duzey 2 >=24, duzey 3 >=12).
 
-Dayanak: BDS 200, 320; Güvence Denetimi Standartları; TTK m.397-399; 660 sayılı KHK
+Dayanak: her soru kendi hükmünü taşır (2026-12-25); patch() varsayılan dayanak vermez.
 """
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ STYLE_REF = 'SGS Denetim (standarda atıflı/olay kök + kısa şık; gerçek s�
 ONEK = "den-kavram-gen-"
 
 
-def patch(stem, options, answer, solution, ref='BDS 200; BDS 320; TTK m.397-399; KGK'):
+def patch(stem, options, answer, solution, ref):
     return {
         "stem": stem, "options": options, "answer": answer, "solution": solution,
         "source": {"kind": "generated", "styleRef": STYLE_REF,
@@ -47,6 +47,7 @@ _PATCHES = {
         },
         'D',
         'Güvence raporunda başlık, muhatap, konu bilgisi, ölçütler, tarafların sorumlulukları, uygulanan standartlar, sonuç, imza, tarih ve yer bulunur; ücret dağılımı yer almaz.',
+        'GDS 3000 p.69',
     ),
     # düzey 3
     '0002': patch(
@@ -60,6 +61,7 @@ _PATCHES = {
         },
         'E',
         'Tabloların hazırlanması ve iç kontrolün tasarlanması yönetimin, tablolar hakkında görüş vermek ise denetçinin sorumluluğundadır.',
+        'BDS 200 p.4, A2; BDS 700 p.34',
     ),
     # düzey 2
     '0003': patch(
@@ -72,7 +74,8 @@ _PATCHES = {
             'E': 'Finansal bilginin sunulmasına yardım edilir',
         },
         'C',
-        'Derleme hizmetinde meslek mensubu, yönetimin sağladığı bilgileri kullanarak finansal bilginin hazırlanmasında ve sunulmasında yönetime yardım eder; herhangi bir güvence vermez. Makul güvence bağımsız denetime özgüdür.',
+        'Derleme hizmetinde meslek mensubu, yönetimin sağladığı bilgileri kullanarak finansal bilginin hazırlanmasında ve sunulmasında yönetime yardım eder; herhangi bir güvence vermez. Makul güvence, bağımsız denetim gibi makul güvence denetimlerinde verilir; derleme bir güvence denetimi değildir.',
+        'İHS 4410 p.1, 5-6',
     ),
     # düzey 2
     '0004': patch(
@@ -86,6 +89,7 @@ _PATCHES = {
         },
         'B',
         'Faaliyet (performans) denetimi, bir birimin ya da faaliyetin etkinliğini ve verimliliğini değerlendirip iyileştirme önerileri sunar.',
+        'Denetim öğretisi: konusuna göre denetim türleri',
     ),
     # düzey 3
     '0005': patch(
@@ -99,6 +103,7 @@ _PATCHES = {
         },
         'E',
         'Bilgi riski, karar vermede kullanılan bilginin yanlış olma olasılığıdır; bilgi kaynağının uzaklığı, hazırlayanın taraflılığı, veri hacmi ve işlemlerin karmaşıklığı bu riski artırır. Bağımsız denetim bilgi riskini azaltır.',
+        'Denetim öğretisi: bilgi riski',
     ),
     # düzey 2
     '0006': patch(
@@ -112,6 +117,7 @@ _PATCHES = {
         },
         'A',
         'Finansal tablo denetiminde ölçüt, uygulanacak finansal raporlama çerçevesidir; TFRS ya da BOBİ FRS buna örnektir.',
+        'BDS 200 p.3',
     ),
     # düzey 3
     '0007': patch(
@@ -125,6 +131,7 @@ _PATCHES = {
         },
         'C',
         'Mevzuata uygunluğun araştırılması uygunluk denetimi, kamu adına görevli denetçilerce yapılması kamu denetimidir.',
+        '6085 sayılı Kanun m.2, 36; Denetim öğretisi: denetim türleri',
     ),
     # düzey 3
     '0008': patch(
@@ -138,6 +145,7 @@ _PATCHES = {
         },
         'B',
         "TTK 397'ye göre denetime tabi olup da denetlenmemiş finansal tablolar ve yönetim kurulunun yıllık faaliyet raporu düzenlenmemiş hükmündedir.",
+        'TTK m.397/2',
     ),
     # düzey 3
     '0009': patch(
@@ -151,6 +159,7 @@ _PATCHES = {
         },
         'D',
         'Seçimden sonra yönetim kurulu gecikmeksizin denetleme görevini denetçiye verir ve denetçiyi ticaret siciline tescil ettirip ilan eder.',
+        'TTK m.399/1',
     ),
     # düzey 3
     '0010': patch(
@@ -164,6 +173,7 @@ _PATCHES = {
         },
         'A',
         'Üzerinde mutabık kalınan prosedürler hizmetinde denetçi kararlaştırılan prosedürleri uygular ve bulguları raporlar; güvence vermez, sonuçları kullanıcılar değerlendirir.',
+        'İHS 4400 p.4, 6',
     ),
     # düzey 3
     '0011': patch(
@@ -177,6 +187,7 @@ _PATCHES = {
         },
         'E',
         'Mesleki şüphecilik, belgelerin güvenilirliğini sorgulayan ve kanıtı eleştirel değerlendiren bir tutumdur; aksi yönde gösterge yoksa denetçi kayıt ve belgeleri gerçek kabul edebilir.',
+        'BDS 200 p.15, A23-A24; BDS 240 p.14',
     ),
     # düzey 2
     '0012': patch(
@@ -185,24 +196,26 @@ _PATCHES = {
             'A': 'İkisi de güvence denetimi türüdür',
             'B': 'Makul güvence yüksek ama mutlak olmayan güvencedir',
             'C': 'Sınırlı güvencede prosedürler daha dardır',
-            'D': 'Sınırlı güvencede sonuç olumlu görüşle bildirilir',
+            'D': 'Sınırlı güvencede sonuç olumlu biçimde ifade edilir',
             'E': 'Bağımsız denetim makul güvence sağlar',
         },
         'D',
-        'Sınırlı güvence denetiminde sonuç olumsuz ifade biçiminde bildirilir; olumlu görüş makul güvence denetimine özgüdür.',
+        'Sınırlı güvence denetiminde sonuç olumsuz ifade biçiminde bildirilir; olumlu ifade biçimi makul güvence denetiminde kullanılır.',
+        'GDS 3000 p.12, 69',
     ),
     # düzey 2
     '0013': patch(
         'İç denetçinin bağımsızlığı ile bağımsız denetçinin bağımsızlığı karşılaştırılmaktadır.\n\nBu karşılaştırmayla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'İç denetçi işletmenin çalışanıdır',
+            'A': 'İç denetçi kural olarak işletmenin çalışanıdır',
             'B': 'İkisinin bağımsızlık düzeyi aynıdır',
             'C': 'İç denetçinin bağımsızlığı örgütsel konumuna dayanır',
             'D': 'Bağımsız denetçi işletmeden ayrı bir meslek mensubudur',
             'E': 'Bağımsız denetçinin bağımsızlığı yönetime bağlı değildir',
         },
         'B',
-        'İç denetçi işletmenin çalışanı olduğundan bağımsızlığı denetim komitesine raporlama gibi örgütsel düzenlemelere dayanır; bağımsız denetçi ise işletmeden ayrı bir meslek mensubudur ve yönetime bağlı değildir. Bu nedenle iki bağımsızlığın düzeyi aynı değildir.',
+        'İç denetçi kural olarak işletmenin çalışanı olduğundan bağımsızlığı denetim komitesine raporlama gibi örgütsel düzenlemelere dayanır; bağımsız denetçi ise işletmeden ayrı bir meslek mensubudur ve yönetime bağlı değildir. Bu nedenle iki bağımsızlığın düzeyi aynı değildir.',
+        'BDS 610 p.11, 15, A2, A7; TTK m.400/1',
     ),
     # düzey 2
     '0014': patch(
@@ -216,6 +229,7 @@ _PATCHES = {
         },
         'C',
         'Finansal tablo denetimi, tabloların önceden belirlenmiş ölçüt olan finansal raporlama çerçevesine uygun olarak gerçeğe uygun sunulup sunulmadığını araştırır.',
+        'BDS 200 p.3',
     ),
     # düzey 2
     '0015': patch(
@@ -229,6 +243,7 @@ _PATCHES = {
         },
         'E',
         'Kaynağın uzaklığı, hazırlayanın taraflılığı, veri hacmi ve karmaşıklık bilgi riskini artırır; bağımsız denetim ise bu riski azaltır.',
+        'Denetim öğretisi: bilgi riski; BDS 200 p.3',
     ),
     # düzey 2
     '0016': patch(
@@ -242,6 +257,7 @@ _PATCHES = {
         },
         'D',
         'Faaliyet denetiminde ölçütler çoğunlukla işletme amaçlarına göre belirlenir ve finansal tablo denetimine göre daha az nesneldir; kanunla belirlenmesi şart değildir.',
+        'Denetim öğretisi: konusuna göre denetim türleri',
     ),
     # düzey 3
     '0017': patch(
@@ -255,6 +271,7 @@ _PATCHES = {
         },
         'E',
         'Risk odaklı yaklaşımda süreç risk değerlendirme, riske karşılık ve raporlama aşamalarından oluşur; risklerin değerlendirilmesi planlama aşamasına karşılık gelir.',
+        'BDS 300 p.2, 9; BDS 315 p.13',
     ),
     # düzey 2
     '0018': patch(
@@ -268,6 +285,7 @@ _PATCHES = {
         },
         'B',
         'Denetim süreci yinelemeli bir süreçtir; yeni bilgiler risk değerlendirmesini ve planı değiştirebilir. Aşamalar birbirinden bağımsız değildir.',
+        'BDS 300 p.10, A3; BDS 315 p.7',
     ),
     # düzey 2
     '0019': patch(
@@ -276,11 +294,12 @@ _PATCHES = {
             'A': 'İki denetimin amacı birbirinden farklıdır',
             'B': 'İç denetim yönetime hizmet eder',
             'C': 'Bağımsız denetçi işletmenin çalışanıdır',
-            'D': 'İç denetçi işletmenin çalışanıdır',
+            'D': 'İç denetçi kural olarak işletme bünyesindedir',
             'E': 'Bağımsız denetçi tablolar hakkında görüş bildirir',
         },
         'C',
-        'İç denetçi işletme bünyesinde çalışır ve yönetime hizmet eder; bağımsız denetçi işletme dışındadır ve finansal tablolar hakkında kullanıcılara görüş bildirir.',
+        'İç denetçi kural olarak işletme bünyesinde çalışır (hizmet dışarıdan da alınabilir) ve yönetime hizmet eder; bağımsız denetçi işletme dışındadır ve finansal tablolar hakkında kullanıcılara görüş bildirir.',
+        'BDS 610 p.11, A2; TTK m.400/1',
     ),
     # düzey 3
     '0020': patch(
@@ -294,6 +313,7 @@ _PATCHES = {
         },
         'D',
         'Tamamlama aşamasındaki analitik prosedürler genel bir sonuca varmaya, tabloların makullüğünü değerlendirmeye ve daha önce fark edilmemiş riskleri belirlemeye yardımcı olur; örneklem büyüklüğü bu aşamada belirlenmez.',
+        'BDS 520 p.6, A17-A18; BDS 530 p.7',
     ),
     # düzey 2
     '0021': patch(
@@ -307,6 +327,7 @@ _PATCHES = {
         },
         'D',
         'Hileyi hatadan ayıran unsur, yanlışlığa yol açan eylemin kasıtlı olmasıdır.',
+        'BDS 240 p.2',
     ),
     # düzey 2
     '0022': patch(
@@ -320,6 +341,7 @@ _PATCHES = {
         },
         'A',
         'Hileyi önleme ve tespit etmenin temel sorumluluğu yönetime ve üst yönetimden sorumlu olanlara aittir. Denetçi, mesleki şüphecilikle, tabloların bütün olarak hile kaynaklı önemli yanlışlık içermediğine dair makul güvence elde etmekle sorumludur.',
+        'BDS 240 p.4-5, 8',
     ),
     # düzey 2
     '0023': patch(
@@ -333,6 +355,7 @@ _PATCHES = {
         },
         'B',
         'Denetim süreci müşteri kabulüyle başlar, planlama ve risk değerlendirmeyle sürer, riske karşılık prosedürlerle devam eder ve tamamlama ile raporlamayla sona erer.',
+        'BDS 300 p.6-9; BDS 330 p.6; BDS 700',
     ),
     # düzey 3
     '0024': patch(
@@ -345,7 +368,8 @@ _PATCHES = {
             'E': 'Cumhurbaşkanı kararıyla',
         },
         'E',
-        'Bağımsız denetime tabi olacak şirketler, aktif toplamı, satış hasılatı ve çalışan sayısı gibi ölçütlere göre Cumhurbaşkanı kararıyla belirlenir.',
+        'Bağımsız denetime tabi olacak şirketler, aktif toplamı, satış hasılatı ve çalışan sayısı gibi ölçütlere göre Cumhurbaşkanı kararıyla belirlenir. Karara ekli listede sayılan bazı şirketler ise bu ölçütlere bakılmadan denetime tabidir.',
+        'TTK m.397/4; 6434 sayılı Cumhurbaşkanı Kararı m.3',
     ),
     # düzey 2
     '0025': patch(
@@ -359,6 +383,7 @@ _PATCHES = {
         },
         'D',
         'Toplulaştırma riski, tek başına önemsiz olan düzeltilmemiş ve tespit edilmemiş yanlışlıkların toplamının finansal tabloların bütünü için önemliliği aşma olasılığıdır; performans önemliliği bu riski azaltmak için belirlenir.',
+        'BDS 320 p.9',
     ),
     # düzey 3
     '0026': patch(
@@ -372,32 +397,35 @@ _PATCHES = {
         },
         'E',
         'Sınırlı güvence denetiminde sonuç, tabloların önemli yönlerden çerçeveye uygun olmadığına dair bir hususun dikkate çekilmediği şeklinde olumsuz ifadeyle bildirilir.',
+        'SBDS 2410 p.7, 43',
     ),
     # düzey 2
     '0027': patch(
-        'Denetçinin statüsüne göre yapılan sınıflamada aşağıdakilerden hangisi yer almaz?',
+        'Denetçinin statüsüne göre yapılan sınıflamayla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Kamu denetimi',
-            'B': 'Faaliyet denetimi',
-            'C': 'İç denetim',
-            'D': 'Dış denetim',
-            'E': 'Bağımsız denetim',
+            'A': 'Sayıştay denetimi kamu denetimine örnektir',
+            'B': 'Faaliyet denetimi bu sınıflamada yer alır',
+            'C': 'İç denetim bu sınıflamadaki türlerden biridir',
+            'D': 'Bağımsız denetim bu sınıflamanın içindedir',
+            'E': 'Sınıflamanın ölçütü denetçinin konumudur',
         },
         'B',
-        'Denetçinin statüsüne göre denetim bağımsız (dış) denetim, iç denetim ve kamu denetimi olarak sınıflanır. Faaliyet denetimi konusuna göre yapılan sınıflamadadır.',
+        'Denetçinin statüsüne göre denetim bağımsız denetim, iç denetim ve kamu denetimi olarak sınıflanır. Faaliyet denetimi bu sınıflamada değil, denetimin konusuna göre yapılan sınıflamada yer alır.',
+        'Denetim öğretisi: denetçinin statüsüne göre denetim türleri',
     ),
     # düzey 3
     '0028': patch(
         'Halka açık bir şirketin denetimi, kamu yararını ilgilendiren kuruluş denetimi olarak yürütülmektedir.\n\nBu denetimle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Bağımsızlık kuralları daha sıkıdır',
-            'B': 'Denetçi yönetime danışmanlık da verebilir',
-            'C': 'Kilit denetim ortaklarının rotasyonu öngörülür',
+            'B': 'Denetçi strateji danışmanlığı da verebilir',
+            'C': 'Kilit denetçilerin rotasyonu öngörülür',
             'D': 'Bazı denetim dışı hizmetler yasaklanır',
-            'E': 'Denetçiden beklenen özen düzeyi artar',
+            'E': 'Denetim boyunca mesleki şüphecilik sürdürülür',
         },
         'B',
-        'Kamu yararını ilgilendiren kuruluşların denetiminde bağımsızlık kuralları daha sıkıdır: kilit denetim ortaklarının rotasyonu öngörülür ve bazı denetim dışı hizmetler (yönetime danışmanlık gibi) yasaklanır.',
+        'Kamu yararını ilgilendiren kuruluşların denetiminde bağımsızlık kuralları daha sıkıdır: kilit denetçilerin rotasyonu öngörülür ve bazı denetim dışı hizmetler yasaklanır. Danışmanlık yasağı ise bütün denetimlerde geçerlidir: TTK 400/3\'e göre denetçi, denetlediği şirkete vergi danışmanlığı ve vergi denetimi dışında danışmanlık veremez (Yönetmelik tasdiki de istisna sayar; Etik Kurallar kamu yararını ilgilendiren kuruluşlarda vergi hizmetlerini ayrıca sınırlar); strateji danışmanlığı bu yasağın kapsamındadır.',
+        'TTK m.400/2-3; Bağımsız Denetim Yönetmeliği m.22/5; Etik Kurallar 400.15, A540.5, A600.17, A604.10, A604.15; BDS 200 p.15',
     ),
     # düzey 2
     '0029': patch(
@@ -411,6 +439,7 @@ _PATCHES = {
         },
         'A',
         'Denetçi görüşü işletmenin gelecekteki başarısını ya da yönetimin etkinliğini garanti etmez; tabloların bütün olarak önemli yanlışlık içerip içermediği hakkındadır.',
+        'BDS 200 p.5, A1',
     ),
     # düzey 2
     '0030': patch(
@@ -424,6 +453,7 @@ _PATCHES = {
         },
         'B',
         'Önemlilik; planlamada, risklerin belirlenmesinde, ileri prosedürlerin niteliği, zamanlaması ve kapsamının belirlenmesinde ve tespit edilen yanlışlıkların etkisinin değerlendirilmesinde kullanılır.',
+        'BDS 320 p.5-6',
     ),
     # düzey 3
     '0031': patch(
@@ -437,6 +467,7 @@ _PATCHES = {
         },
         'A',
         'Ara dönemde uygulanan prosedürlerin sonuçlarının dönem sonuna taşınabilmesi için denetçi kalan dönem için ek maddi doğrulama prosedürleri ya da kontrol testleriyle birlikte maddi doğrulama uygular.',
+        'BDS 330 p.12, 22',
     ),
     # düzey 2
     '0032': patch(
@@ -450,6 +481,7 @@ _PATCHES = {
         },
         'A',
         'Tamamlama aşamasında sonraki olaylar gözden geçirilir, yazılı beyanlar alınır, genel analitik inceleme yapılır, düzeltilmemiş yanlışlıklar ve süreklilik değerlendirilir. Müşteri kabulü sürecin başındadır.',
+        'BDS 300 p.6; BDS 450 p.11; BDS 520 p.6; BDS 560 p.6; BDS 570 p.17-18; BDS 580 p.10',
     ),
     # düzey 2
     '0033': patch(
@@ -463,6 +495,7 @@ _PATCHES = {
         },
         'C',
         "Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu (KGK), TFRS ve BDS'leri belirleyip yayımlar, bağımsız denetçi ve kuruluşları yetkilendirir ve gözetler.",
+        '660 sayılı KHK m.9',
     ),
     # düzey 2
     '0034': patch(
@@ -476,6 +509,7 @@ _PATCHES = {
         },
         'D',
         'Sınırlı güvence denetiminde güvence denetimi riski, makul güvence denetimine göre daha yüksek ancak kabul edilebilir bir düzeye indirilir ve sonuç olumsuz ifadeyle bildirilir.',
+        'GDS 3000 p.12',
     ),
     # düzey 2
     '0035': patch(
@@ -489,6 +523,7 @@ _PATCHES = {
         },
         'A',
         "TTK'ya göre denetçi her faaliyet dönemi için ve her hâlde görevini yerine getireceği dönem bitmeden genel kurul tarafından seçilir.",
+        'TTK m.399/1',
     ),
     # düzey 2
     '0036': patch(
@@ -502,6 +537,7 @@ _PATCHES = {
         },
         'C',
         'İç denetim, kurumun faaliyetlerine değer katmak ve geliştirmek için bağımsız ve objektif güvence ve danışmanlık faaliyetidir. Pay sahipleri adına kamuya görüş bildirilen yasal denetim bağımsız denetimdir.',
+        'Uluslararası İç Denetçiler Enstitüsü (IIA): iç denetim tanımı',
     ),
     # düzey 3
     '0037': patch(
@@ -515,6 +551,7 @@ _PATCHES = {
         },
         'D',
         'Konusuna göre sınıflama finansal tablo, uygunluk ve faaliyet denetimidir; kamu denetimi denetçinin statüsüne göre yapılan sınıflamadadır.',
+        'Denetim öğretisi: konusuna göre denetim türleri',
     ),
     # düzey 2
     '0038': patch(
@@ -528,6 +565,7 @@ _PATCHES = {
         },
         'E',
         'Bağımsız denetim faaliyeti, KGK tarafından yetkilendirilen bağımsız denetçiler ve denetim kuruluşlarınca yürütülür.',
+        '660 sayılı KHK m.2, 9; TTK m.400/1',
     ),
     # düzey 2
     '0039': patch(
@@ -541,6 +579,7 @@ _PATCHES = {
         },
         'C',
         'Denetim; ekonomik faaliyet ve olaylarla ilgili iddiaların önceden belirlenmiş ölçütlere uygunluk derecesini araştırmak ve sonuçları ilgililere bildirmek amacıyla tarafsız olarak kanıt toplayıp değerleyen sistematik bir süreçtir. Ölçüt denetçinin kişisel tercihine bırakılmaz.',
+        'Denetim öğretisi: denetimin genel kabul gören tanımı',
     ),
     # düzey 3
     '0040': patch(
@@ -554,6 +593,7 @@ _PATCHES = {
         },
         'E',
         'Denetçinin işi yürütecek yeterli teknik eğitim ve deneyime sahip olması genel standartlardan mesleki eğitim ve yeterlilik standardının gereğidir.',
+        'Genel kabul görmüş denetim standartları: genel standartlar',
     ),
     # düzey 3
     '0041': patch(
@@ -567,6 +607,7 @@ _PATCHES = {
         },
         'B',
         'Tarihî finansal bilgiler dışındaki konu bilgilerine, örneğin sürdürülebilirlik verilerine güvence sağlanması finansal tablo dışındaki güvence denetimidir.',
+        'GDS 3000 p.1; GDS 3410 p.2-3',
     ),
     # düzey 2
     '0042': patch(
@@ -580,6 +621,7 @@ _PATCHES = {
         },
         'C',
         'KGK standartları yayımlar, denetçileri yetkilendirir ve denetim faaliyetlerini gözetler; vergi incelemesi vergi idaresinin görevidir.',
+        '660 sayılı KHK m.9',
     ),
     # düzey 2
     '0043': patch(
@@ -593,6 +635,7 @@ _PATCHES = {
         },
         'D',
         'Tanımda sistematik süreç, tarafsız kanıt toplama ve değerleme, iddiaların önceden belirlenmiş ölçütlerle karşılaştırılması ve sonuçların ilgililere bildirilmesi yer alır. Danışmanlık denetimin tanım unsuru değildir.',
+        'Denetim öğretisi: denetimin genel kabul gören tanımı',
     ),
     # düzey 2
     '0044': patch(
@@ -606,6 +649,7 @@ _PATCHES = {
         },
         'D',
         'Denetçi mesleki yeterlilik, bağımsızlık, mesleki özen ve şüphecilik taşımalıdır; denetlenen şirkette pay sahipliği bağımsızlığı ortadan kaldırır.',
+        'TTK m.400/1; BDS 200 p.14-16',
     ),
     # düzey 2
     '0045': patch(
@@ -619,6 +663,7 @@ _PATCHES = {
         },
         'A',
         'Bağımsız denetim finansal bilginin güvenilirliğini artırır ve kullanıcı kararlarını destekler; ancak tabloları hazırlama sorumluluğu yönetimde kalır.',
+        'BDS 200 p.3-4',
     ),
     # düzey 2
     '0046': patch(
@@ -632,6 +677,7 @@ _PATCHES = {
         },
         'E',
         'Kamu kurumlarında görevli denetçilerce kamu adına yapılan denetim kamu denetimidir; Sayıştay denetimi buna örnektir.',
+        '6085 sayılı Kanun m.2, 36; Denetim öğretisi: denetçinin statüsüne göre denetim türleri',
     ),
     # düzey 3
     '0047': patch(
@@ -645,6 +691,7 @@ _PATCHES = {
         },
         'C',
         'Bağımsız denetim makul, sınırlı bağımsız denetim sınırlı güvence verir; derleme hizmeti güvence içermez.',
+        'BDS 200 p.5; SBDS 2410 p.7, 9; İHS 4410 p.6',
     ),
     # düzey 3
     '0048': patch(
@@ -658,6 +705,7 @@ _PATCHES = {
         },
         'A',
         'Risk odaklı yaklaşımın üç temel aşaması risk değerlendirme, riske karşılık ve raporlamadır; müşteri kabulü bu aşamalardan önce gelir.',
+        'BDS 315; BDS 330; BDS 700',
     ),
     # düzey 2
     '0049': patch(
@@ -671,6 +719,7 @@ _PATCHES = {
         },
         'E',
         'Planlama; işletmeyi ve çevresini anlama, önemliliği belirleme, riskleri değerlendirme ve genel strateji ile planı oluşturmayı içerir. Raporun yayımlanması son aşamadır.',
+        'BDS 300 p.2, 7-9; BDS 315 p.13; BDS 320 p.10',
     ),
     # düzey 2
     '0050': patch(
@@ -684,6 +733,7 @@ _PATCHES = {
         },
         'A',
         'Denetim süreci müşteri kabulü ve sözleşme, planlama ve risk değerlendirme, değerlendirilen risklere karşılık prosedürler ile tamamlama ve raporlama aşamalarından oluşur. Tabloları hazırlamak yönetimin işidir.',
+        'BDS 200 p.4; BDS 300; BDS 330; BDS 700',
     ),
     # düzey 2
     '0051': patch(
@@ -696,7 +746,8 @@ _PATCHES = {
             'E': 'Hile kaynaklı önemli yanlışlık için makul güvence elde eder',
         },
         'C',
-        'Denetçi, tabloların hata ya da hile kaynaklı önemli yanlışlık içermediğine dair makul güvence elde etmekle sorumludur; her hileyi tespit etmeyi garanti etmez.',
+        'Denetçi, tabloların hata ya da hile kaynaklı önemli yanlışlık içermediğine dair makul güvence elde etmekle sorumludur; her hileyi tespit etmeyi garanti etmez. Tespit ettiği hileyi, mevzuat yasaklamadıkça uygun yönetim kademesine bildirir.',
+        'BDS 240 p.5-6, 8, 18, 41',
     ),
     # düzey 2
     '0052': patch(
@@ -710,6 +761,7 @@ _PATCHES = {
         },
         'E',
         'Müşteri kabulünde yönetimin dürüstlüğü, bağımsızlık, yetkinlik ve kaynaklar ile denetimin ön şartları değerlendirilir. Örneklem büyüklüğü riske karşılık aşamasında belirlenir.',
+        'BDS 210 p.6; BDS 220 p.16-22, A51; BDS 530 p.7',
     ),
     # düzey 3
     '0053': patch(
@@ -723,6 +775,7 @@ _PATCHES = {
         },
         'D',
         'Yapısal kısıtlar finansal raporlamanın niteliğinden (tahmin ve muhakemeler), denetim prosedürlerinin niteliğinden (bilgi saklama, muvazaa, sınırlı yasal yetki) ve zamanlılık ile maliyetten kaynaklanır. Mesleki şüphecilik bir kısıt değil, denetçinin uyması gereken bir tutumdur.',
+        'BDS 200 A50-A53, A56',
     ),
     # düzey 3
     '0054': patch(
@@ -736,6 +789,7 @@ _PATCHES = {
         },
         'B',
         'Sözleşme hükümlerine uyumun araştırılması uygunluk denetimidir.',
+        'Denetim öğretisi: konusuna göre denetim türleri',
     ),
     # düzey 2
     '0055': patch(
@@ -744,11 +798,12 @@ _PATCHES = {
             'A': 'Denetim, muhasebe kayıtlarını oluşturur',
             'B': 'Muhasebe belgelerden tablolara doğru ilerler',
             'C': 'Denetim tablolardaki iddialardan başlar',
-            'D': 'Denetim kayıt ve belgelere doğru geriye gider',
+            'D': 'Denetim genel olarak kayıt ve belgelere geri gider',
             'E': 'Tabloları hazırlamak yönetimin sorumluluğudur',
         },
         'A',
-        'Muhasebe belgelerden kayıtlara ve finansal tablolara doğru ilerler; tabloları hazırlamak yönetimin sorumluluğudur. Denetim ise tablolardaki iddialardan başlayarak kayıt ve belgelere doğru geriye giden bir süreçtir; kayıt oluşturmaz.',
+        'Muhasebe belgelerden kayıtlara ve finansal tablolara doğru ilerler; tabloları hazırlamak yönetimin sorumluluğudur. Denetim ise tablolardaki iddialardan başlar ve genel olarak kayıt ve belgelere doğru geriye gider; tamlık testlerinde yön belgeden kayda doğrudur. Denetim kayıt oluşturmaz.',
+        'BDS 200 p.4; BDS 330 A47',
     ),
     # düzey 3
     '0056': patch(
@@ -762,6 +817,7 @@ _PATCHES = {
         },
         'C',
         'KGK standartları yayımlar ve denetçileri yetkilendirir; şirket yönetim kurulu üyelerini atamak görevi değildir.',
+        '660 sayılı KHK m.9',
     ),
     # düzey 2
     '0057': patch(
@@ -775,6 +831,7 @@ _PATCHES = {
         },
         'A',
         "KGK'nın kalite güvence incelemeleri, denetim kuruluşlarının standartlara ve mevzuata uygun çalışıp çalışmadığını ve denetim kalitesini gözetlemeyi amaçlar.",
+        '660 sayılı KHK m.9, 25',
     ),
     # düzey 2
     '0058': patch(
@@ -788,6 +845,7 @@ _PATCHES = {
         },
         'A',
         'Kasıt içermeyen yanlışlıklar hatadır; dikkatsizlik sonucu yanlış kayıt buna örnektir.',
+        'BDS 240 p.2',
     ),
     # düzey 2
     '0059': patch(
@@ -801,6 +859,7 @@ _PATCHES = {
         },
         'E',
         'Denetçi işletmenin sektörünü, düzenleyici çevresini, yapısını, faaliyetlerini, muhasebe politikalarını ve performans ölçütlerini anlar; işletme kararlarını vermek görevi değildir.',
+        'BDS 315 p.19',
     ),
     # düzey 3
     '0060': patch(
@@ -814,6 +873,7 @@ _PATCHES = {
         },
         'C',
         'Belirli kurallara, mevzuata ya da sözleşme hükümlerine uyulup uyulmadığının araştırılması uygunluk denetimidir; vergi incelemesi buna örnektir.',
+        'Denetim öğretisi: konusuna göre denetim türleri',
     ),
 }
 
