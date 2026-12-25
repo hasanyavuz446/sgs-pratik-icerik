@@ -47,11 +47,11 @@ STYLE_REF = "SGS Is Hukuku (gercek sinav yapisina kalibre: olay + kural uygulama
 ONEK = "ish-sozlesme-gen-"
 
 
-def patch(stem, options, answer, solution):
+def patch(stem, options, answer, solution, ref="4857 sayili Is Kanunu"):
     return {
         "stem": stem, "options": options, "answer": answer, "solution": solution,
         "source": {"kind": "generated", "styleRef": STYLE_REF,
-                   "legislationRef": "4857 sayili Is Kanunu"},
+                   "legislationRef": ref},
         "validYear": 2026, "mockExamId": None,
     }
 
@@ -156,14 +156,14 @@ _PATCHES = {
     '0009': patch(
         "Bir işveren, bir işçisiyle 6 ay süreli, başka bir işçisiyle ise 2 yıl süreli iş sözleşmesi yapmış; her ikisini de sözlü olarak kurmuştur. Buna göre 4857 sayılı Kanun'un şekle ilişkin kuralları bakımından aşağıdakilerden hangisi doğrudur?",
         {
-            'A': 'Her iki sözleşme de yazılı yapılmadığı için geçersizdir',
-            'B': 'Altı aylık sözleşme de bir yıldan kısa olduğu için yazılı yapılmalıydı',
-            'C': 'İki yıllık sözleşme yazılı yapılmadığı için kendiliğinden belirsiz süreli sözleşmeye dönüşür ve süre kaydı hükümsüz kalır',
+            'A': 'İki sözleşme bakımından da kanunda yazılı şekil zorunluluğu yoktur',
+            'B': 'Altı aylık sözleşme yazılı yapılmadığı için baştan itibaren hükümsüzdür',
+            'C': 'Altı aylık sözleşmede işverenin çalışma koşullarını gösteren belge verme yükümlülüğü yoktur',
             'D': 'Süresi ne olursa olsun iş sözleşmelerinde yazılı şekil geçerlilik koşuludur',
-            'E': 'İki yıllık sözleşmenin yazılı yapılması gerekirdi; ancak yazılı yapılmaması sözleşmeyi geçersiz kılmaz',
+            'E': 'İki yıllık sözleşmenin yazılı yapılması zorunluydu; ancak bu eksiklik iş ilişkisini geçersiz kılmaz',
         },
         'E',
-        '4857 md. 8: iş sözleşmesi kanunda aksi belirtilmedikçe özel bir şekle bağlı değildir. Süresi bir yıl ve daha fazla olan sözleşmelerin yazılı yapılması gerekir; ancak bu İSPAT şartıdır, geçerlilik şartı değildir. Yazılı yapılmaması sözleşmeyi geçersiz kılmaz ve belirsiz süreliye dönüştürmez. Yazılı sözleşme yapılmayan hâllerde işveren, iki ay içinde çalışma koşullarını gösteren bir belge vermekle yükümlüdür.',
+        '4857 md. 8: iş sözleşmesi, kanunda aksi belirtilmedikçe özel bir şekle bağlı değildir. Süresi bir yıl ve daha fazla olan iş sözleşmelerinin yazılı yapılması ise zorunludur. Kanun, yazılı yapılmayan hâllerde iş ilişkisini geçersiz saymaz; işverene en geç iki ay içinde çalışma koşullarını gösteren yazılı bir belge verme yükümlülüğü getirir. Yalnız süresi bir ayı geçmeyen belirli süreli sözleşmeler bu yükümlülüğün dışındadır; altı aylık sözleşme bu istisnaya girmez.',
     ),
     '0010': patch(
         'Bir işveren, sürekli nitelik taşıyan ve her yıl aynı biçimde yürütülen bir işte çalıştırdığı işçisiyle, objektif bir neden göstermeksizin bir yıllık belirli süreli iş sözleşmesi yapmıştır. Buna göre aşağıdakilerden hangisi doğrudur?',
@@ -202,16 +202,16 @@ _PATCHES = {
         '4857 md. 15: taraflarca iş sözleşmesine deneme kaydı konulduğunda süre en çok İKİ AY olabilir; ancak toplu iş sözleşmesiyle dört aya kadar uzatılabilir. İki ayı aşan kısım geçersizdir, kaydın tamamı değil. Deneme süresi içinde taraflar bildirim süresine gerek olmaksızın ve tazminatsız feshedebilir; işçinin çalıştığı günlerin ücreti saklıdır. Olayda fesih ikinci ayın sonunda, yani geçerli deneme süresi içinde yapılmıştır.',
     ),
     '0013': patch(
-        "Bir işveren, on dört yaşını doldurmuş ve ilköğretimini tamamlamış bir çocuğu, bedensel gelişimine uygun hafif bir işte çalıştırmak istemektedir. Aynı işyerinde on üç yaşında bir çocuğun da sanat eğitimi kapsamı dışında çalıştırılması gündeme gelmiştir.\n\n4857 sayılı Kanun'a göre bu durumla ilgili aşağıdakilerden hangisi yanlıştır?",
+        "Bir işveren, on dört yaşını doldurmuş ve ilköğretimini tamamlamış bir çocuğu, bedensel gelişimine uygun hafif bir işte çalıştırmak istemektedir. Aynı işyerinde on üç yaşında bir çocuğun da sanat, kültür ve reklam faaliyetleri dışındaki bir işte çalıştırılması gündeme gelmiştir.\n\n4857 sayılı Kanun'a göre bu durumla ilgili aşağıdakilerden hangisi yanlıştır?",
         {
             'A': 'Yasal temsilci izni ve hekim raporu varsa on üç yaşındaki çocuk da çalışabilir',
             'B': 'On beş yaşını doldurmamış çocukların çalıştırılması kural olarak yasaktır',
             'C': 'On dört yaşını doldurup ilköğretimini bitiren çocuk hafif işlerde çalışabilir',
             'D': 'On üç yaşındaki çocuk hafif iş istisnasına girmez',
-            'E': 'On sekiz yaşını doldurmamış işçilerin gece çalıştırılması yasaktır',
+            'E': 'Sanayiye ait işlerde on sekiz yaşını doldurmamış işçiler gece çalıştırılamaz',
         },
         'A',
-        '4857 md. 71: on beş yaşını doldurmamış çocukların çalıştırılması kural olarak yasaktır; ancak on dört yaşını doldurmuş ve zorunlu ilköğretimini tamamlamış çocuklar gelişimlerine engel olmayacak hafif işlerde çalıştırılabilir. On üç yaşındaki çocuk bu istisnaya girmez; izin ya da rapor bu sonucu değiştirmez. On sekiz yaşını doldurmamışların gece çalıştırılması yasaktır.',
+        '4857 md. 71: on beş yaşını doldurmamış çocukların çalıştırılması kural olarak yasaktır; ancak on dört yaşını doldurmuş ve zorunlu ilköğretimini tamamlamış çocuklar gelişimlerine engel olmayacak hafif işlerde çalıştırılabilir. On dört yaşını doldurmamış çocuklar yalnız sanat, kültür ve reklam faaliyetlerinde, yazılı sözleşme ve izinle çalıştırılabilir; olayda bu istisna yoktur. md. 73: sanayiye ait işlerde on sekiz yaşını doldurmamış çocuk ve genç işçilerin gece çalıştırılması yasaktır.',
     ),
     '0014': patch(
         'Bir işçi hakkında açılan davada, işçinin iş sözleşmesinden doğan yükümlülüklerini yerine getirip getirmediği tartışılmaktadır. İşveren, işçinin kendisine karşı bazı borçları bulunduğunu ileri sürmektedir. Buna göre aşağıdakilerden hangisi işçinin iş sözleşmesinden doğan borçlarından biri değildir?',
@@ -262,7 +262,7 @@ _PATCHES = {
         '4857 md. 5: işveren, esaslı sebepler olmadıkça tam süreli–kısmi süreli veya belirli süreli–belirsiz süreli işçi arasında farklı işlem yapamaz; aynı veya eşit değerde bir iş için cinsiyet nedeniyle daha düşük ücret kararlaştırılamaz. İhlalde işçi dört aya kadar ücreti tutarında tazminat ve yoksun bırakıldığı hakları talep edebilir. İSPAT YÜKÜ: işçi ihlali güçlü biçimde gösteren bir durumu ortaya koyduğunda, böyle bir ihlalin bulunmadığını ispat yükümlülüğü İŞVERENE geçer.',
     ),
     '0018': patch(
-        'Bir işveren, işçisine aylık ücretin bir bölümünü ayni olarak (konut tahsisi ve yemek bedeli) sağlamakta, kalan bölümünü ise banka aracılığıyla ödemektedir. İşçi, ayni yardımların ücret sayılmadığını ileri sürmektedir. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir işveren, işçisine aylık ücretini banka aracılığıyla ödemekte, bunun yanında konut ve yemek yardımı sağlamaktadır. İşveren, ayni yardımların ücretle hiçbir ilgisi bulunmadığını ileri sürmektedir. Buna göre aşağıdakilerden hangisi doğrudur?',
         {
             'A': 'Yemek ve konut gibi ayni yardımlar ücretin hesabında hiç dikkate alınmayan, tümüyle sosyal nitelikli yardımlardır',
             'B': 'Ücret kural olarak para ile ödenir; ancak ayni yardımlar geniş anlamda ücretin ekidir ve ücret niteliği taşıyabilir',
@@ -271,7 +271,8 @@ _PATCHES = {
             'E': 'Ücret yalnızca üçüncü kişiler tarafından sağlanan tutarları kapsar',
         },
         'B',
-        '4857 md. 32: ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve PARA İLE ÖDENEN tutardır. Ücret yabancı para ya da ayın olarak kararlaştırılamaz; ancak yemek, konut ve yol yardımı gibi ayni sağlamalar geniş anlamda ücretin ekleri sayılır. Ayrıca belirlenen sayının üzerinde işçi çalıştıran işyerlerinde ücretin bankadan ödenmesi zorunludur.',
+        '4857 md. 32: ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve PARA İLE ÖDENEN tutardır. Ücret kural olarak Türk parası ile ödenir; yabancı para olarak kararlaştırılmışsa ödeme günündeki rayice göre Türk parası ile ödenebilir. Yemek, konut ve yol yardımı gibi sürekli sağlamalar geniş anlamda ücretin ekleri sayılır. Türkiye genelinde en az üç işçi çalıştıran işverenler ücreti banka aracılığıyla ödemek zorundadır.',
+        '4857 sayılı İş Kanunu md. 32; ücretin bankalar aracılığıyla ödenmesine dair Yönetmelik md. 10',
     ),
     '0019': patch(
         'Bir işyerinde haftalık çalışma süresi 45 saat olarak uygulanmakta ve işyeri haftada altı gün faaliyet göstermektedir. İşveren, günlük çalışma süresini bir gün 12 saat olacak biçimde düzenlemek istemektedir. Buna göre aşağıdakilerden hangisi doğrudur?',
@@ -346,16 +347,16 @@ _PATCHES = {
         '4857 md. 53: hizmet süresi bir yıldan beş yıla kadar (beş yıl dâhil) olanlara 14 günden, beş yıldan fazla on beş yıldan az olanlara 20 günden, on beş yıl ve daha fazla olanlara 26 günden az yıllık ücretli izin verilemez. 3 yıl → 14, 9 yıl → 20, 17 yıl → 26 gün. Ayrıca 18 ve daha küçük yaştaki işçilerle 50 ve daha yukarı yaştaki işçilere verilecek izin 20 günden az olamaz; yer altı işlerinde süreler dörder gün artırılır.',
     ),
     '0025': patch(
-        'Bir işçinin işyerindeki kıdemi 8 yıldır ve işçi 42 yaşındadır. İşveren, bu işçinin yıllık iznini iki bölüme ayırarak kullandırmak istemekte; birinci bölümü 8 gün, ikinci bölümü 12 gün olarak planlamaktadır. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir işçinin işyerindeki kıdemi 8 yıldır ve işçi 42 yaşındadır. İşveren ile işçi, yıllık iznin iki bölüm hâlinde kullanılması konusunda anlaşmış; birinci bölümü 8 gün, ikinci bölümü 12 gün olarak planlamıştır. Buna göre aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'İşçinin izin süresi 20 gündür; bölümlerin sayısı taraf iradesine bırakıldığından planlama hukuka uygundur',
+            'A': 'İşçinin izin süresi 20 gündür; bölümlerden biri on günden az olmadığı için planlama hukuka uygundur',
             'B': 'İşçinin izin süresi 14 gündür ve planlama hukuka uygundur',
             'C': 'Yıllık izin, tarafların anlaşması olsa da bölümler hâlinde kullandırılamaz',
-            'D': 'İşçinin izin süresi 20 gündür; ancak bölümlerden biri 10 günden az olamayacağı için bu planlama yapılamaz',
+            'D': 'İşçinin izin süresi 20 gündür; ancak bölümlerin her biri en az on gün olacağından bu planlama yapılamaz',
             'E': 'İşçinin izin süresi 26 gündür ve bölümlerin sayısında sınır yoktur',
         },
-        'D',
-        '4857 md. 53: beş yıldan fazla on beş yıldan az kıdemi olan işçiye en az 20 gün izin verilir (8 yıl → 20 gün). md. 56: izin, tarafların anlaşmasıyla bölümler hâlinde kullandırılabilir; ancak bölümlerden BİRİ on günden aşağı olamaz. 8 + 12 planında hiçbir bölüm on günün altında görünmese de birinci bölüm 8 gündür ve bu sınırı ihlal eder.',
+        'A',
+        '4857 md. 53: hizmet süresi beş yıldan fazla, on beş yıldan az olan işçiye en az 20 gün izin verilir (8 yıl → 20 gün). md. 56: yıllık izin işveren tarafından bölünemez; ancak tarafların anlaşmasıyla, BİR BÖLÜMÜ on günden aşağı olmamak üzere bölümler hâlinde kullanılabilir. On gün koşulunu bölümlerden yalnız birinin sağlaması yeterlidir. 12 günlük bölüm bu koşulu karşıladığından 8 + 12 planı geçerlidir.',
     ),
     '0026': patch(
         "Bir işyerinde bir işçinin günlük çalışma süresi 7,5 saat, diğer bir işçinin ise 4 saattir. İşveren her iki işçiye de günde 15 dakika ara dinlenmesi vermektedir.\n\n4857 sayılı Kanun'a göre ara dinlenmesiyle ilgili aşağıdakilerden hangisi yanlıştır?",
@@ -382,16 +383,17 @@ _PATCHES = {
         "4857 md. 69: çalışma hayatında gece, en geç saat 20.00'de başlayarak en erken 06.00'ya kadar geçen ve her hâlde en fazla on bir saat süren dönemdir. İşçilerin gece çalışmaları YEDİ BUÇUK SAATİ GEÇEMEZ (turizm, özel güvenlik ve sağlık hizmeti gibi işlerde işçinin yazılı onayıyla istisna öngörülmüştür); genel bir 'dokuz saate uzatma' kuralı yoktur. md. 73: 18 yaşını doldurmamış çocuk ve genç işçilerin gece çalıştırılması yasaktır.",
     ),
     '0028': patch(
-        'Bir işyerinde risk değerlendirmesi yapılmamış, çalışanlara iş sağlığı ve güvenliği eğitimi verilmemiş ve koruyucu donanım temin edilmemiştir. İşveren, çalışanların da kendi güvenliklerinden sorumlu olduğunu, bu nedenle yükümlülüğün paylaşıldığını ileri sürmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        "Bir işyerinde risk değerlendirmesi yapılmamış, çalışanlara iş sağlığı ve güvenliği eğitimi verilmemiş ve koruyucu donanım temin edilmemiştir. İşveren, çalışanların da kendi güvenliklerinden sorumlu olduğunu, bu nedenle yükümlülüğün paylaşıldığını ileri sürmektedir. 6331 sayılı İş Sağlığı ve Güvenliği Kanunu'na göre aşağıdakilerden hangisi yanlıştır?",
         {
             'A': 'İşveren, çalışanlara iş sağlığı ve güvenliği eğitimi vermekle yükümlüdür',
             'B': 'İşveren, çalışanların iş sağlığı ve güvenliğini sağlamak için gerekli her türlü önlemi almakla yükümlüdür',
-            'C': 'İşveren risk değerlendirmesi yapmak ve yaptırmakla yükümlüdür',
+            'C': 'İşveren risk değerlendirmesi yapmak veya yaptırmakla yükümlüdür',
             'D': 'Çalışanların kendi güvenliklerine ilişkin yükümlülükleri, işverenin sorumluluğunu bu oranda azaltır',
             'E': 'İş sağlığı ve güvenliği önlemlerinin maliyeti çalışanlara yansıtılamaz',
         },
         'D',
-        '6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 4 ve 19: işveren çalışanların sağlık ve güvenliğini sağlamak için gerekli her türlü önlemi almak, risk değerlendirmesi yapmak ve eğitim vermekle yükümlüdür; md. 4/2 uyarınca çalışanların yükümlülükleri işverenin sorumluluğunu ETKİLEMEZ. md. 19/3: önlemlerin maliyeti çalışanlara yansıtılamaz.',
+        '6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 4: işveren, eğitim ve bilgi verilmesi dâhil her türlü tedbiri alır, risk değerlendirmesi yapar veya yaptırır. md. 4/3 uyarınca çalışanların iş sağlığı ve güvenliği alanındaki yükümlülükleri işverenin sorumluluklarını ETKİLEMEZ. md. 4/4: işveren, tedbirlerin maliyetini çalışanlara yansıtamaz.',
+        '6331 sayılı İş Sağlığı ve Güvenliği Kanunu md. 4',
     ),
     '0029': patch(
         'Çalışma süreleri ve izinler ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. Yıllık ücretli izne hak kazanmak için en az altı ay çalışmış olmak yeterlidir. II. Genel bakımdan haftalık çalışma süresi en çok kırk beş saattir. III. Fazla çalışma, haftalık kırk beş saati aşan çalışmadır. IV. Ara dinlenmeleri çalışma süresinden sayılır.',
@@ -499,7 +501,8 @@ _PATCHES = {
             'E': 'İşçi, kendisine teslim edilen araç ve gereçler bakımından kusursuz sorumluluk esasına tabi olduğundan meydana gelen her zarardan kusuru aranmaksızın sorumludur',
         },
         'C',
-        "TBK md. 396 ve 400: işçi, yüklendiği işi özenle yapmak ve işverenin haklı çıkarını korumakla yükümlüdür; işverene kusuruyla verdiği zarardan sorumludur. Sorumluluğun belirlenmesinde işin tehlikeli olup olmadığı, uzmanlığı ve işçiden beklenen yetenek gözetilir. Kusursuz sorumluluk söz konusu değildir; ayrıca ücretten kesinti 4857 md. 35'teki dörtte bir sınırına tabidir.",
+        'TBK md. 396 ve 400: işçi, yüklendiği işi özenle yapmak ve işverenin haklı menfaatini korumakla yükümlüdür; işverene kusuruyla verdiği zarardan sorumludur. Sorumluluğun belirlenmesinde işin tehlikeli olup olmaması, uzmanlığı ve eğitimi gerektirip gerektirmemesi ile işçinin yetenek ve nitelikleri gözetilir. Kusursuz sorumluluk söz konusu değildir. İşveren, zararını işçinin rızası olmadıkça ücretten takas edemez; yalnız işçinin kasten verdiği, yargı kararıyla sabit zarar, ücretin haczedilebilir kısmı kadar takas edilebilir (TBK md. 407).',
+        '6098 sayılı TBK md. 396, 400, 407',
     ),
     '0039': patch(
         'İş sözleşmesi türleri ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. Belirli süreli iş sözleşmesi, objektif bir neden bulunmasa da tarafların anlaşmasıyla yapılabilir. II. Kısmi süreli iş sözleşmesiyle çalışan işçi, ayrımı haklı kılan bir neden olmadıkça tam süreli emsal işçiye göre farklı işleme tabi tutulamaz. III. Çağrı üzerine çalışmada sözleşmenin yazılı yapılması gerekir. IV. Deneme süresi, toplu iş sözleşmesi bulunmayan işyerlerinde dört aya kadar kararlaştırılabilir.',
@@ -531,11 +534,12 @@ _PATCHES = {
             'A': 'Ücret kesme cezasının işçiye derhâl ve nedenleriyle birlikte bildirilmesi gerekir',
             'B': 'İşveren, işçinin verdiği zarar tutarını ücretten sınırsız biçimde takas edebilir',
             'C': 'Kesilen ücret cezaları işçilerin eğitimi ve sosyal hizmetleri için kullanılır',
-            'D': 'İşçi ücretinin dörtte birinden fazlası haczedilemez, başkasına devredilemez ve takas edilemez',
+            'D': 'İşçinin aylık ücretinin kural olarak dörtte birinden fazlası haczedilemez ve başkasına devredilemez',
             'E': 'Ücret kesme cezası bir ayda iki gündelikten fazla olamaz',
         },
         'B',
-        "4857 md. 35: işçinin aylık ücretinin DÖRTTE BİRİNDEN fazlası haczedilemez, başkasına devredilemez ve takas edilemez (nafaka borcu ayrıktır). 12.000 ₺ kesinti, 30.000 ₺'nin dörtte biri olan 7.500 ₺'yi aşar. md. 38: ücret kesme cezası bir ayda iki gündelikten fazla olamaz ve işçiye derhâl nedenleriyle bildirilir; kesilen tutarlar Çalışma ve Sosyal Güvenlik Bakanlığı hesabına yatırılarak işçilerin eğitimi ve sosyal hizmetleri için kullanılır.",
+        "TBK md. 407: işveren, işçiden olan alacağını işçinin rızası olmadıkça ücret borcuyla takas edemez; yalnız işçinin kasten verdiği, yargı kararıyla sabit zarardan doğan alacak, ücretin haczedilebilir kısmı kadar takas edilebilir. 4857 md. 35: aylık ücretin dörtte birinden fazlası haczedilemez, başkasına devir ve temlik olunamaz (nafaka alacaklılarının hakları saklıdır). Buna göre istisna uygulansa bile sınır 30.000 / 4 = 7.500 ₺'dir; 12.000 ₺'lik kesinti bunu da aşar. md. 38: ücret kesme cezası bir ayda iki gündelikten fazla olamaz, işçiye derhâl nedenleriyle bildirilir ve işçilerin eğitimi ile sosyal hizmetleri için kullanılır.",
+        '4857 sayılı İş Kanunu md. 35, 38; 6098 sayılı TBK md. 407',
     ),
     '0042': patch(
         'Bir işveren, işin niteliği süreklilik gösterdiği hâlde işçisiyle art arda üç kez birer yıllık belirli süreli iş sözleşmesi yapmış, her defasında esaslı bir neden göstermemiştir. Üçüncü yılın sonunda sözleşmenin süresinin dolduğunu bildirerek ilişkiyi sona erdirmiştir. Buna göre aşağıdakilerden hangisi doğrudur?',
@@ -590,12 +594,12 @@ _PATCHES = {
         {
             'A': 'Belgenin vaktinde verilmemesinden zarar gören işçi tazminat isteyebilir',
             'B': 'Çalışma belgesi yalnızca işveren tarafından haklı nedenle feshedilen işçilere verilir',
-            'C': 'Belgede doğru olmayan bilgi bulunmasından zarar gören üçüncü kişiler de tazminat isteyebilir',
+            'C': 'Belgedeki yanlış bilgiden zarar gören yeni işveren de eski işverenden tazminat isteyebilir',
             'D': 'İşten ayrılan işçiye, işinin türünü ve süresini gösteren bir çalışma belgesi verilir',
             'E': 'Çalışma belgesi düzenlenmesi işverenin yükümlülüğüdür',
         },
         'B',
-        '4857 md. 28: işten ayrılan işçiye, işveren tarafından işinin çeşidinin ne olduğunu ve süresini gösteren bir belge verilir. Belge her türlü resim ve harçtan muaftır. Belgenin vaktinde verilmemesinden veya belgede doğru olmayan bilgi bulunmasından zarar gören işçi ya da işçiyi işine alan yeni işveren, eski işverenden tazminat isteyebilir. Belge, fesih türüne veya kime ait olduğuna bakılmaksızın verilir.',
+        '4857 md. 28: işten ayrılan işçiye, işveren tarafından işinin çeşidinin ne olduğunu ve süresini gösteren bir belge verilir. Belge her türlü resim ve harçtan muaftır. Belgenin vaktinde verilmemesinden veya belgede doğru olmayan bilgi bulunmasından zarar gören işçi ya da işçiyi işine alan yeni işveren, eski işverenden tazminat isteyebilir. Belge, sözleşmenin hangi nedenle sona erdiğine bakılmaksızın verilir.',
     ),
     '0048': patch(
         'Bir işyeri, tüm bölümleriyle birlikte bir başka işverene devredilmiştir. Devir tarihinde işyerinde çalışan bir işçinin birikmiş kıdem tazminatı ve ücret alacakları bulunmaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?',
@@ -622,7 +626,7 @@ _PATCHES = {
         "4857 md. 4: aile ekonomisi sınırları içinde kalan tarımla ilgili her çeşit yapı işleri, bir ailenin üyeleri ve üçüncü dereceye kadar hısımları arasında dışarıdan başka biri katılmayarak evlerde ve el sanatlarının yapıldığı işler bu Kanunun kapsamı dışındadır. Diğer seçenekler İş Kanunu'na tabi işyerleridir.",
     ),
     '0050': patch(
-        'İş sözleşmesi ve çalışma koşulları ile ilgili aşağıdaki ifadelerden hangileri doğrudur? I. Fazla çalışma ücreti, normal saat ücretinin yüzde elli fazlasıyla ödenir. II. Deneme süresi en çok dört ay olarak kararlaştırılabilir. III. İşyeri devrinde iş sözleşmeleri bütün hak ve borçlarıyla devralana geçer. IV. Çalışma koşullarında esaslı değişiklik işçiye sözlü olarak bildirilebilir.',
+        'İş sözleşmesi ve çalışma koşulları ile ilgili aşağıdaki ifadelerden hangileri doğrudur? I. Fazla çalışma ücreti, kural olarak normal saat ücretinin yüzde elli fazlasıyla ödenir. II. Deneme süresi bireysel iş sözleşmesiyle dört ay olarak kararlaştırılabilir. III. İşyeri devrinde iş sözleşmeleri kural olarak bütün hak ve borçlarıyla devralana geçer. IV. Çalışma koşullarında esaslı değişiklik işçiye sözlü olarak bildirilebilir.',
         {
             'A': 'I, II ve III',
             'B': 'III ve IV',
@@ -631,7 +635,7 @@ _PATCHES = {
             'E': 'II ve IV',
         },
         'D',
-        'I doğrudur (4857 md. 41). III doğrudur (md. 6). II YANLIŞ: md. 15 uyarınca deneme süresi en çok İKİ AY olup yalnızca toplu iş sözleşmesiyle dört aya kadar uzatılabilir. IV YANLIŞ: md. 22 esaslı değişikliğin YAZILI bildirilmesini arar; aksi hâlde değişiklik işçiyi bağlamaz.',
+        'I doğrudur (4857 md. 41). III doğrudur (md. 6). II YANLIŞ: md. 15 uyarınca deneme süresi iş sözleşmesinde en çok İKİ AY olabilir; dört aya kadar uzatma ancak toplu iş sözleşmesiyle mümkündür. IV YANLIŞ: md. 22 esaslı değişikliğin YAZILI bildirilmesini arar; aksi hâlde değişiklik işçiyi bağlamaz.',
     ),
     '0051': patch(
         "Bir işyerinde çalışan işçi, yedi günlük bir zaman dilimi içinde kesintisiz 20 saat dinlendirilmiş; işveren bu sürenin yeterli olduğunu ileri sürmüştür. İşçi o hafta kanunen çalışması gereken günlerde çalışmıştır.\n\n4857 sayılı Kanun'a göre hafta tatiliyle ilgili aşağıdakilerden hangisi yanlıştır?",
@@ -667,7 +671,7 @@ _PATCHES = {
             'E': 'İşçilerin hakları kısıtlanamaz; aksi düzenleme muvazaa karinesi doğurur',
         },
         'A',
-        '4857 md. 2/7: asıl işin bölünerek alt işverene verilmesi, işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektirme koşulu yoksa mümkün değildir. Daha önce o işyerinde çalışmış olanlar alt işveren işçisi olarak çalıştırılamaz. Muvazaa tespit edilirse işçiler BAŞLANGIÇTAN İTİBAREN asıl işverenin işçisi sayılır.',
+        '4857 md. 2: işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işler dışında asıl iş bölünerek alt işverene verilemez. Asıl işverenin işçilerinin alt işverence işe alınarak çalıştırılmaya devam ettirilmesi suretiyle hakları kısıtlanamaz; ayrıca daha önce o işyerinde çalıştırılan bir kimse İLE alt işveren ilişkisi kurulamaz. Aksi hâlde ilişkinin muvazaaya dayandığı kabul edilir ve alt işverenin işçileri BAŞLANGIÇTAN İTİBAREN asıl işverenin işçisi sayılır.',
     ),
     '0055': patch(
         'Bir işyerinde gerekli iş sağlığı ve güvenliği önlemleri alınmamış, bu nedenle bir işçi iş kazası geçirerek yaralanmıştır. İşveren, işçinin de dikkatsiz davrandığını ve koruyucu ekipmanı kullanmadığını ileri sürmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',

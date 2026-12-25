@@ -647,10 +647,10 @@ T3.sayisal("VUK md. 219",
 
 hc3 = 90_000 / 3
 T3.sayisal("6183 md. 71",
-    "Amme borçlusu Bay (N)’nin 2026 yılındaki aylık net emekli aylığı 90.000 ₺ olup asgari ücretin üzerindedir. Tahsil dairesi bu aylığa "
-    f"haciz koyacaktır.\n\n{A}, aylıktan haczedilebilecek en yüksek tutar kaç ₺’dir?",
+    "Amme borçlusu Bay (N), (KLM) A.Ş.’de ücretli çalışmaktadır. 2026 yılındaki aylık net ücreti 90.000 ₺ olup asgari ücretin üzerindedir. Tahsil dairesi bu ücrete "
+    f"haciz koyacaktır.\n\n{A}, aylık ücretten haczedilebilecek en yüksek tutar kaç ₺’dir?",
     tl(hc3), secenekler(hc3, 90_000 / 4, 9_000, 45_000, 90_000),
-    "6183 md. 71'e göre emeklilik aylıkları kısmen haczolunabilir; haczolunacak miktar üçte birden çok, dörtte birden az "
+    "6183 md. 71'e göre ücretler kısmen haczolunabilir; haczolunacak miktar üçte birden çok, dörtte birden az "
     "olamaz: en fazla 90.000 / 3 = 30.000 ₺.", lesson=VUK, topic="vergilendirme_sureci", zorluk="hard")
 
 T3.q("VUK md. 370/b, Ek md. 1",

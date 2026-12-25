@@ -79,7 +79,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0004': patch(
-        "Lafzı açık olmayan bir vergi kanunu hükmünün uygulanmasında VUK'un 3. maddesinde sayılan ölçütlerden biri aşağıdakilerden hangisi değildir?",
+        "VUK'un 3. maddesinin (A) bendinde, vergi kanunlarının uygulanması için yer verilen ölçütlerden biri aşağıdakilerden hangisi değildir?",
         {
             'A': 'Hükmün diğer maddelerle bağlantısı',
             'B': 'Hükmün kanunun yapısındaki yeri',
@@ -88,7 +88,7 @@ _PATCHES = {
             'E': 'Kanunun lafzı ve ruhu',
         },
         'D',
-        "VUK m. 3/A'ya göre vergi kanunları **lafzı ve ruhu** ile hüküm ifade eder. Lafzın açık olmadığı hâllerde hükümler **konuluşundaki maksat**, **kanunun yapısındaki yeri** ve **diğer maddelerle olan bağlantısı** gözönünde tutularak uygulanır. 'Şüphede mükellef lehine' yorum VUK'ta sayılan bir ölçüt değildir.",
+        "VUK m. 3/A'ya göre vergi kanunları **lafzı ve ruhu** ile hüküm ifade eder. Lafzın açık olmadığı hâllerde hükümler **konuluşundaki maksat**, **kanunun yapısındaki yeri** ve **diğer maddelerle olan bağlantısı** gözönünde tutularak uygulanır. 'Şüphede mükellef lehine' yorum maddede yer alan bir ölçüt değildir.",
         '213 sayılı VUK m. 3/A',
     ),
     # düzey 3
@@ -191,7 +191,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0012': patch(
-        "10 Mart 2026'da tebliğ edilen bir ihbarnameye karşı 30 günlük dava açma süresi vardır. Bu süre hangi gün biter? (Aradaki günlerde süreyi etkileyen tatil yoktur.)",
+        "10 Mart 2026'da tebliğ edilen bir vergi ihbarnamesine karşı vergi mahkemesinde 30 gün içinde dava açılabilmektedir. Bu süre hangi gün biter? (Aradaki günlerde süreyi etkileyen tatil yoktur.)",
         {
             'A': '31 Mart 2026',
             'B': '9 Nisan 2026',
@@ -200,8 +200,8 @@ _PATCHES = {
             'E': '10 Nisan 2026',
         },
         'B',
-        "VUK m. 18/1'e göre süre gün olarak belirlenmişse **başladığı gün hesaba katılmaz** ve son günün tatil saatinde biter. Sayım 11 Mart'tan başlar: Mart'ta 21 gün, Nisan'da 9 gün; otuzuncu gün **9 Nisan 2026**'dır (Perşembe).",
-        '213 sayılı VUK m. 18/1',
+        "İYUK m. 7'ye göre vergi mahkemelerinde dava açma süresi 30 gündür. m. 8/1 uyarınca süre, **tebliği izleyen günden** işlemeye başlar; tebliğ günü sayılmaz. Sayım 11 Mart'tan başlar: Mart'ta 21 gün, Nisan'da 9 gün; otuzuncu gün **9 Nisan 2026**'dır (Perşembe).",
+        '2577 sayılı İYUK m. 7, 8',
     ),
     # düzey 3
     '0013': patch(
@@ -289,7 +289,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0019': patch(
-        'Aşağıdakilerden hangisi vergi yükümlülüğü doğurabilecek bir kaynak değildir?',
+        'Aşağıdakilerden hangisi vergi hukukunun bağlayıcı kaynaklarından biri değildir?',
         {
             'A': 'Anayasa',
             'B': 'Usulüne göre yürürlüğe konulmuş uluslararası anlaşma',
@@ -298,7 +298,7 @@ _PATCHES = {
             'E': 'Örf ve âdet',
         },
         'E',
-        "Anayasa m. 73/3'teki kanunilik ilkesi gereği vergi yükümlülüğü **ancak kanunla veya kanunun sınırlarını çizdiği yetkiye dayanan düzenlemelerle** doğar. **Örf ve âdet** vergi hukukunda yükümlülük doğuran bir kaynak değildir.",
+        "Vergi hukukunun başlıca bağlayıcı kaynakları Anayasa, kanunlar, usulüne göre yürürlüğe konulmuş uluslararası anlaşmalar ve kanunun verdiği yetkiyle çıkarılan düzenlemelerdir. Anayasa m. 73'e göre vergi **kanunla** konulur, değiştirilir veya kaldırılır; Cumhurbaşkanına ancak muaflık, istisna, indirim ve oranlarda, kanunun belirttiği sınırlar içinde değişiklik yetkisi verilebilir. Kanunilik ilkesi nedeniyle **örf ve âdet** bağlayıcı bir kaynak değildir.",
         'Vergi hukuku temel kavramlar: kaynaklar',
     ),
     # düzey 1
@@ -574,12 +574,12 @@ _PATCHES = {
             'A': 'Kimseyi bağlamaz, yol gösterir',
             'B': 'Davanın taraflarını bağlar, başkalarını bağlamaz',
             'C': 'Kanunları yürürlükten kaldırır',
-            'D': 'Benzer konularda idareyi ve idari yargı mercilerini bağlar',
+            'D': 'Danıştay daire ve kurullarını, idari mahkemeleri ve idareyi bağlar',
             'E': 'Maliye Bakanlığını bağlar, vergi mahkemeleri ve Danıştay dairelerini bağlamaz',
         },
         'D',
-        "Danıştay Kanunu'na göre **içtihatları birleştirme kararları**, benzer konularda Danıştay dava daireleri ve idari dava daireleri kurulları ile **idare mahkemeleri ve idare için bağlayıcıdır**. Bu nedenle vergi hukukunun yargısal kaynakları arasında bağlayıcı nitelik taşır.",
-        'Vergi hukuku temel kavramlar: yargısal kaynaklar',
+        "2575 sayılı Danıştay Kanunu m. 40/4'e göre içtihatları birleştirme kararlarına **Danıştay daire ve kurulları ile idari mahkemeler ve idare uymak zorundadır**. Vergi mahkemeleri de bu kapsamdadır. Bu nedenle bu kararlar vergi hukukunun yargısal kaynakları arasında bağlayıcı niteliktedir.",
+        '2575 sayılı Danıştay Kanunu m. 40/4',
     ),
     # düzey 1
     '0040': patch(

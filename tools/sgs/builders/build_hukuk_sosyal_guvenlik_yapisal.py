@@ -1265,12 +1265,12 @@ _OLUMSUZ_TUR = {
         {
             'A': 'Sosyal sigorta prim esasına dayanır',
             'B': 'Primler sigortalı ve işveren hisselerinden oluşur',
-            'C': 'Devlet katkısı prim finansmanını tamamlar',
+            'C': 'Genel sağlık sigortası için de prim alınır',
             'D': 'Primsiz rejim doğrudan bütçeden finanse edilir',
             'E': 'Sistem bütçeden karşılanır; prim tahsili biçimseldir',
         },
         'E',
-        'Sosyal sigorta, karşılığında prim ödenen bir güvence sistemidir: 5510 md. 79 ve 81 uyarınca primler sigortalı ve işveren hisselerinden oluşur; devlet katkısı bu finansmanı tamamlar. Primsiz rejim (sosyal yardım ve hizmetler) ise doğrudan bütçeden finanse edilir.',
+        'Sosyal sigorta, karşılığında prim ödenen bir güvence sistemidir: 5510 md. 79 uyarınca Kurum, kısa ve uzun vadeli sigortalar ile genel sağlık sigortası için prim almak, ilgililer de prim ödemek zorundadır; md. 81 primin sigortalı ve işveren hisselerini belirler. Primsiz rejim (sosyal yardım ve hizmetler) ise doğrudan bütçeden finanse edilir.',
     ),
     '0049': patch(
         "Zorunlu sigortalılığı sona eren ve başka bir sigortalının bakmakla yükümlü olduğu kişi sayılmayan A, Türkiye'de ikamet etmeye devam etmektedir. Gelir testi sonucunda aile içindeki kişi başına düşen geliri kanuni eşiğin üzerinde belirlenmiştir.\n\nGenel sağlık sigortasıyla ilgili aşağıdakilerden hangisi yanlıştır?",
