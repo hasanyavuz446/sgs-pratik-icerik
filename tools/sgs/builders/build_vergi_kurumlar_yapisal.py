@@ -583,7 +583,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0040': patch(
-        "2015'ten beri faaliyette olan ve indirimli oran veya yatırım teşviki kullanmayan (M) A.Ş.'nin 2026 ticari bilanço kârı 800.000 ₺, kanunen kabul edilmeyen giderleri 200.000 ₺'dir. Şirket, iştirak hissesi satışından doğan 700.000 ₺'lik kazancına m. 5/1-e istisnasını uygulamıştır. Ödenmesi gereken kurumlar vergisi kaçtır?",
+        "2015'ten beri faaliyette olan ve indirimli oran veya yatırım teşviki kullanmayan (M) A.Ş.'nin 2026 ticari bilanço kârı 800.000 ₺, kanunen kabul edilmeyen giderleri 200.000 ₺'dir. Şirket, bu kâra dâhil 1.400.000 ₺'lik iştirak hissesi satış kazancının m. 5/1-e uyarınca istisna edilen %50'sini (700.000 ₺) indirmiştir. Ödenmesi gereken kurumlar vergisi kaçtır?",
         {
             'A': '30.000 ₺',
             'B': '75.000 ₺',
@@ -592,7 +592,7 @@ _PATCHES = {
             'E': '80.000 ₺',
         },
         'C',
-        "Normal hesap: (800.000 + 200.000 − 700.000) × %25 = 75.000 ₺. KVK m. 32/C'ye göre hesaplanan vergi, indirim ve istisnalar düşülmeden önceki kurum kazancının (ticari bilanço kârı + KKEG = 1.000.000 ₺, m. 32/C/6) **%10'undan az olamaz**: 100.000 ₺. Asgari vergi matrahından düşülebilecek istisnalar m. 32/C/2'de sayılmıştır; iştirak hissesi satış kazancı istisnası (m. 5/1-e) bunlar arasında olmadığından 700.000 ₺ düşülmez. Ödenecek vergi 100.000 ₺'dir. 80.000 ₺ KKEG'nin tabana eklenmemesinin, 250.000 ₺ ise istisnanın normal vergi hesabında da düşülmemesinin sonucudur.",
+        "İstisna tutarı, 9160 sayılı CK ile belirlenen %50 oranına göre 1.400.000 × %50 = 700.000 ₺'dir. Normal hesap: (800.000 + 200.000 − 700.000) × %25 = 75.000 ₺. KVK m. 32/C'ye göre hesaplanan vergi, indirim ve istisnalar düşülmeden önceki kurum kazancının (ticari bilanço kârı + KKEG = 1.000.000 ₺, m. 32/C/6) **%10'undan az olamaz**: 100.000 ₺. Asgari vergi matrahından düşülebilecek istisnalar m. 32/C/2'de sayılmıştır; iştirak hissesi satış kazancı istisnası (m. 5/1-e) bunlar arasında olmadığından 700.000 ₺ düşülmez. Ödenecek vergi 100.000 ₺'dir. 80.000 ₺ KKEG'nin tabana eklenmemesinin, 250.000 ₺ ise istisnanın normal vergi hesabında da düşülmemesinin sonucudur.",
         '5520 sayili Kurumlar Vergisi Kanunu m. 32/C/1, 2, 6',
     ),
     # düzey 3

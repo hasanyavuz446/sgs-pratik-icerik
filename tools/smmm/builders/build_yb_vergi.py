@@ -322,15 +322,15 @@ T2.q("GVK md. 40",
     "Md. 40/4'e göre işle ilgili olmak ve işin önem ve genişliğiyle mütenasip bulunmak şartıyla seyahat ve ikamet giderleri "
     "ticari kazancın tespitinde indirilebilir.", lesson=GV, topic="gelir_unsurlari", zorluk="easy")
 
-ak2 = 12_000_000 * 0.10
-T2.sayisal("KVK md. 5/1-e, 32/C",
+ak2 = max((12_000_000 - 10_000_000 * 0.50) * 0.25, 12_000_000 * 0.10)  # istisna oranı %50: 9160 sayılı CK
+T2.sayisal("KVK md. 5/1-e, 32/C; 9160 sayılı Cumhurbaşkanı Kararı",
     "Tam mükellef (FGH) A.Ş.’nin 2025 ticari bilanço kârı 12.000.000 ₺ olup bunun 10.000.000 ₺’si üç yıldır aktifinde bulunan "
-    "iştirak hisselerinin satış kazancıdır. Şirket istisna şartlarını sağlamaktadır; KKEG ve zarar yoktur. Şirket 2012’den "
+    "iştirak hisselerinin satış kazancıdır. Şirket satış kazancı istisnasının şartlarını sağlamaktadır; KKEG ve zarar yoktur. Şirket 2012’den "
     f"beri faaliyettedir.\n\n{KV}, (FGH) A.Ş.’nin 2025 hesap dönemi için ödeyeceği kurumlar vergisi kaç ₺’dir?",
-    tl(ak2), secenekler(ak2, 4_500_000 * 0.25, 2_000_000 * 0.25, 12_000_000 * 0.25, 4_500_000 * 0.10),
-    "Md. 5/1-e'ye göre satış kazancının %75'i (7.500.000 ₺) istisnadır; normal matrah 4.500.000 ₺, vergi 1.125.000 ₺. Md. "
-    "32/C'ye göre asgari vergi (ticari kâr + KKEG) × %10 = 1.200.000 ₺'dir ve md. 5/1-e istisnası asgari vergi matrahından "
-    "düşülebilecekler arasında sayılmaz; yüksek olan 1.200.000 ₺ ödenir.", lesson=KVG, topic="kurum_kazanci", zorluk="hard")
+    tl(ak2), secenekler(ak2, 4_500_000 * 0.25, 2_000_000 * 0.25, 12_000_000 * 0.25, 12_000_000 * 0.10),
+    "Md. 5/1-e istisnası 9160 sayılı Cumhurbaşkanı Kararıyla %50 olarak uygulanır (5.000.000 ₺); normal matrah 7.000.000 ₺, "
+    "vergi 1.750.000 ₺. Md. 32/C'ye göre asgari vergi (ticari kâr + KKEG) × %10 = 1.200.000 ₺'dir ve md. 5/1-e istisnası asgari vergi matrahından "
+    "düşülebilecekler arasında sayılmaz; yüksek olan 1.750.000 ₺ ödenir.", lesson=KVG, topic="kurum_kazanci", zorluk="hard")
 
 T2.sayisal("KVK md. 12",
     "Tam mükellef (IJK) A.Ş.’nin 2025 hesap dönemi başı öz sermayesi 1.000.000 ₺’dir. Şirket yıl içinde ortağı Bay (F)’den "
@@ -653,8 +653,9 @@ T3.sayisal("6183 md. 71",
     "6183 md. 71'e göre emeklilik aylıkları kısmen haczolunabilir; haczolunacak miktar üçte birden çok, dörtte birden az "
     "olamaz: en fazla 90.000 / 3 = 30.000 ₺.", lesson=VUK, topic="vergilendirme_sureci", zorluk="hard")
 
-T3.q("VUK Ek md. 1",
-    "(DEF) A.Ş. hakkında yapılan ön tespit üzerine izaha davet edilmiş, izah yetersiz bulunmuş ve şartlar yerine getirilerek "
+T3.q("VUK md. 370/b, Ek md. 1",
+    "(DEF) A.Ş.’ye, sahte belge kullanmış olabileceğine dair ön tespite ilişkin yazı tebliğ edilmiştir. Şirket otuz gün içinde "
+    "beyannamelerini düzeltmiş, vergiyi zammıyla birlikte ödemiş ve adına md. 370/b uyarınca "
     f"%20 oranında vergi ziyaı cezası kesilmiştir.\n\n{V26}, bu cezanın uzlaşmaya konu edilmesi hakkında aşağıdakilerden "
     "hangisi doğrudur?",
     "Bu ceza uzlaşmaya konu edilemez.",
@@ -663,7 +664,7 @@ T3.q("VUK Ek md. 1",
      "Ceza uzlaşmada tamamen kaldırılır.",
      "Ceza uzlaşmada yarı oranında indirilir."],
     "Ek md. 1'e göre md. 370/b kapsamında ön tespite ilişkin yazı tebliğ edilen mükelleflere bu maddeye göre kesilen ceza "
-    "uzlaşma kapsamı dışında tutulmuştur.", lesson=VH, topic="vergi_uyusmazliklari", zorluk="hard")
+    "uzlaşma kapsamı dışında tutulmuştur. Bu yol, sahte veya yanıltıcı belge kullanmaya ilişkin sınırlı ön tespitlere özgüdür.", lesson=VH, topic="vergi_uyusmazliklari", zorluk="hard")
 
 dk3 = 20_000 * 24 * 0.00189
 T3.sayisal("DVK (1) sayılı tablo",

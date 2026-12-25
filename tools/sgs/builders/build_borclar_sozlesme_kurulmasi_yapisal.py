@@ -233,7 +233,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0015': patch(
-        "İşveren B, çalışanı A'nın 20.000 ₺ zimmete para geçirdiğini öğrenmiş ve savcılığa şikâyet edeceğini söyleyerek A'ya 60.000 ₺'lik bir borç senedi imzalatmıştır.\n\nTBK'ya göre bu durumla ilgili aşağıdakilerden hangisi yanlıştır?",
+        "İşveren B, çalışanı A'nın 20.000 ₺ zimmete para geçirdiğini öğrenmiş ve savcılığa şikâyet edeceğini söyleyerek zor durumda kalan A'ya 60.000 ₺'lik bir borç senedi imzalatmıştır.\n\nTBK'ya göre bu durumla ilgili aşağıdakilerden hangisi yanlıştır?",
         {
             'A': 'Şikâyet bir hak olduğundan bu olayda korkutma söz konusu olamaz',
             'B': 'Hakkın kullanılacağı korkutması tek başına korkutma sayılmaz',
@@ -241,8 +241,8 @@ _PATCHES = {
             'D': 'Zararın üç katı tutarındaki senet aşırı menfaattir',
             'E': 'Korkutulan taraf sözleşmeyle bağlı olmayabilir',
         },
-        'C',
-        'TBK m. 38/2: bir hakkın veya kanundan doğan bir yetkinin kullanılacağı korkutmasıyla sözleşme yapıldığında, bunu açıklayanın diğer tarafın zor durumda kalmasından aşırı bir menfaat sağlamış olması hâlinde korkutmanın varlığı kabul edilir. Zararın üç katı tutarında senet aşırı menfaattir.',
+        'A',
+        'TBK m. 38/2: bir hakkın veya kanundan doğan bir yetkinin kullanılacağı korkutmasıyla sözleşme yapıldığında, bunu açıklayanın diğer tarafın zor durumda kalmasından aşırı bir menfaat sağlamış olması hâlinde korkutmanın varlığı kabul edilir. Zararın üç katı tutarında senet aşırı menfaattir; bu nedenle şikâyetin bir hak olması korkutmayı ortadan kaldırmaz ve A sözleşmeyle bağlı olmadığını bildirebilir (m. 37, 39).',
         '6098 sayılı TBK m. 38/2',
     ),
     # düzey 2

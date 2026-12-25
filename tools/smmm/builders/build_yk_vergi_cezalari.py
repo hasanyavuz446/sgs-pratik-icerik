@@ -533,13 +533,15 @@ P.q("VUK md. 341",
     "Md. 341'e göre şahsi, medeni hâller veya aile durumu hakkında gerçeğe aykırı beyanlarla verginin noksan tahakkukuna "
     "sebebiyet vermek vergi ziyaı hükmündedir; verginin sonradan tahakkuku ceza uygulanmasına engel değildir.")
 
-P.sayisal("VUK md. 376",
+P.sayisal("VUK md. 376, Ek md. 1",
     "(PRS) Ltd. Şti. adına vergi aslına bağlı olmaksızın 6.000 ₺ usulsüzlük cezası kesilmiştir. Şirket ihbarnamenin "
-    "tebliğinden itibaren 30 gün içinde başvurarak cezanın indirimli kısmını vadesinde ödeyeceğini bildirmiş ve ödemiştir."
+    "tebliğinden itibaren 30 gün içinde başvurarak cezanın indirimli kısmını vadesinde ödeyeceğini bildirmiş ve ödemiştir. "
+    "(2026 yılında usulsüzlük cezalarının uzlaşmaya konu edilebilmesi için aşılması gereken tutar 40.000 ₺ olarak alınacaktır.)"
     f"\n\n{V26}, şirketin ödediği ceza tutarı kaç ₺’dir?",
-    tl(3_000), secenekler(3_000, 6_000, 4_000, 2_000, 1_500),
-    "Md. 376'ya göre indirim hükümleri vergi aslına bağlı olmaksızın kesilen usulsüzlük cezaları hakkında da uygulanır; "
-    "cezanın yarısı indirilir: 6.000 / 2 = 3.000 ₺.")
+    tl(1_500), secenekler(1_500, 3_000, 4_500, 1_200, 750),
+    "Md. 376'ya göre indirim hükümleri vergi aslına bağlı olmaksızın kesilen usulsüzlük cezaları hakkında da uygulanır "
+    "ve indirim oranı yarıdır. Ek md. 1'e göre uzlaşma sınırını aşmayan usulsüzlük cezalarında bu oran %50 artırımlı, yani "
+    "%75 olarak uygulanır: 6.000 − 6.000 × %75 = 1.500 ₺.")
 
 P.q("VUK md. 352",
     f"Bir mükellef nezdinde tespit edilen usulsüzlük nedeniyle kesilecek cezanın tutarı belirlenmektedir.\n\n{V}, usulsüzlük cezasının iki kat kesilmesini gerektiren hâl aşağıdakilerden hangisidir?",

@@ -706,16 +706,16 @@ _PATCHES = {
         "İş sözleşmesine TBK'nın genel hükümleri uygulanır. Ayırt etme gücüne sahip küçük (sınırlı ehliyetsiz) yasal temsilcisinin izniyle iş sözleşmesi yapabilir; 4857 md. 71 çalışma yaşı sınırlarını ayrıca belirler. Hile (aldatma) ve hata gibi irade sakatlığı hâllerinde sözleşme kesin hükümsüz değil İPTAL EDİLEBİLİR niteliktedir (TBK md. 30 vd.); iptale kadar geçen dönemde iş görülmüşse işçinin ücret hakkı korunur.",
     ),
     '0058': patch(
-        'Bir kadın işçinin doğumu 10 Mart tarihinde gerçekleşmiş, hekim raporunda çoğul gebelik bulunmadığı belirtilmiştir. İşveren, işçiyi doğumdan sonraki dördüncü haftada işbaşı yapmaya çağırmıştır. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir kadın işçinin doğumu 10 Haziran 2026 tarihinde gerçekleşmiş, hekim raporunda çoğul gebelik bulunmadığı belirtilmiştir. İşveren, işçiyi doğumdan sonraki dördüncü haftada işbaşı yapmaya çağırmıştır. Buna göre aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Kadın işçinin doğumdan önce sekiz, doğumdan sonra sekiz hafta çalıştırılmaması esastır; bu nedenle çağrı hukuka aykırıdır',
+            'A': 'Kadın işçinin doğumdan önce sekiz, doğumdan sonra on altı hafta çalıştırılmaması esastır; bu nedenle çağrı hukuka aykırıdır',
             'B': 'Çoğul gebelik bulunmadığı için doğum sonrası izin altı haftaya iner',
             'C': 'Doğum sonrası izin dört hafta olduğundan çağrı hukuka uygundur',
-            'D': 'İşçi isterse hekim onayıyla doğum sonrası sekiz haftalık sürenin bir bölümünden vazgeçerek dördüncü haftada erken işbaşı yapabilir',
+            'D': 'İşçi isterse hekim onayıyla doğum sonrası on altı haftalık sürenin bir bölümünden vazgeçerek dördüncü haftada erken işbaşı yapabilir',
             'E': 'Doğum öncesi ve sonrası toplam izin süresi on hafta olarak uygulanır',
         },
         'A',
-        '4857 md. 74: kadın işçilerin doğumdan önce sekiz ve doğumdan sonra sekiz hafta olmak üzere toplam on altı haftalık süre için çalıştırılmamaları esastır. Çoğul gebelikte doğumdan önceki süreye iki hafta eklenir. Sağlık durumu uygunsa hekim onayıyla işçi isterse doğumdan önceki üç haftaya kadar çalışabilir ve çalışılan süre doğum SONRASINA eklenir; doğum sonrası sekiz haftalık süre kısaltılamaz.',
+        '4857 md. 74 (1/5/2026\'da yürürlüğe giren 7578 sayılı Kanunla değişik): kadın işçilerin doğumdan önce sekiz ve doğumdan sonra on altı hafta olmak üzere toplam yirmi dört haftalık süre için çalıştırılmamaları esastır. Çoğul gebelikte doğumdan önceki süreye iki hafta eklenir. Sağlık durumu uygunsa hekim onayıyla işçi isterse doğumdan önceki iki haftaya kadar çalışabilir ve çalışılan süre doğum SONRASINA eklenir; doğum sonrası on altı haftalık süre kısaltılamaz.',
     ),
     '0059': patch(
         'İş sözleşmesinin kurulması ve çalışma koşulları ile ilgili aşağıdakilerden hangisi yanlıştır?',

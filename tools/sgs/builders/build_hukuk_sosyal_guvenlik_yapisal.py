@@ -132,10 +132,10 @@ _PATCHES = {
             'B': 'Köy ve mahalle muhtarları da 4/1-(b) kapsamında sigortalı sayılır',
             'C': 'Şirket ortaklarının sigortalılığı da bu kapsamda değerlendirilebilir',
             'D': 'Bağımsız çalışanlarda sigortalılık, yalnızca vergi mükellefiyeti tesis edilmişse doğar',
-            'E': 'Bu kapsamdaki sigortalıların primi, işveren hissesi bulunmaksızın kendileri tarafından ödenir',
+            'E': 'Muhtarlar dışındaki 4/1-(b) sigortalıları, prim ödeme yükümlüsü olarak primlerini kendileri öder',
         },
         'D',
-        '5510 md. 4/1-(b): köy ve mahalle muhtarları ile hizmet akdine bağlı olmaksızın kendi adına ve hesabına bağımsız çalışanlar bu bent kapsamındadır; ticari kazanç veya serbest meslek kazancı nedeniyle gerçek veya basit usulde gelir vergisi mükellefi olanlar, gelir vergisinden muaf olup esnaf siciline kayıtlı olanlar ve şirket ortakları sayılan hâller arasındadır. Sigortalılık vergi mükellefiyetine İNDİRGENEMEZ; muafiyet hâlleri de kapsamdadır.',
+        '5510 md. 4/1-(b): köy ve mahalle muhtarları ile hizmet akdine bağlı olmaksızın kendi adına ve hesabına bağımsız çalışanlar bu bent kapsamındadır; ticari kazanç veya serbest meslek kazancı nedeniyle gerçek veya basit usulde gelir vergisi mükellefi olanlar, gelir vergisinden muaf olup esnaf siciline kayıtlı olanlar ve şirket ortakları sayılan hâller arasındadır. Sigortalılık vergi mükellefiyetine İNDİRGENEMEZ; muafiyet hâlleri de kapsamdadır. Md. 87/1-(b) uyarınca muhtarlar hariç bu kapsamdaki sigortalıların prim ödeme yükümlüsü kendileridir.',
     ),
     '0005': patch(
         'Bir kamu idaresinde memur kadrosunda görev yapan kişinin sigortalılık statüsü belirlenmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',

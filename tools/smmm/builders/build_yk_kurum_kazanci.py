@@ -162,16 +162,17 @@ P.q("KVK md. 12",
     "sayılmaz. Dikkate alınan borç yalnız ortaktan alınan 3.000.000 ₺ olup dönem başı öz sermayenin üç katını "
     "(6.000.000 ₺) aşmaz.", zorluk="hard")
 
-isat = 6_000_000 - 4_000_000 * 0.75
-P.sayisal("KVK md. 5/1-e",
+isat = 6_000_000 - 4_000_000 * 0.50  # 9160 sayılı CK (RG 27.11.2024/32735): istisna oranı %50
+P.sayisal("KVK md. 5/1-e; 9160 sayılı Cumhurbaşkanı Kararı",
     "Tam mükellef (CDE) A.Ş., üç yıldır aktifinde bulunan iştirak hisselerini 2025 yılında peşin bedelle satmış ve 4.000.000 ₺ "
-    "satış kazancı elde etmiştir. Şirket menkul kıymet ticaretiyle uğraşmamaktadır; istisnaya isabet eden tutarı pasifte özel "
-    "fon hesabına almıştır. 2025 ticari bilanço kârı (satış kazancı dahil) 6.000.000 ₺’dir; KKEG ve zarar yoktur."
+    "satış kazancı elde etmiştir. Şirket menkul kıymet ticaretiyle uğraşmamaktadır; kazancın istisna edilen kısmını pasifte "
+    "özel fon hesabına almıştır. 2025 ticari bilanço kârı (satış kazancı dahil) 6.000.000 ₺’dir; KKEG ve zarar yoktur."
     f"\n\n{K}, (CDE) A.Ş.’nin 2025 hesap dönemi kurumlar vergisi matrahı kaç ₺’dir?",
-    tl(isat), secenekler(isat, 6_000_000 - 4_000_000, 6_000_000 - 2_000_000, 6_000_000, 6_000_000 - 3_000_000 * 0.75),
-    "Md. 5/1-e'ye göre en az iki tam yıl aktifte bulunan iştirak hisselerinin satış kazancının %75'i istisnadır (3.000.000 "
-    "₺); şartlardan biri de satış bedelinin satış yılını izleyen ikinci takvim yılı sonuna kadar tahsilidir, bedel peşin "
-    "alınmıştır: 6.000.000 − 3.000.000 = 3.000.000 ₺.", zorluk="hard")
+    tl(isat), secenekler(isat, 6_000_000 - 4_000_000 * 0.75, 6_000_000, 6_000_000 - 4_000_000 * 0.25, 6_000_000 - 3_000_000 * 0.50),
+    "Md. 5/1-e'ye göre en az iki tam yıl aktifte bulunan iştirak hisselerinin satış kazancı istisnadır; "
+    "Kanundaki %75 oranı 9160 sayılı Cumhurbaşkanı Kararıyla 27.11.2024'ten itibaren %50 olarak uygulanır (2.000.000 ₺). "
+    "Şartlardan biri de satış bedelinin satış yılını izleyen ikinci takvim yılı sonuna kadar tahsilidir, bedel peşin "
+    "alınmıştır: 6.000.000 − 2.000.000 = 4.000.000 ₺.", zorluk="hard")
 
 P.q("KVK md. 12/7",
     f"{K}, örtülü sermayenin sonuçlarına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
@@ -290,12 +291,13 @@ P.q("KVK md. 5/1-e",
     f"{K26}, iştirak hissesi satış kazancı istisnasına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
     "Satış bedelinin satışın yapıldığı yıl içinde tahsil edilmesi şarttır; aksi hâlde istisna uygulanmaz.",
     ["Hisselerin en az iki tam yıl süreyle aktifte bulunması gerekir.",
-     "Satış kazancının %75’lik kısmı istisnadır.",
+     "Satış kazancının %50’lik kısmı istisnadır.",
      "İstisna tutarı satışı izleyen beşinci yılın sonuna kadar pasifte özel bir fon hesabında tutulur.",
      "Menkul kıymet ticaretiyle uğraşan kurumların bu amaçla elde tuttukları değerlerin satış kazancı kapsam dışıdır."],
     "Md. 5/1-e'ye göre satış bedelinin satışın yapıldığı yılı izleyen ikinci takvim yılının sonuna kadar tahsil edilmesi "
     "şarttır; bu süre içinde tahsil edilmeyen bedele isabet eden istisna nedeniyle tahakkuk ettirilmeyen vergiler ziyaa "
-    "uğramış sayılır. Diğer ifadeler maddeye uygundur.", zorluk="hard")
+    "uğramış sayılır. İstisna oranı 9160 sayılı Cumhurbaşkanı Kararıyla %50 olarak belirlenmiştir; diğer ifadeler de maddeye "
+    "uygundur.", zorluk="hard")
 
 ak2 = (20_000_000 + 2_000_000 - 12_000_000) * 0.10
 P.sayisal("KVK md. 32/C",
@@ -311,11 +313,11 @@ P.q("KVK md. 5/1-e",
     "(OPR) A.Ş. 2025 yılında, 2024 Eylül ayında satın aldığı bir iştirak hissesini satmış ve kazanç elde etmiştir. Şirket menkul "
     f"kıymet ticaretiyle uğraşmamaktadır.\n\n{K}, bu satış kazancına ilişkin aşağıdakilerden hangisi doğrudur?",
     "Hisse iki tam yıl aktifte bulunmadığından satış kazancının tamamı kurum kazancına dahildir.",
-    ["Satış kazancının %75’i istisnadır; istisna tutarı beş yıl özel fon hesabında tutulur.",
-     "Satış kazancının %50’si istisnadır.",
+    ["Satış kazancının %50’si istisnadır; istisna tutarı beş yıl özel fon hesabında tutulur.",
+     "Satış kazancının %75’i istisnadır.",
      "Satış kazancı, iştirak kazançları istisnası kapsamında değerlendirildiğinden tamamen vergi dışıdır.",
-     "Satış kazancı ancak fon hesabına alınırsa %75 oranında istisnadır."],
-    "Md. 5/1-e'deki %75 istisnası için iştirak hisselerinin en az iki tam yıl (730 gün) süreyle aktifte bulunması gerekir. "
+     "Satış kazancı ancak fon hesabına alınırsa %50 oranında istisnadır."],
+    "Md. 5/1-e'deki istisna (9160 sayılı Cumhurbaşkanı Kararına göre %50) için iştirak hisselerinin en az iki tam yıl (730 gün) süreyle aktifte bulunması gerekir. "
     "2024 Eylül'de alınıp 2025'te satılan hisse bu şartı sağlamadığından kazancın tamamı vergilendirilir.")
 
 P.q("KVK md. 5/1-ç",
