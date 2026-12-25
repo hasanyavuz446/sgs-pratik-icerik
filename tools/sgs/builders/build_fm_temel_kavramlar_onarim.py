@@ -93,7 +93,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0005': patch(
-        "İşletme yurt dışından 20.000 EUR'ya bir üretim makinesi satın almıştır; makinenin işletmeye teslim edildiği gün kur 36,00 ₺/EUR'dur. Makine için 36.000 ₺ gümrük vergisi, 14.000 ₺ montaj bedeli ve makine çalışır hâle gelmeden önce yapılan deneme üretimi için 5.000 ₺ ödenmiştir. Makineyi kullanacak personelin eğitimi için de 8.000 ₺ harcanmıştır. KDV ihmal edilecektir.\n\nBuna göre makinenin kayıtlara alınacağı maliyet kaç ₺'dir?",
+        "İşletme yurt dışından 20.000 EUR'ya bir üretim makinesi satın almıştır; makinenin işletmeye teslim edildiği gün kur 36,00 ₺/EUR'dur. Makine için 36.000 ₺ gümrük vergisi, 14.000 ₺ montaj bedeli ve makinenin düzgün çalışıp çalışmadığını belirleyen testler için 5.000 ₺ ödenmiştir. Makineyi kullanacak personelin eğitimi için de 8.000 ₺ harcanmıştır. KDV ihmal edilecektir.\n\nBuna göre makinenin kayıtlara alınacağı maliyet kaç ₺'dir?",
         {
             'A': '720.000',
             'B': '783.000',
@@ -102,8 +102,8 @@ _PATCHES = {
             'E': '775.000',
         },
         'E',
-        'Döviz cinsinden bedel işlem günü kuruyla Türk lirasına çevrilir: 20.000 × 36,00 = 720.000 ₺. Varlığı kullanıma hazır hâle getiren gümrük vergisi, montaj ve deneme üretimi maliyete eklenir: 720.000 + 36.000 + 14.000 + 5.000 = 775.000 ₺. Personel eğitimi varlığı kullanıma hazır hâle getiren bir harcama değildir, gider yazılır.',
-        "1 Sıra No'lu MSUGT - Parayla Ölçülme ve Maliyet Esası",
+        'Döviz cinsinden bedel işlem günü kuruyla Türk lirasına çevrilir: 20.000 × 36,00 = 720.000 ₺. Varlığı kullanıma hazır hâle getiren gümrük vergisi, montaj ve çalışma testi giderleri maliyete eklenir: 720.000 + 36.000 + 14.000 + 5.000 = 775.000 ₺. Personel eğitimi varlığı kullanıma hazır hâle getiren bir harcama değildir, gider yazılır.',
+        "1 Sıra No'lu MSUGT - Parayla Ölçülme ve Maliyet Esası; TMS 16 md. 17, 19; TMS 21 md. 21",
     ),
     # düzey 2
     '0006': patch(
@@ -555,7 +555,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0038': patch(
-        'Bir perakendecinin deposunda, satılıncaya kadar mülkiyeti ve başlıca riskleri tedarikçide kalan konsinye mallar bulunmaktadır. Mallar fiziksel olarak depoda olsa da perakendeci bunları kendi stoku olarak kaydetmemiştir.\n\nBu uygulama hangi kavrama dayanır?',
+        'Bir perakendeci, bedelin tamamı ödeninceye kadar mülkiyeti satıcıda kalmak kaydıyla mal satın almıştır. Malları teslim almış, başlıca risk ve yararlarını üstlenmiştir. Mülkiyet henüz geçmediği hâlde bunları kendi stoku olarak kaydetmiştir.\n\nBu uygulama hangi kavrama dayanır?',
         {
             'A': 'Özün Önceliği',
             'B': 'Maliyet Esası',
@@ -564,7 +564,7 @@ _PATCHES = {
             'E': 'Önemlilik',
         },
         'A',
-        'Malın işletmenin deposunda bulunması tek başına ekonomik sahipliği göstermez. Mülkiyet ve başlıca riskler tedarikçide kaldığından, işlemin fiziksel görünümü yerine ekonomik özü esas alınır. Bu, **Özün Önceliği Kavramı**dır.',
+        'Hukuki biçime bakılsaydı mülkiyeti satıcıda kalan mal perakendecinin stoku sayılmazdı. Başlıca risk ve yararlar perakendeciye geçtiği için işlemin biçimi yerine ekonomik özü esas alınmıştır. Bu, **Özün Önceliği Kavramı**dır.',
         "1 Sıra No'lu MSUGT - Muhasebenin Temel Kavramları (Özün Önceliği)",
     ),
     # düzey 2
@@ -667,7 +667,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0046': patch(
-        'İşletme, üretimde kullandığı makineler için gelecekte katlanacağı büyük bakım-onarım harcamalarını, henüz gerçekleşmemiş ve belgeye bağlanmamışken erkenden gider yazmak istemektedir. Bir muhasebe uzmanı bunun doğru olmayacağını belirtmiştir.\n\nBu uyarı öncelikle hangi kavramların gereğidir?\n\nI. Sosyal Sorumluluk\n\nII. Dönemsellik\n\nIII. Tarafsızlık ve Belgelendirme',
+        'İşletme, üretimde kullandığı makineler için sonraki hesap dönemlerinde katlanacağı büyük bakım-onarım harcamalarını, henüz gerçekleşmemiş ve belgeye bağlanmamışken erkenden gider yazmak istemektedir. Bir muhasebe uzmanı bunun doğru olmayacağını belirtmiştir.\n\nBu uyarı öncelikle hangi kavramların gereğidir?\n\nI. Kişilik\n\nII. Dönemsellik\n\nIII. Tarafsızlık ve Belgelendirme',
         {
             'A': 'I, II ve III',
             'B': 'Yalnız III',
@@ -676,7 +676,7 @@ _PATCHES = {
             'E': 'II ve III',
         },
         'E',
-        'Henüz **gerçekleşmemiş ve belgeye dayanmayan** bir harcamanın erkenden gider yazılamaması; giderin ait olduğu dönemde (**Dönemsellik**) ve objektif belgeye dayanarak (**Tarafsızlık ve Belgelendirme**) kaydedilmesi gerektiğindendir. I bu durumla doğrudan ilgili değildir.',
+        'Henüz **gerçekleşmemiş ve belgeye dayanmayan** bir harcamanın erkenden gider yazılamaması; giderin ait olduğu dönemde (**Dönemsellik**) ve objektif belgeye dayanarak (**Tarafsızlık ve Belgelendirme**) kaydedilmesi gerektiğindendir. Kişilik kavramı işletmenin sahip ve ortaklarından ayrı sayılmasına ilişkindir; bu durumla ilgisi yoktur.',
         "1 Sıra No'lu MSUGT - Dönemsellik; Tarafsızlık ve Belgelendirme",
     ),
     # düzey 2

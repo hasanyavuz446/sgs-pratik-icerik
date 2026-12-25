@@ -91,7 +91,7 @@
     "id": "finmuh-temelkavram-gen-0005",
     "ders": "finansal_muhasebe",
     "konu": "muhasebenin_temel_kavramlari",
-    "stem": "İşletme yurt dışından 20.000 EUR'ya bir üretim makinesi satın almıştır; makinenin işletmeye teslim edildiği gün kur 36,00 ₺/EUR'dur. Makine için 36.000 ₺ gümrük vergisi, 14.000 ₺ montaj bedeli ve makine çalışır hâle gelmeden önce yapılan deneme üretimi için 5.000 ₺ ödenmiştir. Makineyi kullanacak personelin eğitimi için de 8.000 ₺ harcanmıştır. KDV ihmal edilecektir.\n\nBuna göre makinenin kayıtlara alınacağı maliyet kaç ₺'dir?",
+    "stem": "İşletme yurt dışından 20.000 EUR'ya bir üretim makinesi satın almıştır; makinenin işletmeye teslim edildiği gün kur 36,00 ₺/EUR'dur. Makine için 36.000 ₺ gümrük vergisi, 14.000 ₺ montaj bedeli ve makinenin düzgün çalışıp çalışmadığını belirleyen testler için 5.000 ₺ ödenmiştir. Makineyi kullanacak personelin eğitimi için de 8.000 ₺ harcanmıştır. KDV ihmal edilecektir.\n\nBuna göre makinenin kayıtlara alınacağı maliyet kaç ₺'dir?",
     "options": {
       "A": "720.000",
       "B": "783.000",
@@ -100,11 +100,11 @@
       "E": "775.000"
     },
     "answer": "E",
-    "solution": "Döviz cinsinden bedel işlem günü kuruyla Türk lirasına çevrilir: 20.000 × 36,00 = 720.000 ₺. Varlığı kullanıma hazır hâle getiren gümrük vergisi, montaj ve deneme üretimi maliyete eklenir: 720.000 + 36.000 + 14.000 + 5.000 = 775.000 ₺. Personel eğitimi varlığı kullanıma hazır hâle getiren bir harcama değildir, gider yazılır.",
+    "solution": "Döviz cinsinden bedel işlem günü kuruyla Türk lirasına çevrilir: 20.000 × 36,00 = 720.000 ₺. Varlığı kullanıma hazır hâle getiren gümrük vergisi, montaj ve çalışma testi giderleri maliyete eklenir: 720.000 + 36.000 + 14.000 + 5.000 = 775.000 ₺. Personel eğitimi varlığı kullanıma hazır hâle getiren bir harcama değildir, gider yazılır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Finansal Muhasebe (senaryo; sınav stiline kalibre)",
-      "legislationRef": "1 Sıra No'lu MSUGT - Parayla Ölçülme ve Maliyet Esası"
+      "legislationRef": "1 Sıra No'lu MSUGT - Parayla Ölçülme ve Maliyet Esası; TMS 16 md. 17, 19; TMS 21 md. 21"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -817,7 +817,7 @@
     "id": "finmuh-temelkavram-gen-0038",
     "ders": "finansal_muhasebe",
     "konu": "muhasebenin_temel_kavramlari",
-    "stem": "Bir perakendecinin deposunda, satılıncaya kadar mülkiyeti ve başlıca riskleri tedarikçide kalan konsinye mallar bulunmaktadır. Mallar fiziksel olarak depoda olsa da perakendeci bunları kendi stoku olarak kaydetmemiştir.\n\nBu uygulama hangi kavrama dayanır?",
+    "stem": "Bir perakendeci, bedelin tamamı ödeninceye kadar mülkiyeti satıcıda kalmak kaydıyla mal satın almıştır. Malları teslim almış, başlıca risk ve yararlarını üstlenmiştir. Mülkiyet henüz geçmediği hâlde bunları kendi stoku olarak kaydetmiştir.\n\nBu uygulama hangi kavrama dayanır?",
     "options": {
       "A": "Özün Önceliği",
       "B": "Maliyet Esası",
@@ -826,7 +826,7 @@
       "E": "Önemlilik"
     },
     "answer": "A",
-    "solution": "Malın işletmenin deposunda bulunması tek başına ekonomik sahipliği göstermez. Mülkiyet ve başlıca riskler tedarikçide kaldığından, işlemin fiziksel görünümü yerine ekonomik özü esas alınır. Bu, **Özün Önceliği Kavramı**dır.",
+    "solution": "Hukuki biçime bakılsaydı mülkiyeti satıcıda kalan mal perakendecinin stoku sayılmazdı. Başlıca risk ve yararlar perakendeciye geçtiği için işlemin biçimi yerine ekonomik özü esas alınmıştır. Bu, **Özün Önceliği Kavramı**dır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Finansal Muhasebe (senaryo; sınav stiline kalibre)",
@@ -993,7 +993,7 @@
     "id": "finmuh-temelkavram-gen-0046",
     "ders": "finansal_muhasebe",
     "konu": "muhasebenin_temel_kavramlari",
-    "stem": "İşletme, üretimde kullandığı makineler için gelecekte katlanacağı büyük bakım-onarım harcamalarını, henüz gerçekleşmemiş ve belgeye bağlanmamışken erkenden gider yazmak istemektedir. Bir muhasebe uzmanı bunun doğru olmayacağını belirtmiştir.\n\nBu uyarı öncelikle hangi kavramların gereğidir?\n\nI. Sosyal Sorumluluk\n\nII. Dönemsellik\n\nIII. Tarafsızlık ve Belgelendirme",
+    "stem": "İşletme, üretimde kullandığı makineler için sonraki hesap dönemlerinde katlanacağı büyük bakım-onarım harcamalarını, henüz gerçekleşmemiş ve belgeye bağlanmamışken erkenden gider yazmak istemektedir. Bir muhasebe uzmanı bunun doğru olmayacağını belirtmiştir.\n\nBu uyarı öncelikle hangi kavramların gereğidir?\n\nI. Kişilik\n\nII. Dönemsellik\n\nIII. Tarafsızlık ve Belgelendirme",
     "options": {
       "A": "I, II ve III",
       "B": "Yalnız III",
@@ -1002,7 +1002,7 @@
       "E": "II ve III"
     },
     "answer": "E",
-    "solution": "Henüz **gerçekleşmemiş ve belgeye dayanmayan** bir harcamanın erkenden gider yazılamaması; giderin ait olduğu dönemde (**Dönemsellik**) ve objektif belgeye dayanarak (**Tarafsızlık ve Belgelendirme**) kaydedilmesi gerektiğindendir. I bu durumla doğrudan ilgili değildir.",
+    "solution": "Henüz **gerçekleşmemiş ve belgeye dayanmayan** bir harcamanın erkenden gider yazılamaması; giderin ait olduğu dönemde (**Dönemsellik**) ve objektif belgeye dayanarak (**Tarafsızlık ve Belgelendirme**) kaydedilmesi gerektiğindendir. Kişilik kavramı işletmenin sahip ve ortaklarından ayrı sayılmasına ilişkindir; bu durumla ilgisi yoktur.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Finansal Muhasebe (senaryo; sınav stiline kalibre)",

@@ -154,6 +154,32 @@ def sayisal_degerler(options: dict) -> dict | None:
     return out
 
 
+TEK_SAYI = re.compile(r"(%?)(-?\d{1,3}(?:\.\d{3})+|-?\d+)(?:,(\d+))?(%|[^\W\d_]*|₺)")
+
+
+def es_degerli_siklar(options: dict) -> list:
+    """Yazımı farklı ama değeri aynı olan sayısal şık çiftleri: "1,50" ile "1,5".
+
+    Yüzde işareti ve birim (₺, gün, kez...) değerin parçasıdır; "%6" ile "6" eş değil.
+    Yalnız tek bir sayıdan oluşan şıklar karşılaştırılır.
+    """
+    gorulen, ciftler = {}, []
+    for harf, sik in sorted(options.items()):
+        if not isinstance(sik, str):
+            continue
+        m = TEK_SAYI.fullmatch(re.sub(r"[*\s]", "", sik).replace("−", "-"))
+        if not m:
+            continue
+        on, tam, ondalik, birim = m.groups()
+        yuzde = "%" in (on, birim)
+        birim = "" if birim == "%" else birim.casefold().replace("tl", "₺")
+        deger = float(tam.replace(".", "") + "." + (ondalik or "0"))
+        ilk = gorulen.setdefault((deger, yuzde, birim), harf)
+        if ilk != harf:
+            ciftler.append((ilk, harf))
+    return ciftler
+
+
 def kor_ogrenci(questions: list[dict]) -> tuple[int, str]:
     """Soruyu HİÇ OKUMADAN alınabilen EN İYİ puan (%) ve onu veren strateji.
 
@@ -569,6 +595,10 @@ def audit(path: str) -> tuple[int, list[tuple[str, str]]]:
         normalized = {re.sub(r"\s+", " ", value).strip().casefold() for value in options.values()}
         if len(normalized) != 5:
             issues.append(("FATAL", f"{qid}: yinelenen seçenek var"))
+        else:
+            for ilk, ikinci in es_degerli_siklar(options):
+                issues.append(("FATAL", f"{qid}: {ilk} ve {ikinci} şıkları aynı değer "
+                                        f"({options[ilk]} = {options[ikinci]})"))
 
         # Kopya ölçütü kök DEĞİL, kök + şık kümesidir. Genel kökler ("Aşağıdakilerden
         # hangisi ... değildir?") farklı şıklarla meşru olarak tekrar eder; yalnız köke

@@ -345,7 +345,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0023': patch(
-        "Bir üretim işletmesinde ocak ayı üretim giderlerinin %40'ı direkt ilk madde ve malzemeden, kalanı şekillendirme giderlerinden oluşmaktadır. Toplam üretim maliyeti 600.000 ₺ olup dönem başında 90.000 ₺, dönem sonunda 70.000 ₺ yarı mamul bulunmaktadır. Direkt işçilik giderleri 148.000 ₺ olduğuna göre genel üretim giderleri kaç ₺'dir?",
+        "Bir üretim işletmesinde ocak ayı üretim giderlerinin %40'ı direkt ilk madde ve malzemeden, kalanı şekillendirme giderlerinden oluşmaktadır. Ay içinde tamamlanan mamullerin maliyeti 600.000 ₺ olup dönem başında 90.000 ₺, dönem sonunda 70.000 ₺ yarı mamul bulunmaktadır. Direkt işçilik giderleri 148.000 ₺ olduğuna göre genel üretim giderleri kaç ₺'dir?",
         {
             'A': '212.000',
             'B': '232.000',
@@ -354,7 +354,7 @@ _PATCHES = {
             'E': '200.000',
         },
         'E',
-        'Toplam üretim maliyeti = üretim giderleri + DBYM − DSYM → üretim giderleri = 600.000 − 90.000 + 70.000 = 580.000 ₺. Şekillendirme = %60 × 580.000 = 348.000 ₺ = DİG + GÜG → GÜG = 348.000 − 148.000 = **200.000 ₺**.',
+        'Tamamlanan mamul maliyeti = dönem üretim giderleri + DBYM − DSYM → üretim giderleri = 600.000 − 90.000 + 70.000 = 580.000 ₺. Şekillendirme = %60 × 580.000 = 348.000 ₺ = DİG + GÜG → GÜG = 348.000 − 148.000 = **200.000 ₺**.',
         'Maliyet muhasebesi - üretim maliyeti ve satışların maliyeti tablosu',
     ),
     # düzey 2
@@ -522,7 +522,7 @@ _PATCHES = {
             'E': '790.000',
         },
         'E',
-        "151'e aktarılan üretim giderleri 400.000 + 250.000 + 150.000 = 800.000 ₺; 152'ye aktarılan = 800.000 + 50.000 − 70.000 = 780.000 ₺; 620 = 780.000 + 30.000 − 20.000 = **790.000 ₺**. 770 faaliyet gideridir, 631'e aktarılır.",
+        "151'e aktarılan üretim giderleri 400.000 + 250.000 + 150.000 = 800.000 ₺; 152'ye aktarılan = 800.000 + 50.000 − 70.000 = 780.000 ₺; 620 = 780.000 + 30.000 − 20.000 = **790.000 ₺**. 770 faaliyet gideridir, yansıtma hesabı aracılığıyla 632'ye aktarılır.",
         'Maliyet muhasebesi - giderlerin sınıflandırılması ve 7/A hesap akışı',
     ),
     # düzey 2

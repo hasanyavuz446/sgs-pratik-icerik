@@ -107,13 +107,13 @@ _PATCHES = {
     ),
     # düzey 2
     '0006': patch(
-        "Bir yapı malzemeleri satıcısının dönem sonu bilançosunda dönen varlıklar 90.000 ₺'dir ve bunun 30.000 ₺'si depodaki stoklardan oluşmaktadır. İşletmenin likidite (asit-test) oranı 1,20 olarak hesaplanmıştır; dönen varlıklar arasında peşin ödenmiş gider bulunmamaktadır.\n\nBuna göre işletmenin cari oranı kaçtır?",
+        "Bir yapı malzemeleri satıcısının dönem sonu bilançosunda dönen varlıklar 90.000 ₺'dir ve bunun 30.000 ₺'si depodaki stoklardan oluşmaktadır. İşletmenin likidite (asit-test) oranı 1,20 olarak hesaplanmıştır; asit-test oranı hesaplanırken dönen varlıklardan yalnız stoklar düşülmektedir.\n\nBuna göre işletmenin cari oranı kaçtır?",
         {
             'A': '0,6',
             'B': '1,80',
             'C': '1,50',
             'D': '1,20',
-            'E': '0,60',
+            'E': '0,90',
         },
         'B',
         'Asit-test payı = 90.000 − 30.000 = 60.000 ₺ → KVYK = 60.000 ÷ 1,20 = 50.000 ₺. Cari oran = 90.000 ÷ 50.000 = **1,80**.',
@@ -611,16 +611,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0042': patch(
-        'Bir işletmenin bilanço verileri şöyledir:\n\n| Kalem | Tutar (₺) |\n|---|---|\n| Hazır değerler | 10.000 |\n| Menkul kıymetler | 15.000 |\n| Kısa vadeli ticari alacaklar | 95.000 |\n| Stoklar | 100.000 |\n| Kısa vadeli yabancı kaynaklar | 200.000 |\n\nBuna göre stok bağımlılık oranı kaçtır?',
+        'Bir işletmenin bilanço verileri şöyledir:\n\n| Kalem | Tutar (₺) |\n|---|---|\n| Hazır değerler | 10.000 |\n| Menkul kıymetler | 15.000 |\n| Kısa vadeli ticari alacaklar | 95.000 |\n| Stoklar | 100.000 |\n| Kısa vadeli yabancı kaynaklar | 200.000 |\n\nBuna göre işletmenin kısa vadeli borçlarını ödemede stoklara bağlılığını gösteren stok bağımlılık oranı kaçtır?',
         {
-            'A': '0,80',
+            'A': '1,90',
             'B': '1,75',
             'C': '1,05',
             'D': '0,50',
             'E': '2',
         },
-        'A',
-        "Stok bağımlılık oranı = [KVYK − (hazır + menkul + kısa vadeli alacak)] ÷ stok = (200.000 − 120.000) ÷ 100.000 = **0,80**. Kısa vadeli borçların %80'lik kısmı stok satılmadan ödenemez.",
+        'B',
+        "Stok bağımlılık oranı = [KVYK − (hazır değerler + menkul kıymetler)] ÷ stoklar = (200.000 − 25.000) ÷ 100.000 = **1,75**. Alacaklar bu hesapta kullanılmaz. Oran 1'den büyük olduğundan hazır değerler, menkul kıymetler ve stokların tamamı bile kısa vadeli borçları karşılamaz.",
         'Mali analiz - likidite oranları',
     ),
     # düzey 2
@@ -788,7 +788,7 @@ _PATCHES = {
             'E': 'Kısa vadeli borçların ödenmesinin büyük ölçüde stokların satışına bağlı olduğunu',
         },
         'E',
-        'Stok bağımlılık oranı, stok dışındaki likit varlıklarla ödenemeyen kısa vadeli borçların stoklara oranıdır; yükseldikçe borç ödemesi stok satışına daha çok bağımlı hâle gelir.',
+        'Stok bağımlılık oranı, kısa vadeli yabancı kaynakların hazır değerler ve menkul kıymetlerle karşılanamayan kısmının stoklara oranıdır; yükseldikçe borç ödemesi stok satışına daha çok bağımlı hâle gelir.',
         'Mali analiz - likidite oranları',
     ),
     # düzey 3

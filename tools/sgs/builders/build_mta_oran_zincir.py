@@ -93,7 +93,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0005': patch(
-        "Bir işletmenin dönem sonu bilançosunda brüt çalışma sermayesi 90.000 ₺ ve cari oranı 2,50'tir. Aynı tarihte menkul kıymetler 10.800 ₺, hazır değerler 5.400 ₺'dir. Buna göre işletmenin nakit oranı kaçtır?",
+        "Bir işletmenin dönem sonu bilançosunda brüt çalışma sermayesi 90.000 ₺ ve cari oranı 2,50'tir. Aynı tarihte menkul kıymetler 10.800 ₺, hazır değerler 5.400 ₺'dir. Buna göre işletmenin, hazır değerler ile menkul kıymetler birlikte dikkate alınarak hesaplanan nakit oranı kaçtır?",
         {
             'A': '0,15',
             'B': '0,45',
@@ -107,7 +107,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0006': patch(
-        'Bir bankanın kredi analisti, kısa vadeli kredi başvurusunda bulunan bir toptancının son bilançosundan cari oranı 2,40, asit-test oranını 0,80 olarak hesaplamıştır. Analist, işletmenin dönen varlıklarının bileşimi ve kısa vadeli borç ödeme gücü hakkında rapor hazırlayacaktır.\n\nBu iki orana göre aşağıdakilerden hangisi kesinlikle doğrudur?',
+        'Bir bankanın kredi analisti, kısa vadeli kredi başvurusunda bulunan bir toptancının son bilançosundan cari oranı 2,40, asit-test oranını 0,80 olarak hesaplamıştır; asit-test oranında dönen varlıklardan stoklar düşülmüştür ve başka bir kalem düşülmemiştir. Analist, işletmenin dönen varlıklarının bileşimi ve kısa vadeli borç ödeme gücü hakkında rapor hazırlayacaktır.\n\nBu iki orana göre aşağıdakilerden hangisi kesinlikle doğrudur?',
         {
             'A': 'Stoklar, kısa vadeli yabancı kaynakların 1,6 katıdır.',
             'B': 'İşletme kısa vadeli borçlarını stok satmadan tamamen ödeyebilir.',
@@ -121,16 +121,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0007': patch(
-        'Bir işletmenin bilanço verileri şöyledir:\n\n| Kalem | Tutar (₺) |\n|---|---|\n| Hazır değerler | 12.000 |\n| Menkul kıymetler | 8.000 |\n| Kısa vadeli ticari alacaklar | 30.000 |\n| Stoklar | 50.000 |\n| Kısa vadeli yabancı kaynaklar | 100.000 |\n\nBuna göre işletmenin stok bağımlılık oranı kaçtır?',
+        'Bir işletmenin bilanço verileri şöyledir:\n\n| Kalem | Tutar (₺) |\n|---|---|\n| Hazır değerler | 12.000 |\n| Menkul kıymetler | 8.000 |\n| Kısa vadeli ticari alacaklar | 30.000 |\n| Stoklar | 50.000 |\n| Kısa vadeli yabancı kaynaklar | 100.000 |\n\nBuna göre işletmenin kısa vadeli borçlarını ödemede stoklara ne ölçüde bağlı olduğunu gösteren stok bağımlılık oranı kaçtır?',
         {
             'A': '1,50',
             'B': '2',
             'C': '1,60',
-            'D': '1',
+            'D': '1,76',
             'E': '1,40',
         },
-        'D',
-        'Stok bağımlılık oranı = [KVYK − (hazır değerler + menkul kıymetler + kısa vadeli alacaklar)] ÷ stoklar = (100.000 − 50.000) ÷ 50.000 = **1**. Kısa vadeli borçların, stoklar dışındaki likit varlıklarla karşılanamayan kısmının stoklara oranıdır.',
+        'C',
+        "Stok bağımlılık oranı = [KVYK − (hazır değerler + menkul kıymetler)] ÷ stoklar = (100.000 − 20.000) ÷ 50.000 = **1,60**. Alacaklar bu hesapta kullanılmaz. Oranın 1'den büyük olması, stokların tamamı defter değeriyle satılsa bile hazır değerler ve menkul kıymetlerle birlikte kısa vadeli borçları karşılamadığını gösterir.",
         'Mali analiz - likidite oranları ve çalışma sermayesi',
     ),
     # düzey 2
@@ -144,7 +144,7 @@ _PATCHES = {
             'E': 'Uzun vadeli yabancı kaynaklar, özkaynaklardan büyüktür.',
         },
         'C',
-        "Dönen varlıklar + duran varlıklar = KVYK + devamlı sermaye olduğundan NÇS = dönen varlıklar − KVYK = devamlı sermaye − duran varlıklar. Duran varlıklar devamlı sermayeden büyükse NÇS kesinlikle negatiftir. Diğer ilişkiler NÇS'nin işaretini tek başına belirlemez.",
+        "Dönen varlıklar + duran varlıklar = KVYK + devamlı sermaye olduğundan NÇS = dönen varlıklar − KVYK = devamlı sermaye − duran varlıklar. Duran varlıklar devamlı sermayeden büyükse NÇS kesinlikle negatiftir. Özkaynakların duran varlıklardan büyük olması hâlinde ise NÇS kesinlikle pozitiftir; diğer üç ilişki işareti tek başına belirlemez.",
         'Mali analiz - likidite oranları ve çalışma sermayesi',
     ),
     # düzey 2
@@ -219,7 +219,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0014': patch(
-        'Bir işletmenin döneme ait bilgileri şöyledir:\n\n| Kalem | Tutar (₺) |\n|---|---|\n| Dönem başı stoklar | 400.000 |\n| Dönem başı ticari alacaklar | 700.000 |\n| Brüt satış kârı | 3.600.000 |\n| Dönem sonu ticari alacaklar | 800.000 |\n| Dönem sonu stoklar | 500.000 |\n| Net satışlar | 9.000.000 |\n\nBuna göre işletmenin stok devir hızı kaçtır?',
+        'Bir işletmenin döneme ait bilgileri şöyledir:\n\n| Kalem | Tutar (₺) |\n|---|---|\n| Dönem başı stoklar | 400.000 |\n| Dönem başı ticari alacaklar | 700.000 |\n| Brüt satış kârı | 3.600.000 |\n| Dönem sonu ticari alacaklar | 800.000 |\n| Dönem sonu stoklar | 500.000 |\n| Net satışlar | 9.000.000 |\n\nBuna göre işletmenin satışların maliyetine göre hesaplanan stok devir hızı kaçtır?',
         {
             'A': '12',
             'B': '16',
@@ -347,14 +347,14 @@ _PATCHES = {
     '0023': patch(
         'Aşağıdaki oranlardan hangisi bir likidite oranı DEĞİLDİR?',
         {
-            'A': 'Net işletme sermayesi (dönen varlık − KVYK ilişkisi)',
+            'A': 'Stok bağımlılık oranı',
             'B': 'Asit-test oranı',
             'C': 'Cari oran',
             'D': 'Nakit oranı',
             'E': 'Stok devir hızı',
         },
         'E',
-        '**Stok devir hızı** bir faaliyet (devir hızı) oranıdır, likidite oranı değildir. Cari, asit-test ve nakit oranı ile net işletme sermayesi likidite/kısa vadeli ödeme gücüyle ilgilidir.',
+        '**Stok devir hızı** bir faaliyet (devir hızı) oranıdır, likidite oranı değildir. Cari oran, asit-test oranı, nakit oranı ve stok bağımlılık oranı işletmenin kısa vadeli borçlarını ödeme gücünü ölçen likidite oranlarıdır. Adında stok geçse de stok bağımlılık oranı, kısa vadeli borçların ödenmesinde stoklara ne ölçüde bağlı olunduğunu gösterir.',
         'Mali analiz - oran sınıflaması',
     ),
     # düzey 2
@@ -429,7 +429,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0029': patch(
-        'Cari oranı 1,8 olan bir işletmenin yönetimi, dönem sonuna kadar yapmayı planladığı işlemlerin likidite oranlarına etkisini önceden görmek istemektedir.\n\nAşağıdaki işlemlerden hangisi cari oranı azaltır?',
+        'Cari oranı 1,8 olan bir işletmenin yönetimi, dönem sonuna kadar yapmayı planladığı işlemlerin likidite oranlarına etkisini önceden görmek istemektedir.\n\nKDV ihmal edildiğinde aşağıdaki işlemlerden hangisi cari oranı azaltır?',
         {
             'A': 'Ortakların nakit sermaye artırımına katılması',
             'B': 'Kısa vadeli banka kredisiyle üretim makinesi satın alınması',
@@ -471,7 +471,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0032': patch(
-        'Uzun vadeli banka kredisi kullanarak ticari mal satın alan bir işletmede aşağıdaki oranlardan hangisi bu işlemden etkilenmez?',
+        'Uzun vadeli banka kredisi kullanarak ticari mal satın alan bir işletmede, KDV ihmal edildiğinde aşağıdaki göstergelerden hangisi bu işlemden etkilenmez?',
         {
             'A': 'Net çalışma sermayesi',
             'B': 'Cari oran',
@@ -499,7 +499,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0034': patch(
-        "Net satışları 150.000 ₺ ve brüt satış kârı oranı %25 olan bir işletmenin ortalama stokları 25.000 ₺'dir. Buna göre ortalama stokta kalma süresi kaç gündür? (1 yıl = 360 gün)",
+        "Net satışları 150.000 ₺ ve brüt satış kârı oranı %25 olan bir işletmenin ortalama stokları 25.000 ₺'dir. Stok devir hızı satışların maliyetine göre hesaplandığında ortalama stokta kalma süresi kaç gündür? (1 yıl = 360 gün)",
         {
             'A': '80',
             'B': '240',
@@ -639,12 +639,12 @@ _PATCHES = {
     ),
     # düzey 3
     '0044': patch(
-        "Bir kırtasiye toptancısının dönem sonu bilançosunda hazır değerler 3.000 ₺, menkul kıymetler 5.000 ₺ ve stoklar 16.000 ₺'dir. İşletmenin cari oranı 1,75, nakit oranı 0,25'tir; dönen varlıklar arasında peşin ödenmiş gider bulunmamaktadır.\n\nBuna göre işletmenin likidite (asit-test) oranı kaçtır?",
+        "Bir kırtasiye toptancısının dönem sonu bilançosunda hazır değerler 3.000 ₺, menkul kıymetler 5.000 ₺ ve stoklar 16.000 ₺'dir. İşletmenin cari oranı 1,75, nakit oranı 0,25'tir; asit-test oranı hesaplanırken dönen varlıklardan yalnız stoklar düşülmektedir.\n\nBuna göre işletmenin likidite (asit-test) oranı kaçtır?",
         {
             'A': '2,00',
             'B': '1,75',
             'C': '1,50',
-            'D': '1,5',
+            'D': '1,00',
             'E': '1,25',
         },
         'E',
@@ -765,7 +765,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0053': patch(
-        "Bir işletmenin yıllık satışları 6.000.000 ₺, brüt kâr marjı %30'dur. Üçer aylık dönem sonlarındaki stok değerleri şöyledir:\n\n| Dönem | Stoklar (₺) |\n|---|---|\n| I | 900.000 |\n| II | 1.100.000 |\n| III | 1.300.000 |\n| IV | 700.000 |\n\nBuna göre işletmenin stok devir hızı kaçtır?",
+        "Bir işletmenin yıllık satışları 6.000.000 ₺, brüt kâr marjı %30'dur. Üçer aylık dönem sonlarındaki stok değerleri şöyledir:\n\n| Dönem | Stoklar (₺) |\n|---|---|\n| I | 900.000 |\n| II | 1.100.000 |\n| III | 1.300.000 |\n| IV | 700.000 |\n\nBuna göre satışların maliyeti ve dört dönem sonunun ortalama stoku esas alındığında stok devir hızı kaçtır?",
         {
             'A': '3,50',
             'B': '1,80',
@@ -779,7 +779,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0054': patch(
-        "Bir beyaz eşya bayisinin yıllık verilerine göre ortalama stokları 45.000 ₺, stok devir hızı 3, brüt satış kârı oranı %40 ve faaliyet giderleri toplamı 30.000 ₺'dir. Aynı dönemde işletmenin finansman giderleri 12.000 ₺'dir.\n\nBuna göre işletmenin faaliyet kârı kaç ₺'dir?",
+        "Bir beyaz eşya bayisinin yıllık verilerine göre ortalama stokları 45.000 ₺, satışların maliyetine göre stok devir hızı 3, brüt satış kârı oranı %40 ve faaliyet giderleri toplamı 30.000 ₺'dir. Aynı dönemde işletmenin finansman giderleri 12.000 ₺'dir.\n\nBuna göre işletmenin faaliyet kârı kaç ₺'dir?",
         {
             'A': '60.000',
             'B': '90.000',
@@ -793,7 +793,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0055': patch(
-        "Satışlarının tamamı kredili olan bir işletmenin net satışları 1.800.000 ₺, ortalama ticari alacakları 300.000 ₺, satışların maliyeti 1.200.000 ₺ ve ortalama stokları 200.000 ₺'dir. Buna göre işletmenin faaliyet dönemi (stok süresi + tahsil süresi) kaç gündür? (1 yıl = 360 gün)",
+        "Satışlarının tamamı kredili olan bir işletmenin net satışları 1.800.000 ₺, ortalama ticari alacakları 300.000 ₺, satışların maliyeti 1.200.000 ₺ ve ortalama stokları 200.000 ₺'dir. Stok devir hızı satışların maliyetine göre hesaplandığında işletmenin faaliyet dönemi (stok süresi + tahsil süresi) kaç gündür? (1 yıl = 360 gün)",
         {
             'A': '150',
             'B': '60',
@@ -863,16 +863,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0060': patch(
-        'Oranlarla analizde bir bilanço kalemindeki tutar ile bir gelir tablosu kalemindeki tutar birbirine oranlanacaksa aşağıdakilerden hangisinin yapılması gerekir?',
+        'Oranlarla analizde bir bilanço kalemindeki tutar ile bir gelir tablosu kalemindeki tutar birbirine oranlanacaksa aşağıdakilerden hangisinin yapılması uygun olur?',
         {
-            'A': 'Gelir tablosu kalemi on iki aya bölünerek aylık tutara çevrilmelidir.',
-            'B': 'Her iki kalem de enflasyona göre düzeltilmeden oran hesaplanamaz.',
-            'C': 'Bilanço kaleminin dönem başı tutarı esas alınmalıdır.',
-            'D': 'Gelir tablosu kalemi önceki dönemin tutarıyla toplanmalıdır.',
-            'E': 'Bilanço kaleminin dönem başı ve dönem sonu tutarlarının ortalaması alınmalıdır.',
+            'A': 'Gelir tablosu kaleminin on iki aya bölünerek aylık tutara çevrilmesi',
+            'B': 'Oranın, iki kalem de enflasyona göre düzeltilmeden hesaplanmaması',
+            'C': 'Bilanço kaleminin dönem başı tutarının esas alınması',
+            'D': 'Gelir tablosu kaleminin önceki dönemin tutarıyla toplanması',
+            'E': 'Bilanço kaleminin dönem başı ve dönem sonu tutarlarının ortalamasının alınması',
         },
         'E',
-        'Gelir tablosu kalemi bir dönem boyunca oluşan akış tutarıdır; bilanço kalemi ise bir andaki stok tutarıdır. İkisini uyumlu kılmak için bilanço kaleminin dönem içi ortalaması (dönem başı + dönem sonu ÷ 2) kullanılır; stok ve alacak devir hızlarında olduğu gibi.',
+        'Gelir tablosu kalemi bir dönem boyunca oluşan akış tutarıdır; bilanço kalemi ise bir andaki stok tutarıdır. İkisini uyumlu kılmak için, olanaklıysa bilanço kaleminin ortalaması kullanılır: (dönem başı + dönem sonu) ÷ 2. Stok ve alacak devir hızları böyle hesaplanır. Ortalama için veri yoksa dönem sonu tutarı da kullanılabilir.',
         'Mali analiz - oran analizinin ilkeleri',
     ),
 }

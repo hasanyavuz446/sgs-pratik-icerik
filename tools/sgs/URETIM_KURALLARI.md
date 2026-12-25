@@ -746,7 +746,12 @@ veya dil bakımından ayrılmaz (§5).
 - Bütün ara sonuçlar builder içinde hesaplanır ve **builder'dan bağımsız** olarak
   ikinci kez doğrulanır. ⚠️ Bu doğrulamada iki kez benim hesabım yanlış çıktı,
   builder'ınki doğruydu — uyuşmazlıkta ikisini de elle kontrol et, birine güvenme.
-- Doğru sonuç tek olmalı; aynı değeri veren iki seçenek bulunmamalı.
+- Doğru sonuç tek olmalı; aynı değeri veren iki seçenek bulunmamalı. `1,50` ile `1,5`
+  de aynı değerdir (`audit.py::es_degerli_siklar`, FATAL).
+- Devir hızı sorusunda hesap esası kökte yazılır ("satışların maliyetine göre"); bir
+  işlemin orana etkisi soruluyorsa "KDV ihmal edildiğinde" denir.
+- Stok bağımlılık oranı = [KVYK − (hazır değerler + menkul kıymetler)] ÷ stoklar.
+  Alacaklar düşülmez (2022 SGS'de sorulan tanım).
 - Yuvarlama yöntemi kökte belirtilir veya mevzuattaki yönteme dayanır.
 - Çeldiriciler belgelenebilir hata sonuçlarıdır (yön hatası, eksik kıst, ters oran).
 

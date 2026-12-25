@@ -490,7 +490,8 @@ uzunluk, ayrıntı veya dil bakımından ayrılmaz.
 - Para ve oran hesaplarında gerektiğinde `Decimal` kullanılır; kayan nokta sonucu veya
   bilinçsiz `//` yuvarlaması kullanılmaz.
 - Yuvarlama yöntemi kökte belirtilir veya mevzuat/standarttaki yönteme dayanır.
-- Doğru sonuç tek olmalı; aynı değeri veren iki seçenek bulunmamalıdır.
+- Doğru sonuç tek olmalı; aynı değeri veren iki seçenek bulunmamalıdır. `1,50` ile
+  `1,5` de aynı değerdir (`audit.py::es_degerli_siklar`, FATAL).
 - Çeldiriciler belgelenebilir hata sonuçlarıdır.
 
 ### Tablo ve ortak uyaran

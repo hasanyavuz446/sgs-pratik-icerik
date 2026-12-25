@@ -67,6 +67,21 @@ def havuz(uzunluklar, answer_index):
 
 
 class SgsAuditTest(unittest.TestCase):
+    def test_yazimi_farkli_esit_sayisal_siklar_fataldir(self):
+        es = audit.es_degerli_siklar
+        self.assertEqual(es({"A": "2,00", "B": "1,75", "C": "1,50", "D": "1,5", "E": "1,25"}),
+                         [("C", "D")])
+        self.assertEqual(es({"A": "1.500 ₺", "B": "1500 TL", "C": "%6", "D": "6%", "E": "-3"}),
+                         [("A", "B"), ("C", "D")])
+        # Birim, yüzde ve işaret farkı ile sayı dışı metin eş değer sayılmaz.
+        self.assertEqual(es({"A": "6", "B": "%6", "C": "6 gün", "D": "6 ay", "E": "-6"}), [])
+        self.assertEqual(es({"A": "2 ve 1,5", "B": "2 ve 1,50", "C": "I", "D": "II", "E": "Yok"}), [])
+
+        siklar = {"A": "0,6", "B": "1,80", "C": "1,50", "D": "1,20", "E": "0,60"}
+        self.assertTrue(any("aynı değer" in m for m in audit_et([soru("x", "Oran kaçtır?", siklar)])))
+        siklar["E"] = "0,90"
+        self.assertFalse(any("aynı değer" in m for m in audit_et([soru("x", "Oran kaçtır?", siklar)])))
+
     def test_short_nonperiodic_sequence_is_allowed(self):
         self.assertFalse(audit.letter_pattern("ABCDEBACDE"))
 

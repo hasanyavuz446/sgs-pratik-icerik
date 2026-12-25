@@ -101,6 +101,16 @@ def run_audit(items):
 
 
 class AuditTest(unittest.TestCase):
+    def test_yazimi_farkli_esit_sayisal_siklar_fataldir(self):
+        es = audit.es_degerli_siklar
+        self.assertEqual(es({"A": "2,00", "B": "1,75", "C": "1,50", "D": "1,5", "E": "1,25"}),
+                         [("C", "D")])
+        self.assertEqual(es({"A": "1.500 ₺", "B": "1500 TL", "C": "%6", "D": "6%", "E": "-3"}),
+                         [("A", "B"), ("C", "D")])
+        # Birim, yüzde ve işaret farkı ile sayı dışı metin eş değer sayılmaz.
+        self.assertEqual(es({"A": "6", "B": "%6", "C": "6 gün", "D": "6 ay", "E": "-6"}), [])
+        self.assertEqual(es({"A": "2 ve 1,5", "B": "2 ve 1,50", "C": "I", "D": "II", "E": "Yok"}), [])
+
     def test_split_source_manifest_resolves_content_packages(self):
         with tempfile.TemporaryDirectory() as root:
             content = os.path.join(root, "content")

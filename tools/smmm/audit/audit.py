@@ -168,6 +168,32 @@ def parse_iso_date(value):
         return False
 
 
+TEK_SAYI = re.compile(r"(%?)(-?\d{1,3}(?:\.\d{3})+|-?\d+)(?:,(\d+))?(%|[^\W\d_]*|₺)")
+
+
+def es_degerli_siklar(options: dict) -> list:
+    """Yazımı farklı ama değeri aynı olan sayısal şık çiftleri: "1,50" ile "1,5".
+
+    Yüzde işareti ve birim (₺, gün, kez...) değerin parçasıdır; "%6" ile "6" eş değil.
+    Yalnız tek bir sayıdan oluşan şıklar karşılaştırılır.
+    """
+    gorulen, ciftler = {}, []
+    for harf, sik in sorted(options.items()):
+        if not isinstance(sik, str):
+            continue
+        m = TEK_SAYI.fullmatch(re.sub(r"[*\s]", "", sik).replace("−", "-"))
+        if not m:
+            continue
+        on, tam, ondalik, birim = m.groups()
+        yuzde = "%" in (on, birim)
+        birim = "" if birim == "%" else birim.casefold().replace("tl", "₺")
+        deger = float(tam.replace(".", "") + "." + (ondalik or "0"))
+        ilk = gorulen.setdefault((deger, yuzde, birim), harf)
+        if ilk != harf:
+            ciftler.append((ilk, harf))
+    return ciftler
+
+
 def letter_pattern(seq):
     """Cevap anahtarındaki adayın fark edebileceği mekanik örüntüleri bulur."""
     issues = []
@@ -547,6 +573,10 @@ def audit(path):
                 option_values.append(text_key(value))
         if len(option_values) != len(set(option_values)):
             out.append(("FATAL", "şema", f"{qid}: aynı metni taşıyan birden fazla şık var."))
+        else:
+            for ilk, ikinci in es_degerli_siklar(opts):
+                out.append(("FATAL", "şema", f"{qid}: {ilk} ve {ikinci} şıkları aynı değer "
+                                             f"({opts[ilk]} = {opts[ikinci]})."))
 
         if not isinstance(q["sol"], str) or not q["sol"].strip():
             out.append(("FATAL", "şema", f"{qid}: çözüm boş."))
