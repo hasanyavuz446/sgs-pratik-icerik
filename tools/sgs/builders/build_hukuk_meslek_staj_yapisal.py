@@ -251,16 +251,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0016': patch(
-        'Sekiz yıldır SMMM olarak çalışan bir meslek mensubu, yeminli mali müşavir olmak için başvurmak istemektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Vergi inceleme yetkisi almış ve mesleki yeterlilik sınavını vermiş bir kişi, yeminli mali müşavir olmak istemektedir. 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, bu kişiyle ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Süre, SMMM olarak fiilen çalışılan süredir',
-            'B': 'Sekiz yıllık çalışma başvuru için yetmez',
-            'C': 'On yıllık süre, adayın stajda geçirdiği süreyi de kapsar',
-            'D': 'YMM ruhsatı alınmadan YMM unvanı kullanılamaz',
-            'E': 'Çalışma süresi şartı lisansüstü diplomayla kalkmaz',
+            'A': 'Yeminli mali müşavirlik sınavından muaftır, on yıllık süreyi tamamlayınca ruhsat alır',
+            'B': 'Yeminli mali müşavirlik sınavını kazanınca on yıllık süre aranmadan ruhsat alır',
+            'C': 'Yeminli mali müşavirlik sınavına girebilir, ruhsat için on yılı tamamlaması gerekir',
+            'D': 'On yıllık süreyi tamamlamadan yeminli mali müşavirlik sınavına giremez',
+            'E': 'Yeminli mali müşavirlik sınavına girebilmek için önce üç yıl staj yapması gerekir',
         },
         'C',
-        '3568 md. 9: yeminli mali müşavir olabilmek için en az on yıl serbest muhasebeci mali müşavirlik yapmış olmak, YMM sınavını vermiş olmak ve YMM ruhsatını almış olmak gerekir. Süre SMMM olarak fiilen çalışılan süredir; stajda geçen süre buna dâhil değildir ve lisansüstü diploma şartı kaldırmaz.',
+        '3568 md. 9: Vergi inceleme yetkisini almış ve yeterlilik sınavını vermiş olanlar, yeterlilik sınavını kazandıkları tarihten itibaren açılacak yeminli mali müşavirlik SINAVLARINA KATILABİLİR. Ancak RUHSAT alabilmeleri için on yıllık süreyi TAMAMLAMALARI şarttır.',
+        ref='3568 sayılı Kanun md. 9',
     ),
     # düzey 3
     '0017': patch(
@@ -303,29 +304,31 @@ _PATCHES = {
     ),
     # düzey 2
     '0020': patch(
-        'Yeminli mali müşavirlik ruhsatını alan bir meslek mensubu, yemin etmeden tasdik işlerine başlamıştır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Serbest muhasebeci mali müşavirlik mesleğini resmen düzenlemiş yabancı bir devletin vatandaşı, Türkiye’de serbest muhasebeci mali müşavir unvanıyla çalışmak istemektedir. 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, öteki şartların varlığı hâlinde bu izin aşağıdakilerden hangisinin onayıyla verilebilir?',
         {
-            'A': 'Yeminli mali müşavirler faaliyete başlamadan önce yemin eder',
-            'B': "Yemin yükümlülüğü SMMM'ler için öngörülmemiştir",
-            'C': 'Yemin her tasdik işi için ayrı ayrı edilir',
-            'D': 'Yemin yükümlülüğü yazılı taahhütle değiştirilmemiştir',
-            'E': 'Yemin etmeden tasdik işine başlanması mevzuata aykırıdır',
+            'A': 'Dışişleri Bakanı',
+            'B': 'Birlik Genel Kurulu',
+            'C': 'Cumhurbaşkanı',
+            'D': 'Hazine ve Maliye Bakanı',
+            'E': 'Birlik Yönetim Kurulu',
         },
         'C',
-        '3568 md. 11: yeminli mali müşavirler mesleki faaliyete başlamadan önce yemin ederler. Yemin bir kez edilir, YMM unvanına bağlıdır ve serbest muhasebeci mali müşavirler için öngörülmemiştir.',
+        '3568 md. 8: Mesleği resmen düzenlemiş yabancı devletin vatandaşlarının, aranan nitelikleri taşımaları ve KARŞILIKLILIK şartıyla serbest muhasebeci mali müşavir unvanı altında çalışmalarına CUMHURBAŞKANININ onayı ile izin verilebilir.',
+        ref='3568 sayılı Kanun md. 8',
     ),
     # düzey 2
     '0021': patch(
-        'Bir kişi, mesleğe yeni girmek için serbest muhasebeci unvanını kullanmak istemektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, geçici maddelerdeki hükümler dışında aşağıdakilerden hangisi için serbest muhasebeci mali müşavirlik sınavını kazanmış olma şartı aranmaz?',
         {
-            'A': 'Bu unvanla mesleğe yeni giriş kapanmıştır',
-            'B': 'Unvan, yeminli mali müşavirliğe geçiş için ara basamak olarak korunmuştur',
-            'C': 'Mevcut serbest muhasebecilerin kazanılmış hakları korunmuştur',
-            'D': 'Şartları taşıyanlara SMMM unvanına geçiş imkânı tanınmıştır',
-            'E': "Değişiklik 5786 sayılı Kanun'la yapılmıştır",
+            'A': 'Stajını bir yeminli mali müşavirin yanında tamamlayan kişi',
+            'B': 'Vergi inceleme yetkisi alıp yeterlilik ve yeminli mali müşavirlik sınavlarını veren kişi',
+            'C': 'Hukuk fakültesinden mezun olup avukatlık ruhsatı alan kişi',
+            'D': 'Bir özel kuruluşun muhasebe biriminde on yıl birinci derece imza yetkisiyle çalışan kişi',
+            'E': 'Muhasebe dalında doktora yapıp üniversitede öğretim üyesi olarak çalışan kişi',
         },
         'B',
-        "5786 sayılı Kanun'la 3568 sayılı Kanun'da yapılan değişiklikten sonra serbest muhasebeci unvanıyla mesleğe yeni giriş kapanmıştır. O tarihte unvanı taşıyanların kazanılmış hakları korunmuş, şartları taşıyanlara SMMM unvanına geçiş imkânı tanınmıştır. Unvan YMM'liğe geçiş için bir ara basamak değildir.",
+        '3568 md. 5/A-c: Kanunları uyarınca VERGİ İNCELEME YETKİSİNİ almış ve mesleki yeterlilik sınavında başarılı olduktan sonra YEMİNLİ MALİ MÜŞAVİRLİK SINAVINI vermiş olanlarda, serbest muhasebeci mali müşavirlik sınavını kazanmış olma şartı aranmaz. Öteki durumlar için maddede böyle bir istisna yoktur.',
+        ref='3568 sayılı Kanun md. 5',
     ),
     # düzey 3
     '0022': patch(
@@ -368,29 +371,31 @@ _PATCHES = {
     ),
     # düzey 2
     '0025': patch(
-        'Bir aday, SMMM ve YMM unvanları için aranan özel şartları birbirine karıştırmıştır. Buna göre meslek mensubu olma şartları bakımından aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, aşağıdakilerden hangisi serbest muhasebeci mali müşavir olabilmek için aranan özel şartlardan biri değildir?',
         {
-            'A': 'SMMM olabilmek için meslek yeterlilik sınavını kazanmak gerekir',
-            'B': 'SMMM olabilmek için üç yıl staj yapmış olmak gerekir',
-            'C': 'SMMM olabilmek için en az on yıl bir meslek mensubunun yanında çalışmış olmak gerekir',
-            'D': 'YMM olabilmek için en az on yıl SMMM olarak çalışmış olmak gerekir',
-            'E': 'SMMM olabilmek için kanunda sayılan dallarda en az lisans düzeyinde öğrenim görmüş olmak gerekir',
+            'A': 'Serbest muhasebeci mali müşavirlik sınavını kazanmış olmak',
+            'B': 'En az üç yıl staj yapmış olmak',
+            'C': 'Meslekle ilgili bir işte en az on yıl çalışmış olmak',
+            'D': 'Serbest muhasebeci mali müşavirlik ruhsatını almış olmak',
+            'E': 'Kanun’da belirtilen öğrenim şartını taşımak',
         },
         'C',
-        "3568 md. 5: SMMM'nin özel şartları öğrenim, ÜÇ YILLIK staj, sınav ve ruhsattır. ON YILLIK çalışma şartı md. 9'da YEMİNLİ MALİ MÜŞAVİR olmak için aranır.",
+        '3568 md. 5: Özel şartlar öğrenim, en az üç yıl staj, serbest muhasebeci mali müşavirlik sınavını kazanmak ve ruhsat almaktır. ON YILLIK süre, yeminli mali müşavir olabilmek için aranan serbest muhasebeci mali müşavirlik süresidir (md. 9).',
+        ref='3568 sayılı Kanun md. 5, 9',
     ),
     # düzey 2
     '0026': patch(
-        'Mesleğe girmek isteyen bir aday, unvandan bağımsız olarak herkesten aranan koşulları listelemektedir. Buna göre genel şartlar bakımından aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, serbest muhasebeci mali müşavirlik sınavıyla ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Medeni hakları kullanma ehliyetine sahip olmak genel şartlardandır',
-            'B': 'Belirli bir tutarın üzerinde sermaye veya teminat göstermiş olmak genel şartlardandır',
-            'C': 'Sayılan suçlardan hüküm giymemiş olmak, ceza affa uğramış olsa da aranır',
-            'D': 'Ceza veya disiplin soruşturması sonucunda memuriyetten çıkarılmamış olmak genel şartlardandır',
-            'E': 'Kamu haklarından mahrum bulunmamak genel şartlardandır',
+            'A': 'Hazine ve Maliye Bakanlığı tarafından yazılı olarak yapılır',
+            'B': 'Birlik tarafından yazılı olarak yapılır',
+            'C': 'Odalar tarafından yazılı ve sözlü olarak yapılır',
+            'D': 'Yükseköğretim Kurulu tarafından yazılı olarak yapılır',
+            'E': 'Birlik tarafından sözlü olarak yapılır',
         },
         'B',
-        '3568 md. 4: genel şartlar vatandaşlık, medeni hakları kullanma ehliyeti, kamu haklarından mahrum bulunmama, sayılan suçlardan hüküm giymemiş olma (affa uğramış olsa dahi) ve memuriyetten çıkarılmamış olmadır. SERMAYE ya da TEMİNAT şartı öngörülmemiştir.',
+        '3568 md. 7: Serbest muhasebeci mali müşavirlik sınavı BİRLİK tarafından YAZILI olarak yapılır. Bakanlık ve Yükseköğretim Kurulu, sınavı yapmaz; sınav komisyonunun oluşumunda yer alır.',
+        ref='3568 sayılı Kanun md. 7',
     ),
     # düzey 2
     '0027': patch(
@@ -420,29 +425,31 @@ _PATCHES = {
     ),
     # düzey 2
     '0029': patch(
-        'On yıldır serbest muhasebeci mali müşavir olarak çalışan bir meslek mensubu ile mesleğe yeni giren bir aday, yeminli mali müşavirlik koşullarını değerlendirmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, yeminli mali müşavir olabilmek için aranan şartlarla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': "Vergi inceleme yetkisi alanların bu yetkiden sonra kamuda geçen süreleri SMMM'likte geçmiş sayılır",
-            'B': 'Yeminli mali müşavirlik unvanı, staj tamamlandıktan sonra doğrudan kazanılabilir',
-            'C': "YMM'ler mesleki faaliyete başlamadan önce yemin eder",
-            'D': 'Yeminli mali müşavir olmak için en az on yıl SMMM olarak çalışmış olmak gerekir',
-            'E': 'YMM olmak için YMM sınavını vermiş olmak gerekir',
+            'A': 'Yeminli mali müşavirlik sınavını vermiş olmak gerekir',
+            'B': 'Yeminli mali müşavirlik stajının tamamlanması gerekir',
+            'C': 'İktisat dalında öğretim üyeliğinde geçen süre, on yıllık süreden sayılır',
+            'D': 'Yeminli mali müşavir ruhsatını almış olmak gerekir',
+            'E': 'En az on yıl serbest muhasebeci mali müşavirlik yapmış olmak gerekir',
         },
         'B',
-        '3568 md. 9: yeminli mali müşavirlik doğrudan kazanılamaz; en az ON YIL SMMM olarak çalışmış olmak, YMM sınavını vermek ve ruhsat almak gerekir. Vergi inceleme yetkisi alanların bu yetkiden sonra kamuda geçen süreleri SMMM\'likte geçmiş sayılır (md. 9).',
+        '3568 md. 9: Yeminli mali müşavir olabilmek için en az on yıl serbest muhasebeci mali müşavirlik yapmış, yeminli mali müşavirlik sınavını vermiş ve ruhsat almış olmak gerekir. Kanun bu unvan için ayrı bir STAJ ÖNGÖRMEZ. Sayılan dallarda öğretim üyeliğinde geçen süre on yıllık süreden sayılır.',
+        ref='3568 sayılı Kanun md. 9',
     ),
     # düzey 2
     '0030': patch(
-        'Meslek yeterlilik sınavını kazanan bir aday, faaliyete başlayabilmek için tamamlaması gereken son adımları belirlemektedir. Buna göre ruhsat ve oda kaydı bakımından aşağıdakilerden hangisi yanlıştır?',
+        'Ruhsat sahibi bir meslek mensubunun soyadı değişmiştir. Serbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavirlerin Çalışma Usul ve Esasları Hakkında Yönetmelik’e göre, ruhsatını değişiklikten sonra kaç gün içinde değiştirmekle yükümlüdür?',
         {
-            'A': 'Kanunda sayılan unvan ve yetkiler, ruhsat sahibi olmayanlarca kullanılamaz',
-            'B': 'Ruhsat, genel ve özel şartların tamamını taşıyanlara verilir',
-            'C': 'Ruhsat alan meslek mensubunun ayrıca odaya kaydolmasına gerek yoktur',
-            'D': 'Meslek mensubu mesleki faaliyet için bölgesindeki odaya kaydolur',
-            'E': 'Ruhsat hem SMMM hem YMM için düzenlenir',
+            'A': '10',
+            'B': '15',
+            'C': '30',
+            'D': '60',
+            'E': '90',
         },
         'C',
-        '3568 md. 15: meslek mensupları mesleki faaliyette bulunabilmek için bölgesi içinde bulundukları ODAYA KAYDOLMAK zorundadır. Ruhsat tek başına faaliyet için yeterli değildir.',
+        'Çalışma Usul Yönetmeliği md. 62 (24.02.2025 değişikliği): Başka bir oda bölgesine naklolan veya isim ya da soyadı değişen meslek mensupları, 30 GÜN içinde ruhsatlarını değiştirmekle yükümlüdür.',
+        ref='Çalışma Usul ve Esasları Hakkında Yönetmelik md. 62',
     ),
     # düzey 2
     '0031': patch(
@@ -693,16 +700,17 @@ _PATCHES = {
     ),
     # düzey 1
     '0050': patch(
-        'Bir aday; öğrenim, staja giriş sınavı, staj, meslek yeterlilik sınavı ve ruhsat adımlarını sıralamış, oda kaydını bu sıranın neresine yerleştireceğini belirleyememiştir. Buna göre aday mesleğe giriş sürecinde hangi aşamada odaya kaydolur?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, serbest muhasebeci mali müşavir olmak isteyen bir kişinin meslek mensubu olarak odaya üye olması aşağıdaki aşamalardan hangisinde gerekir?',
         {
-            'A': 'Stajına başladığında',
-            'B': 'Lisans öğrenimini tamamladığında',
+            'A': 'Staja giriş sınavını kazandıktan sonra, staja başlamadan önce',
+            'B': 'Stajını tamamladıktan sonra, meslek sınavına girmeden önce',
             'C': 'Ruhsatını aldıktan sonra, mesleki faaliyete başlamadan önce',
-            'D': 'Staja giriş sınavını kazandığında',
-            'E': 'Meslek yeterlilik sınavına başvurusunu yaptığı aşamada, sınav sonucundan önce',
+            'D': 'Mesleki faaliyete başladıktan sonra, ilk beyanname döneminden önce',
+            'E': 'Meslek sınavını kazandıktan sonra, ruhsat başvurusundan önce',
         },
         'C',
-        '3568 md. 15: meslek mensupları mesleki faaliyette bulunabilmek için bölgesi içinde bulundukları odaya kaydolur. Bu, ruhsat alındıktan sonraki son adımdır; staj döneminde meslek mensubu sıfatı doğmadığı için oda kaydı da söz konusu olmaz.',
+        '3568 md. 15: Odalara üye olmayan MESLEK MENSUPLARI mesleki faaliyette bulunamaz. Meslek mensubu sıfatı ruhsatın alınmasıyla kazanılır (md. 5); bu nedenle odaya üyelik RUHSATTAN SONRA ve mesleki FAALİYETE BAŞLAMADAN ÖNCE gerçekleşir.',
+        ref='3568 sayılı Kanun md. 5, 15',
     ),
     # düzey 1
     '0051': patch(
@@ -746,16 +754,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0054': patch(
-        'Biri SMMM, diğeri YMM olmak isteyen iki aday, kendilerinden aranan koşulları karşılaştırmaktadır. Buna göre mesleğe giriş şartları bakımından aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, Temel Eğitim ve Staj Merkezinin kurs ve seminerlerinde geçen sürelerin en çok ne kadarı staj süresinden sayılır?',
         {
-            'A': 'Genel şartlar yalnızca serbest muhasebeci mali müşavirler için aranır',
-            'B': 'Özel şartlar unvana göre farklılaşır',
-            'C': 'Genel şartlar hem SMMM hem YMM adayları için aranır',
-            'D': 'Her iki unvan için de ruhsat ve oda kaydı gerekir',
-            'E': "SMMM için üç yıllık staj, YMM için ise en az on yıllık SMMM'lik süresi aranır",
+            'A': 'Altı ay',
+            'B': 'Dokuz ay',
+            'C': 'Bir yıl',
+            'D': 'On sekiz ay',
+            'E': 'İki yıl',
         },
         'A',
-        '3568 md. 4: genel şartlar mesleğe girecek HERKES için aranır; unvan ayrımı yapmaz. Özel şartlar ise md. 5 (SMMM) ve md. 9 (YMM) ile ayrı ayrı düzenlenmiştir.',
+        '3568 md. 6: Temel Eğitim ve Staj Merkezinin kurs ve seminerlerinde geçen ve ALTI AYI AŞMAYAN süreler staj süresinden sayılır.',
+        ref='3568 sayılı Kanun md. 6',
     ),
     # düzey 3
     '0055': patch(
@@ -824,7 +833,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0060': patch(
-        'Staj, sınavlar ve mesleğe giriş ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. SMMM olabilmek için üç yıl staj gerekir. II. YMM olabilmek için en az beş yıl SMMM olarak çalışmak gerekir. III. Staja giriş sınavını kazanmak SMMM unvanı kazandırır. IV. Ruhsat, genel ve özel şartların tamamını taşıyanlara verilir.',
+        'I. Serbest muhasebeci mali müşavir olabilmek için en az üç yıl staj yapılması gerekir.\nII. Yeminli mali müşavir olabilmek için en az beş yıl serbest muhasebeci mali müşavirlik yapılması gerekir.\nIII. Yeminli mali müşavirlik sınavını odalar yapar.\nIV. Kamu haklarından mahrum bulunmamak, iki unvan için de aranır.\n\n3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, yukarıdaki ifadelerden hangileri yanlıştır?',
         {
             'A': 'II ve III',
             'B': 'I ve IV',
@@ -833,7 +842,8 @@ _PATCHES = {
             'E': 'Yalnız II',
         },
         'A',
-        "II YANLIŞ: 3568 md. 9 en az ON YIL SMMM'lik arar. III YANLIŞ: staja giriş sınavı yalnızca stajın başlangıcına kapı açar; unvan için staj ve meslek yeterlilik sınavı gerekir. I (md. 5/A-b) ve IV (md. 4-5) doğrudur.",
+        'II YANLIŞ: En az ON YIL serbest muhasebeci mali müşavirlik yapılması gerekir (md. 9). III YANLIŞ: Yeminli mali müşavirlik sınavını BİRLİK yapar (md. 10). I (md. 5) ve genel şartları düzenleyen md. 4’e göre IV doğrudur.',
+        ref='3568 sayılı Kanun md. 4, 5, 9, 10',
     ),
 }
 

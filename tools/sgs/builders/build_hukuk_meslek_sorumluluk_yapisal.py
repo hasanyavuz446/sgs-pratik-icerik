@@ -70,16 +70,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0002': patch(
-        'Bir meslek mensubu, meslek kurallarına aykırı davranışı nedeniyle hakkında işlem yapılmasını beklemektedir. Buna göre disiplin sorumluluğu bakımından aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, disiplin cezalarıyla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Savunma hakkı tanınmadan disiplin cezası verilemez',
-            'B': 'İlk derece disiplin cezasını oda disiplin kurulu verir',
-            'C': 'Disiplin sorumluluğu meslek örgütü önünde doğar',
-            'D': 'Disiplin cezası verilebilmesi için fiilin ayrıca suç oluşturması gerekir',
-            'E': 'Kesinleşen disiplin cezasına karşı idari yargıda iptal davası açılabilir',
+            'A': 'Üç yıl içinde yinelenen davranışlarda, bir öncekinden daha ağır ceza uygulanabilir',
+            'B': 'Disiplin kurulu, bir derece hafif disiplin cezası uygulanmasına karar verebilir',
+            'C': 'Disiplin cezası, kesinleştiği meslek mensubuna bildirildikten sonra uygulanır',
+            'D': 'Hakkında ceza takibatı yapılan meslek mensubuna, takibat bitmeden disiplin cezası verilemez',
+            'E': 'Meslek mensubunun savunması alınmadan disiplin cezası verilemez',
         },
         'D',
-        'Disiplin sorumluluğu, meslek düzenini korumaya yönelik bağımsız bir rejimdir; fiilin ayrıca SUÇ oluşturması ARANMAZ. 3568 md. 48 disiplin cezalarını, Anayasa md. 129 savunma hakkını, İYUK ise kesinleşen cezaya karşı yargı yolunu düzenler.',
+        '3568 md. 48: Takibat ve hüküm tesisi, disiplin soruşturması yapılmasına ve disiplin cezası uygulanmasına ENGEL DEĞİLDİR. Savunma alınmadan ceza verilemez, kurul bir derece ağır veya hafif ceza verebilir ve ceza kesinleştiği bildirildikten sonra uygulanır.',
+        ref='3568 sayılı Kanun md. 48',
     ),
     # düzey 3
     '0003': patch(
@@ -139,16 +140,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0007': patch(
-        'Bir yeminli mali müşavir, gerçeği yansıtmayan bir beyannameyi tasdik etmiş; tasdik nedeniyle vergi ziyaı doğmuş ve mükellef adına vergi ile ceza tarh edilmiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir yeminli mali müşavirin yaptığı tasdikin doğru olmadığı anlaşılmıştır. 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, yeminli mali müşavirin sorumluluğuyla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Koşulları varsa cezai sorumluluk da doğabilir',
-            'B': 'Yeminli mali müşavirin sorumluluğu ikinci derecededir; önce mükellefin malvarlığına başvurulur',
-            'C': 'Fiil ayrıca disiplin sorumluluğu doğurabilir',
-            'D': 'Sorumluluk, yapılan tasdikin kapsamı ile sınırlıdır',
-            'E': 'YMM, ziyaa uğratılan vergiden ve kesilecek cezalardan mükellefle birlikte müteselsilen sorumludur',
+            'A': 'Diğer kanunlardan doğan sorumlulukları da saklıdır',
+            'B': 'Ziyaa uğratılan vergiden sorumludur, kesilecek cezalardan sorumlu değildir',
+            'C': 'Mali sorumluluğu ile disiplin sorumluluğu, ayrı ayrı müstakil raporla tespit edilir',
+            'D': 'Mükellefle birlikte müştereken ve müteselsilen sorumlu olur',
+            'E': 'Sorumluluğu, tasdikin kapsamıyla sınırlıdır',
         },
         'B',
-        '3568 md. 12/4: yeminli mali müşavirler yaptıkları tasdikin doğru olmaması hâlinde, tasdikin kapsamıyla sınırlı olmak üzere ziyaa uğratılan vergilerden ve kesilecek cezalardan mükellefle birlikte MÜTESELSİLEN sorumludur. Müteselsil sorumlulukta alacaklı borçlulardan herhangi birine doğrudan başvurabilir; sıra koşulu yoktur.',
+        '3568 md. 12: Tasdik doğru değilse yeminli mali müşavir, tasdikin kapsamıyla sınırlı olarak ziyaa uğratılan vergilerden VE KESİLECEK CEZALARDAN mükellefle birlikte müştereken ve müteselsilen sorumludur. Mali sorumluluk ile disiplin sorumluluğu ayrı ayrı müstakil raporla tespit edilir; diğer kanunlardaki sorumluluklar saklıdır.',
+        ref='3568 sayılı Kanun md. 12',
     ),
     # düzey 2
     '0008': patch(
@@ -180,7 +182,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0010': patch(
-        'Müşterek ve müteselsil sorumluluk ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. Beyannameyi imzalayan meslek mensubu, kayıtlara aykırılıktan mükellefle birlikte sorumlu olabilir. II. YMM, yanlış tasdikten mükellefle birlikte müteselsilen sorumludur. III. Alacaklı, önce mükellefe başvurmak ve sonuç alamazsa meslek mensubuna yönelmek durumundadır. IV. Meslek mensubu, kanuni sorumluluğunu sözleşmeyle kaldırabilir.',
+        'I. Yeminli mali müşavir, yaptığı tasdikin kapsamını raporda açıkça belirtir.\nII. Kamu kurumlarına verilen tasdik edilmiş mali tablolar, tasdikin kapsamı ölçüsünde incelenmiş belge kabul edilir.\nIII. Tasdik edilen konularda kamu idaresi, teftiş ve inceleme yetkisini kullanamaz.\nIV. Yeminli mali müşavirin yazılı savunması istenmeden sorumluluk raporu yazılabilir.\n\n3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, yukarıdaki ifadelerden hangileri yanlıştır?',
         {
             'A': 'I ve II',
             'B': 'II ve III',
@@ -189,20 +191,22 @@ _PATCHES = {
             'E': 'III ve IV',
         },
         'E',
-        'III YANLIŞ: müteselsil sorumlulukta alacaklı borçlulardan dilediğine doğrudan başvurabilir; sıra koşulu yoktur (TBK md. 162 vd.). IV YANLIŞ: kanuni sorumluluk sözleşmeyle kaldırılamaz. I (VUK mük. md. 227) ve II (3568 md. 12/4) doğrudur.',
+        '3568 md. 12: III YANLIŞ: Kamu idaresine tanınan TEFTİŞ VE İNCELEME YETKİLERİ saklıdır, gerektiğinde inceleme tekrarlanabilir. IV YANLIŞ: Sorumluluk raporu yazılabilmesi için YAZILI SAVUNMA istenir. I ve II aynı maddede yer alır ve doğrudur.',
+        ref='3568 sayılı Kanun md. 12',
     ),
     # düzey 2
     '0011': patch(
-        "Bir meslek mensubu, bürosunun tabelasını yönetmelikte öngörülen ölçüler içinde asmış; ayrıca yerel bir gazeteye 'en uygun ücret' vurgusuyla ilan vermiştir. Buna göre aşağıdakilerden hangisi doğrudur?",
+        'Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Mesleklerine İlişkin Haksız Rekabet ve Reklam Yasağı Yönetmeliği’ne göre, aşağıdakilerden hangisi meslek mensubunun tabelasında yer alamaz?',
         {
-            'A': 'Reklam yasağı yalnızca yeminli mali müşavirleri bağlar',
-            'B': 'Her ikisi de reklam yasağını ihlal eder',
-            'C': 'İş elde etmeye yönelik gazete ilanı serbesttir; yalnızca tabela ölçüsü aşılırsa ihlal doğar',
-            'D': 'Her ikisi de serbesttir; meslek mevzuatı reklamı yasaklamaz',
-            'E': 'Tabela reklam sayılmaz; iş elde etmeye yönelik gazete ilanı reklam yasağını ihlal eder',
+            'A': 'Oda ve Birlik amblemi',
+            'B': 'Elektronik posta adresi',
+            'C': 'Akademik unvanı',
+            'D': 'Büronun telefon numarası',
+            'E': 'Eski kamu görevinin adı',
         },
         'E',
-        "3568 md. 45: meslek mensupları iş elde etmek için açık veya kapalı, dolaylı ya da dolaysız REKLAM SAYILABİLECEK faaliyetlerde bulunamazlar. Yönetmelikte belirlenen ölçüler içindeki tabela ve kartvizit reklam sayılmaz; ücret vurgusuyla iş çağrısı ise ayrıca md. 46'ya ve Haksız Rekabet Yönetmeliğine de aykırıdır.",
+        'Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 14: Tabelada oda ve Birlik amblemi, meslek unvanı, ad ve soyadı, varsa akademik unvan, adres, telefon, internet ve elektronik posta adresi yer alabilir. Yönetmelikte belirlenenlerin dışında unvan ve deyimlere yer verilemez; GEÇMİŞ KAMU GÖREVİ bunlar arasında sayılmamıştır.',
+        ref='Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 14',
     ),
     # düzey 3
     '0012': patch(
@@ -261,16 +265,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0016': patch(
-        'Bir meslek mensubu; müşterisine ait bilgiyi (I) kanunla yetkili kılınmış bir idari incelemede idareye vermiş, (II) mahkemede tanık sıfatıyla açıklamış, (III) bir yatırım kararında kendi yararına kullanmıştır. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'I. Mahkemede tanık olarak bilgi vermek\nII. Suç teşkil eden bir hâli yetkili mercie duyurmak\nIII. Müşterisinin ticari sırrını meslektaşına anlatmak\n\n3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, meslek mensubunun yukarıdaki davranışlarından hangileri meslek sırrının hukuka aykırı biçimde açıklanmasıdır?',
         {
-            'A': 'I ve II sır ifşası sayılmaz; III yasaktır',
-            'B': 'Üçü de sır ifşası sayılır',
-            'C': 'Yalnızca III sır ifşası sayılmaz; I ve II yasaktır',
-            'D': 'Üçü de hukuka uygundur',
-            'E': 'Yalnızca I sır ifşası sayılmaz; II ve III yasaktır',
+            'A': 'Yalnız III',
+            'B': 'Yalnız I',
+            'C': 'I ve II',
+            'D': 'II ve III',
+            'E': 'I, II ve III',
         },
         'A',
-        '3568 md. 43: meslek mensupları işleri dolayısıyla öğrendikleri bilgi ve sırları ifşa edemez ve KENDİ YARARLARINA KULLANAMAZLAR. Ancak ADLİ VEYA İDARİ her türlü inceleme ve soruşturma bu hükmün kapsamı dışındadır ve TANIKLIK sırrın ifşası sayılmaz.',
+        '3568 md. 43: TANIKLIK sırrın ifşası sayılmaz (I) ve suç teşkil eden hâllerin yetkili mercilere DUYURULMASI MECBURİDİR (II). İş dolayısıyla öğrenilen sırrın bir meslektaşa anlatılması ise ifşadır ve yasaktır (III).',
+        ref='3568 sayılı Kanun md. 43',
     ),
     # düzey 2
     '0017': patch(
@@ -316,16 +321,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0020': patch(
-        'Bir meslek mensubu, iş sahibiyle asgari ücret tarifesinin altında bir ücret üzerinde anlaşmıştır. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Serbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavirlerin Çalışma Usul ve Esasları Hakkında Yönetmelik’e göre, meslek mensubunun hizmetine karşılık alacağı ücretle ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Taraflar ücreti serbestçe belirleyebilir; tarife yol göstericidir',
-            'B': 'Tarifede belirlenen tutarın altında iş kabul edilemez; aykırılık disiplin sorumluluğu doğurur',
-            'C': 'Tarifenin altında ücret kararlaştırılması, taraflar arasındaki sözleşmeyi baştan kesin hükümsüz kılar',
-            'D': 'Tarife yalnızca yeminli mali müşavirlik işleri için bağlayıcıdır',
-            'E': 'Tarife üst sınırı gösterir; altında ücret kararlaştırmak serbesttir',
+            'A': 'En az miktar, yeminli mali müşavirlerin ücretleri için uygulanmaz',
+            'B': 'En az miktarın üzerindeki ücret, iş sahibiyle serbestçe belirlenebilir',
+            'C': 'En az miktarın altında ücret, bağlı olunan odanın izniyle belirlenebilir',
+            'D': 'En az miktarın üzerinde ücret alınabilmesi, odanın onayına bağlıdır',
+            'E': 'En az miktarın altında ücret, iş sahibinin yazılı isteğiyle belirlenebilir',
         },
         'B',
-        '3568 md. 46: ücretin asgari tutarı tarifeyle belirlenir ve meslek mensupları tarifede yazılı ASGARİ ücretin altında iş kabul edemezler. Tarife TABAN tutarı gösterir. Aykırılık sözleşmeyi kendiliğinden hükümsüz kılmaz; md. 48 uyarınca disiplin sorumluluğu doğurur.',
+        'Çalışma Usul Yönetmeliği md. 46: Ücretin en az miktarının ALTINDA iş kabulü yasaktır; bunun ÜZERİNDEKİ ücret, meslek mensubu ile iş sahibi arasında SERBESTÇE belirlenebilir. Oda izni ya da unvana göre bir istisna öngörülmemiştir.',
+        ref='Çalışma Usul ve Esasları Hakkında Yönetmelik md. 46',
     ),
     # düzey 3
     '0021': patch(
@@ -357,16 +363,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0023': patch(
-        'Bir serbest muhasebeci mali müşavir, defterlerini tuttuğu limited şirkete aynı dönemde ortak olmuş ve şirkete mesleki hizmet vermeyi sürdürmüştür. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir serbest muhasebeci mali müşavir, mesleği yapması yasaklanmış bir kişiyle çalışmak istemektedir. 3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, bu istekle ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Ortaklık, meslek mensubunun bu şirkette ticari vekil olarak çalışmasına da imkân verir',
-            'B': 'Ortaklık serbesttir ve ortağı olunan şirketin defterlerini tutmaya engel oluşturmaz',
-            'C': 'Meslek mensubu hiçbir limited veya anonim şirkete ortak olamaz',
-            'D': 'Hizmet verilen şirkete ortak olmak, meslek mensubunun ruhsatının kendiliğinden düşmesi sonucunu doğurur',
-            'E': 'Ortaklık tarafsızlığı zedelediğinden şirkete mesleki hizmet verilemez; bildirim bunu gidermez',
+            'A': 'Bu kişiyi bağlı olduğu odaya bildirerek bürosunda çalıştırabilir',
+            'B': 'Bu kişiyi bürosunda çalıştıramaz ve onunla mesleki iş birliği yapamaz',
+            'C': 'Bu kişiyi ortak büroda çalıştırabilir, kişisel bürosunda çalıştıramaz',
+            'D': 'Bu kişiyi ücret ödememek koşuluyla bürosunda çalıştırabilir',
+            'E': 'Bu kişiyi bürosunda çalıştıramaz, ancak onunla mesleki iş birliği yapabilir',
         },
         'B',
-        'Meslek mevzuatı (Çalışma Usul ve Esasları Yönetmeliği md. 43) yalnız adi ve kolektif şirket ortaklığını ve komandite ortaklığı yasaklar; meslek mensupları limited ve anonim şirketlere ORTAK olabilir. Ortağı olunan firmaların işlerine bakma yasağı yalnızca YEMİNLİ MALİ MÜŞAVİRLER için öngörülmüştür; serbest muhasebeci mali müşavir ortağı olduğu şirketin defterlerini tutabilir. Ortaklık ruhsatı düşürmez ve ticari vekillik yasağını (Çalışma Usul ve Esasları Yönetmeliği md. 43) kaldırmaz.',
+        '3568 md. 13: Meslek mensupları, KİŞİSEL VEYA ORTAK bürolarında mesleği yapmaları yasaklananları ÇALIŞTIRAMAYACAKLARI gibi, bunlarla her ne şekilde olursa olsun meslekleriyle ilgili İŞ BİRLİĞİ de yapamaz.',
+        ref='3568 sayılı Kanun md. 13',
     ),
     # düzey 2
     '0024': patch(
@@ -384,16 +391,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0025': patch(
-        'Bir meslek mensubu, bir şirkette tam zamanlı hizmet akdiyle çalışırken kendi bürosunda da serbest olarak üç mükellefe hizmet vermeyi sürdürmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir serbest muhasebeci mali müşavir, mesleğin konusuna giren bir alanda hizmet akdiyle çalışmaktadır. Serbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavirlerin Çalışma Usul ve Esasları Hakkında Yönetmelik’e göre, mesleki unvanını kullanmasıyla ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Yeminli mali müşavirler mesleklerini yalnızca bağımsız olarak yürütür',
-            'B': 'Meslek mensupları ticari mümessil, ticari vekil veya acente olarak çalışamaz',
-            'C': 'Meslek mensubu bağımlı çalışırken kendi adına serbest meslek faaliyetini de sürdürebilir',
-            'D': 'Bağımlı çalışan meslek mensubu ruhsatını korur ancak serbest meslek faaliyeti yapamaz',
-            'E': 'Meslek mensubu ya bağımsız ya da bağımlı olarak çalışır',
+            'A': 'İşyerini belirtmesi gerekmeksizin mesleki unvanını kullanabilir',
+            'B': 'Hizmet akdiyle çalıştığı sürece mesleki unvanını kullanamaz',
+            'C': 'Çalıştığı işyerinin unvanını belirtmek koşuluyla mesleki unvanını kullanabilir',
+            'D': 'Bağlı olduğu odanın iznini almak koşuluyla mesleki unvanını kullanabilir',
+            'E': 'İşvereninin yazılı iznini almak koşuluyla mesleki unvanını kullanabilir',
         },
         'C',
-        '3568 md. 45: meslek mensupları gerçek ve tüzel kişilere tabi ve onların işyerlerine bağlı olarak hizmet akdiyle çalışamazlar. Bağımlı çalışan SMMM ruhsatını korur ancak aynı anda kendi adına SERBEST MESLEK FAALİYETİ yürütemez.',
+        'Çalışma Usul Yönetmeliği md. 61 (24.02.2025 değişikliği): Mesleğin konusuna giren alanlarda hizmet akdiyle çalışan meslek mensupları, ÇALIŞTIKLARI İŞYERİNİN UNVANINI BELİRTMEK koşuluyla mesleki unvanlarını kullanabilir. Yönetmelik oda veya işveren izni aramaz.',
+        ref='Çalışma Usul ve Esasları Hakkında Yönetmelik md. 61',
     ),
     # düzey 2
     '0026': patch(
@@ -578,16 +586,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0039': patch(
-        'Reklam yasağı bakımından aşağıdakilerden hangisi yanlıştır?',
+        'Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Mesleklerine İlişkin Haksız Rekabet ve Reklam Yasağı Yönetmeliği’ne göre, meslek mensuplarının telefon rehberindeki kayıtlarıyla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Belirlenen ölçüler içindeki tabela ve kartvizit reklam sayılmaz',
-            'B': 'Yasağın ihlali disiplin sorumluluğu doğurur',
-            'C': 'Yasak açık ve kapalı her türlü reklamı kapsar',
-            'D': 'İş elde etmeye yönelik reklam sayılabilecek her türlü faaliyet yasaktır',
-            'E': 'Meslek mensubu, iş elde etmek amacıyla dolaylı yollarla tanıtım yapabilir',
+            'A': 'Elektronik posta adresini yayınlatabilir',
+            'B': 'Rehberin meslekler kısmında yer alabilir',
+            'C': 'Kayıtların alfabetik sırada dizilmesi gerekir',
+            'D': 'Büro adresini ve faks numarasını yayınlatabilir',
+            'E': 'Kaydını diğerlerinden ayıran bir sembol kullanabilir',
         },
         'E',
-        '3568 md. 45: meslek mensupları iş elde etmek için AÇIK VEYA KAPALI, DOLAYLI YA DA DOLAYSIZ reklam sayılabilecek faaliyetlerde bulunamazlar. Yasak dolaylı yolları da kapsar.',
+        'Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 17: Meslek mensupları, alfabetik sırada dizilmek ve diğer meslek mensuplarından AYIRT EDİCİ ifade, SEMBOL veya işaret KULLANMAMAK koşuluyla rehberin meslekler kısmında ad, soyad, adres, telefon, faks, internet ve elektronik posta bilgilerini yayınlatabilir.',
+        ref='Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 17',
     ),
     # düzey 2
     '0040': patch(
@@ -647,16 +656,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0044': patch(
-        'Bir meslek mensubuna, tasdik hizmeti verdiği müşterisi tarafından yüksek değerli bir hediye sunulmuştur. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bağımlı çalışan bir meslek mensubuna, kararlarını etkilemek amacıyla teşvik teklif edilmiştir. Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirlerin Mesleki Faaliyetlerinde Uyacakları Etik İlkeler Hakkında Yönetmelik’e göre, aşağıdakilerden hangisi alınabilecek önlemlerden biri değildir?',
         {
-            'A': 'Değerli hediye kişisel çıkar tehdidi doğurur',
-            'B': 'Kısıt nakit hediyelerle sınırlı değildir',
-            'C': 'Önemsiz ve makul ağırlamalar tehdit oluşturmayabilir',
-            'D': 'Değerli hediye kabul edilmemelidir',
-            'E': 'Odaya bildirilen hediye kabul edilebilir',
+            'A': 'Teklifin hemen üst yönetime bildirilmesi',
+            'B': 'Teklif alabilecek yakın aile üyelerine tehditler hakkında bilgi verilmesi',
+            'C': 'İşverenin yönetişimden sorumlu olanlarına bilgi verilmesi',
+            'D': 'Yasal tavsiye alındıktan sonra meslek örgütüne bilgi verilmesi',
+            'E': 'Teklifin, işverene bildirilmeden kabul edilmesi',
         },
         'E',
-        'Meslek Ahlak Kuralları: müşteriden alınan hediye ve ağırlamalar önemsiz ve makul düzeyi aşıyorsa kişisel çıkar ve yakınlık tehdidi doğurur; kabul edilmemelidir. Kısıt nakitle sınırlı değildir ve odaya bildirim bir önlem oluşturmaz.',
+        'Etik İlkeler md. 85: Teşvik teklifinde üst yönetime veya yönetişimden sorumlu olanlara bilgi verilmesi, yasal tavsiye alınarak meslek örgütüne bilgi verilmesi ve yakın aile üyelerinin bilgilendirilmesi önlemler arasındadır. Tehdit kabul edilebilir düzeye indirilemiyorsa teşvik KABUL EDİLMEMELİDİR.',
+        ref='Etik İlkeler Hakkında Yönetmelik eki md. 84, 85',
     ),
     # düzey 0
     '0045': patch(
@@ -688,16 +698,17 @@ _PATCHES = {
     ),
     # düzey 0
     '0047': patch(
-        'Yeminli mali müşavirin tasdikten doğan müteselsil sorumluluğunun kaynağı aşağıdakilerden hangisidir?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, yeminli mali müşavirlerin tasdik edecekleri belgeler ile tasdike ilişkin usul ve esaslar aşağıdakilerden hangisince çıkarılacak yönetmeliklerle belirlenir?',
         {
-            'A': "3568 sayılı Kanun'un 12. maddesi",
-            'B': "Türk Borçlar Kanunu'nun 49. maddesi",
-            'C': "Türk Ticaret Kanunu'nun 18. maddesi",
-            'D': "3568 sayılı Kanun'un 45. maddesi",
-            'E': "3568 sayılı Kanun'un 43. maddesi",
+            'A': 'Hazine ve Maliye Bakanlığı',
+            'B': 'Sermaye Piyasası Kurulu',
+            'C': 'Birlik Yönetim Kurulu',
+            'D': 'Kamu Gözetimi, Muhasebe ve Denetim Standartları Kurumu',
+            'E': 'Birlik Genel Kurulu',
         },
         'A',
-        '3568 md. 12/4: yeminli mali müşavirler yaptıkları tasdikin doğru olmaması hâlinde, tasdikin kapsamıyla sınırlı olmak üzere ziyaa uğratılan vergilerden ve kesilecek cezalardan mükellefle birlikte müteselsilen sorumludur. md. 43 sır saklamayı, md. 45 yasakları düzenler.',
+        '3568 md. 12: Tasdik edilecek belgeler, tasdik konuları ve tasdike ilişkin usul ve esaslar MALİYE BAKANLIĞINCA (bugünkü adıyla Hazine ve Maliye Bakanlığı) çıkarılacak yönetmeliklerle belirlenir.',
+        ref='3568 sayılı Kanun md. 12',
     ),
     # düzey 0
     '0048': patch(
@@ -743,16 +754,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0051': patch(
-        'Meslek mensubunun sır saklama yükümlülüğü bakımından aşağıdakilerden hangisi yanlıştır?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, kanunen yetkisi olmadığı hâlde meslek unvanlarını kullananlar hakkında aşağıdakilerden hangisi uygulanır?',
         {
-            'A': 'Yükümlülük iş ilişkisi sona erdikten sonra da sürer',
-            'B': 'Yükümlülük kanundan doğar',
-            'C': 'Yükümlülük yanında çalışanları da kapsar',
-            'D': 'Adli ve idari her türlü inceleme ile soruşturma yükümlülüğün kapsamı dışındadır',
-            'E': 'Yükümlülük yalnızca yazılı gizlilik sözleşmesi bulunduğunda doğar',
+            'A': 'Bir yıldan iki yıla kadar hapis ve adlî para cezası',
+            'B': 'Üç aydan altı aya kadar hapis ve adlî para cezası',
+            'C': 'Yüz güne kadar adlî para cezası',
+            'D': 'İdari para cezası',
+            'E': 'Altı aydan bir yıla kadar hapis ve adlî para cezası',
         },
         'E',
-        '3568 md. 43: sır saklama yükümlülüğü KANUNDAN doğar; ayrıca yazılı sözleşme aranmaz. Yükümlülük meslek mensubunu ve yanında çalışanları bağlar, iş ilişkisi bittikten sonra da sürer; adli ve idari inceleme ve soruşturmalar kapsam dışındadır.',
+        '3568 md. 49: Md. 3’ün birinci fıkrasına aykırı davrananlar, yani meslek unvanlarını yetkisi olmadan kullananlar hakkında ALTI AYDAN BİR YILA kadar hapis VE adlî para cezasına hükmolunur. Yüz güne kadar adlî para cezası, md. 49’da sayılan başka aykırılıklar içindir.',
+        ref='3568 sayılı Kanun md. 3, 49',
     ),
     # düzey 2
     '0052': patch(
@@ -798,16 +810,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0055': patch(
-        'Bir meslek mensubu, mesleğe yeni başlayan bir meslektaşının müşterilerine ulaşarak onun deneyimsiz olduğunu söylemiş ve daha düşük ücret önermiştir. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir meslek mensubu, iş almak için asgari ücret tarifesinin altında ücret istemiş ve aynı işi yürüten meslektaşının hizmetlerini yanıltıcı açıklamalarla kötülemiştir. Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Mesleklerine İlişkin Haksız Rekabet ve Reklam Yasağı Yönetmeliği’ne göre, bu iki davranışla ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Davranış serbest piyasa koşullarında hukuka uygundur',
-            'B': 'Davranış haksız rekabet oluşturur; ayrıca tarife altı teklif nedeniyle de aykırılık doğar',
-            'C': 'Haksız rekabet yalnızca aynı unvanı taşıyan meslek mensupları arasında doğar; farklı unvanlarda uygulanmaz',
-            'D': 'Yalnızca meslektaş hakkındaki beyan aykırılık oluşturur',
-            'E': 'Yalnızca ücret teklifi aykırılık oluşturur',
+            'A': 'Ücret istemi haksız rekabettir, meslektaşı hakkındaki açıklaması değildir',
+            'B': 'Ücret istemi de meslektaşı hakkındaki açıklaması da haksız rekabettir',
+            'C': 'Meslektaşı hakkındaki açıklaması haksız rekabettir, ücret istemi değildir',
+            'D': 'İkisi de ancak meslektaşı müşterisini kaybederse haksız rekabet sayılır',
+            'E': 'İkisi de iş sahibinin bilgisi dâhilindeyse haksız rekabet sayılmaz',
         },
         'B',
-        "Haksız Rekabet Yönetmeliği meslek mensupları arasında haksız rekabeti yasaklar; meslektaşı küçük düşüren beyanlar ve md. 46'ya aykırı tarife altı teklif birlikte aykırılık oluşturur ve md. 48 uyarınca disiplin cezası gerektirir.",
+        'Haksız Rekabet ve Reklam Yasağı Yönetmeliği: Asgari ücret tarifesinin ALTINDA ücret talep etmek md. 7/a’da, meslek mensuplarının hizmetlerini yanıltıcı açıklamalarla KÖTÜLEMEK md. 8/b’de haksız rekabet olarak sayılmıştır. Zararın gerçekleşmesi veya iş sahibinin bilgisi koşul değildir.',
+        ref='Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 7, 8',
     ),
     # düzey 2
     '0056': patch(
@@ -839,16 +852,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0058': patch(
-        'Meslek mensubunun disiplin sorumluluğu bakımından aşağıdakilerden hangisi doğrudur?',
+        '3568 sayılı Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Kanunu’na göre, bir meslek mensubu hakkında disiplin cezasını ilk derecede aşağıdakilerden hangisi verir?',
         {
-            'A': 'Disiplin cezasını Hazine ve Maliye Bakanlığı verir',
-            'B': 'Disiplin cezasını oda yönetim kurulu verir',
-            'C': 'Disiplin cezasını doğrudan idare mahkemesi verir',
-            'D': 'Disiplin cezasını ilk derecede oda disiplin kurulu verir; Birlik disiplin kurulu itiraz merciidir',
-            'E': 'Disiplin cezasını ilk derecede Birlik disiplin kurulu verir; oda disiplin kurulu itiraz merciidir',
+            'A': 'Hazine ve Maliye Bakanlığı',
+            'B': 'Birlik Disiplin Kurulu',
+            'C': 'Oda yönetim kurulu',
+            'D': 'Oda disiplin kurulu',
+            'E': 'Birlik Yönetim Kurulu',
         },
         'D',
-        '3568 md. 25, 26 ve 48: disiplin cezası verme yetkisi ilk derecede meslek mensubunun kayıtlı olduğu ODANIN DİSİPLİN KURULUNA aittir; Birlik disiplin kurulu itiraz merciidir. Kesinleşen cezaya karşı idari yargı yolu açıktır.',
+        '3568 md. 26: Disiplinle ilgili kararları ve cezaları vermek ODA DİSİPLİN KURULUNUN görevidir. Birlik Disiplin Kurulu, oda disiplin kurullarının kararlarına karşı yapılan itirazları inceler (md. 38).',
+        ref='3568 sayılı Kanun md. 26, 38',
     ),
     # düzey 2
     '0059': patch(
@@ -865,7 +879,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0060': patch(
-        'Sorumluluk ve yasaklar ile ilgili aşağıdaki ifadelerden hangileri yanlıştır? I. Meslek mensubu kanuni sorumluluğunu sözleşmeyle kaldırabilir. II. YMM yanlış tasdikten mükellefle birlikte müteselsilen sorumludur. III. Meslek mensupları limited ve anonim şirketlere ortak olamaz. IV. Sır saklama yükümlülüğü iş ilişkisi bittikten sonra da sürer.',
+        'I. Acentelik yapabilirler.\nII. Limited şirkete ortak olabilirler.\nIII. Ticari vekillik yapabilirler.\nIV. Bilirkişilik yapabilirler.\n\nSerbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavirlerin Çalışma Usul ve Esasları Hakkında Yönetmelik’e göre, meslek mensuplarıyla ilgili yukarıdaki ifadelerden hangileri yanlıştır?',
         {
             'A': 'I ve II',
             'B': 'I ve III',
@@ -874,7 +888,8 @@ _PATCHES = {
             'E': 'Yalnız I',
         },
         'B',
-        "I YANLIŞ: VUK mükerrer md. 227 ve 3568'den doğan kanuni sorumluluk sözleşmeyle kaldırılamaz. III YANLIŞ: meslek mensupları limited ve anonim şirketlere ORTAK olabilir (Çalışma Usul ve Esasları Yönetmeliği md. 43). II (md. 12/4) ve IV (md. 43) doğrudur.",
+        'Çalışma Usul Yönetmeliği md. 43: Meslek mensupları ACENTELİK (I) ve TİCARİ VEKİLLİK (III) yapamaz. Limited şirkete ortak olmak (II) ve bilirkişilik yapmak (IV) md. 47’de meslekle bağdaşan işler arasında sayılmıştır.',
+        ref='Çalışma Usul ve Esasları Hakkında Yönetmelik md. 43, 47',
     ),
 }
 
