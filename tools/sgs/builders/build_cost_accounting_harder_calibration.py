@@ -94,7 +94,7 @@ MHK_HARDER_PATCHES = {
             'E': '6.000',
         },
         'B',
-        'Birim katkı payı = 120 − 80 = 40 ₺. Başabaş miktar = 320.000 ÷ 40 = 8.000 adet. Güvenlik marjı = Fiili satış − Başabaş satış = 12.000 − 8.000 = **4.000 adet**. (Başabaşın kendisi 8.000; fiili satış 12.000 değil.)',
+        'Birim katkı payı = 120 − 80 = 40 ₺. Başabaş miktar = 320.000 ÷ 40 = 8.000 adet. Güvenlik marjı = Fiili satış − Başabaş satış = 12.000 − 8.000 = **4.000 adet**. 8.000 adet başabaş miktarıdır; güvenlik marjı, satışların zarara düşmeden azalabileceği miktarı gösterir.',
         'Maliyet muhasebesi - güvenlik marjı (çok adımlı)',
     ),
     'mmuh-mhk-gen-0022': cost_patch(
@@ -107,7 +107,7 @@ MHK_HARDER_PATCHES = {
             'E': '10.000',
         },
         'A',
-        'Vergi öncesi (brüt) hedef kâr = Net kâr ÷ (1 − vergi oranı) = 160.000 ÷ 0,80 = 200.000 ₺. Gereken miktar = (Sabit + brüt kâr) ÷ katkı payı = (400.000 + 200.000) ÷ 50 = **12.000 adet**. (Vergiyi ihmal edip 160.000 kullanmak 11.200 verir — yanlış.)',
+        'Vergi öncesi hedef kâr = Net kâr ÷ (1 − vergi oranı) = 160.000 ÷ 0,80 = 200.000 ₺. Gereken miktar = (Sabit maliyet + vergi öncesi kâr) ÷ birim katkı payı = (400.000 + 200.000) ÷ 50 = **12.000 adet**. (Vergiyi ihmal edip 160.000 kullanmak 11.200 verir — yanlış.)',
         'Maliyet muhasebesi - vergili hedef kâr (çok adımlı)',
     ),
     'mmuh-mhk-gen-0023': cost_patch(
@@ -240,6 +240,32 @@ MHK_HARDER_PATCHES = {
         'Faaliyet kaldıracı derecesi = Toplam katkı payı ÷ Kâr = 360.000 ÷ 60.000 = **6**. Yani satışlar %1 arttığında kâr yaklaşık %6 artar; kaldıraç, kârın satış değişimine duyarlılığını gösterir.',
         'Maliyet muhasebesi - faaliyet kaldıracı (çok adımlı)',
     ),
+    'mmuh-mhk-gen-0043': cost_patch(
+        "Tek tip ajanda üreten bir işletmenin döneme ait satış hasılatı 1.800.000 ₺, değişken maliyetlerinin toplamı 1.170.000 ₺ ve sabit maliyetlerinin toplamı 420.000 ₺'dir. Dönem başında ve sonunda stok yoktur. Birim satış fiyatı, birim değişken maliyet ve toplam sabit maliyet değişmemektedir.\n\nBuna göre işletmenin başabaş noktası satış tutarı kaç ₺'dir?",
+        {
+            'A': '210.000',
+            'B': '630.000',
+            'C': '646.154',
+            'D': '1.200.000',
+            'E': '1.590.000',
+        },
+        'D',
+        "Toplam katkı payı 1.800.000 − 1.170.000 = 630.000 ₺, katkı payı oranı 630.000 ÷ 1.800.000 = %35'tir. Başabaş tutarı 420.000 ÷ 0,35 = **1.200.000 ₺**. Sabit maliyeti %65'lik değişken maliyet oranına bölmek 646.154 ₺ verir; başabaşta sabit maliyeti karşılayan kısım katkı payıdır. 210.000 ₺ ise dönem kârıdır.",
+        'Maliyet muhasebesi: başabaş satış tutarı',
+    ),
+    'mmuh-mhk-gen-0048': cost_patch(
+        "Bir işletme sırt çantasını 160 ₺'den satmaktadır. Birim değişken maliyet 100 ₺, dönemin toplam sabit maliyeti 540.000 ₺'dir. İşletme gelecek dönem satış fiyatını %25 artırmayı, bunun için 35.000 ₺ ek reklam gideri yapmayı planlamaktadır. Reklam gideri sabit maliyet niteliğindedir; birim değişken maliyet değişmeyecektir.\n\nBuna göre gelecek dönemin başabaş noktası satış tutarı kaç ₺'dir?",
+        {
+            'A': '5.750',
+            'B': '1.080.000',
+            'C': '1.150.000',
+            'D': '1.440.000',
+            'E': '1.533.333',
+        },
+        'C',
+        "Yeni fiyat 160 × 1,25 = 200 ₺, birim katkı payı 200 − 100 = 100 ₺, katkı payı oranı %50'dir. Yeni sabit maliyet 540.000 + 35.000 = 575.000 ₺. Başabaş tutarı 575.000 ÷ 0,50 = **1.150.000 ₺** (5.750 adet). Reklam giderini unutmak 1.080.000 ₺, eski katkı payı oranını (%37,5) kullanmak 1.533.333 ₺ verir.",
+        'Maliyet muhasebesi: başabaş satış tutarı, fiyat ve sabit maliyet değişimi',
+    ),
     'mmuh-mhk-gen-0049': cost_patch(
         "Katkı payı oranı %40, toplam sabit maliyeti 480.000 ₺ olan bir işletme, vergi oranının %25 dikkate alınacağı bir dönemde vergi SONRASI 270.000 ₺ net kâr hedeflemektedir. Gereken satış TUTARI kaç ₺'dir?",
         {
@@ -250,7 +276,7 @@ MHK_HARDER_PATCHES = {
             'E': '2.400.000',
         },
         'A',
-        'Vergi öncesi kâr = 270.000 ÷ (1 − 0,25) = 270.000 ÷ 0,75 = 360.000 ₺. Gereken tutar = (Sabit + brüt kâr) ÷ katkı payı oranı = (480.000 + 360.000) ÷ 0,40 = **2.100.000 ₺**. (Vergiyi ihmal edip 270.000 kullanmak 1.875.000 verir.)',
+        'Vergi öncesi kâr = 270.000 ÷ (1 − 0,25) = 270.000 ÷ 0,75 = 360.000 ₺. Gereken tutar = (Sabit maliyet + vergi öncesi kâr) ÷ katkı payı oranı = (480.000 + 360.000) ÷ 0,40 = **2.100.000 ₺**. (Vergiyi ihmal edip 270.000 kullanmak 1.875.000 verir.)',
         'Maliyet muhasebesi - vergili hedef kâr tutar (çok adımlı)',
     ),
     'mmuh-mhk-gen-0051': cost_patch(

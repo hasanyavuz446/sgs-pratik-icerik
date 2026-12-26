@@ -3,20 +3,20 @@
     "id": "mmuh-standart-gen-0001",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Aşağıdakilerden hangisi standart maliyet sisteminin temel amaçlarından biri DEĞİLDİR?",
+    "stem": "Vinç halatı üreten ve standart maliyet sistemini uygulayan bir işletmenin genel üretim giderleri (GÜG) için yaptığı kapanış kaydının tutarları aşağıdadır; 734 hesabının tutarı okunamamaktadır:\n\n| Hesap | Borç (₺) | Alacak (₺) |\n|---|---|---|\n| 731 | 336.000 |  |\n| 732 | 8.000 |  |\n| 734 | ? |  |\n| 730 |  | 345.000 |\n| 733 |  | 14.000 |\n\n732 bütçe, 733 verimlilik, 734 kapasite farkı hesabıdır. Yükleme oranı direkt işçilik saati (DİS) başına 56 ₺, bunun sabit kısmı 20 ₺'dir. Verimlilik farkı toplam oranla, kapasite farkı normal ve fiili DİS arasındaki fark üzerinden sabit oranla hesaplanmaktadır.\n\nBuna göre işletmenin normal kapasitesi kaç DİS'tir?",
     "options": {
-      "A": "Bütçeleme ve planlamaya temel oluşturmak",
-      "B": "Performans değerlendirme ve sorumluluk belirleme",
-      "C": "Sapmaları saptayıp düzeltici önlem almak",
-      "D": "Satış hasılatını doğrudan artırmak",
-      "E": "Maliyet kontrolü sağlamak"
+      "A": "5.000",
+      "B": "5.800",
+      "C": "6.500",
+      "D": "6.750",
+      "E": "7.000"
     },
-    "answer": "D",
-    "solution": "Standart maliyet; maliyet kontrolü, bütçeleme, performans değerlendirme ve sapma analizi amaçlarına hizmet eder. **Satış hasılatını doğrudan artırmak** standart maliyetin amacı değildir.",
+    "answer": "C",
+    "solution": "734'ün borcu = 345.000 + 14.000 − 336.000 − 8.000 = 15.000 ₺ (olumsuz). Standart süre 336.000 ÷ 56 = 6.000 DİS. 733 alacaklandığı için fark olumludur: 14.000 ÷ 56 = 250 DİS az çalışılmış, fiili süre 5.750 DİS. Normal kapasite = 5.750 + 15.000 ÷ 20 = **6.500 DİS**. Sık yapılan hata, atıl süreyi standart süreye eklemektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet amaçları"
+      "legislationRef": "Maliyet muhasebesi: GÜG kapanış kaydından yorum (MSUGT 7/A, 730-734)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -25,7 +25,7 @@
     "id": "mmuh-standart-gen-0002",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Bir mobilya atölyesinde mamul başına standart malzeme tüketimi 5 kg, standart alış fiyatı kg başına 10 ₺ olarak belirlenmiştir. Ay içinde 1.000 birim üretilirken depodan 5.200 kg malzeme çekilmiş; tedarikçi faturasında kg fiyatı 11 ₺ görünmektedir. Malzemenin birim fiyatındaki farklılıktan doğan sapma ne kadardır ve yönü nedir?",
+    "stem": "Bir mobilya atölyesinde mamul başına standart malzeme tüketimi 5 kg, standart alış fiyatı kg başına 10 ₺ olarak belirlenmiştir. Ay içinde 1.000 birim üretilirken depodan 5.200 kg malzeme çekilmiş; tedarikçi faturasında kg fiyatı 11 ₺ görünmektedir. İşletme fiyat sapmasını fiili kullanım miktarı üzerinden hesaplamaktadır.\n\nBuna göre malzeme fiyat sapması ne kadardır ve yönü nedir?",
     "options": {
       "A": "5.000 ₺ olumsuz",
       "B": "5.200 ₺ olumsuz",
@@ -34,7 +34,7 @@
       "E": "7.200 ₺ olumsuz"
     },
     "answer": "B",
-    "solution": "Fiyat sapması = (fiili fiyat − standart fiyat) × **fiili miktar** = (11 − 10) × 5.200 = **5.200 ₺ olumsuz**. Fiyat sapmasında standart miktar değil fiili miktar kullanılır; standart miktarla (5.000 kg) hesaplamak 5.000 ₺ verir ve yanlıştır.",
+    "solution": "Fiyat sapması = (fiili fiyat − standart fiyat) × **fiili miktar** = (11 − 10) × 5.200 = **5.200 ₺ olumsuz**. Kökte fiili kullanım miktarı esas alındığından standart miktarla (5.000 kg) bulunan 5.000 ₺ bu işletmenin fiyat sapması değildir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
@@ -47,20 +47,20 @@
     "id": "mmuh-standart-gen-0003",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet ve sapma ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Standart maliyet olması gereken (hedef) maliyettir.\n\nII. Sapma = fiili maliyet − standart maliyet.\n\nIII. Fiili maliyet standart maliyetten büyükse sapma olumludur.",
+    "stem": "Diş protezi malzemesi üreten bir işletme standart maliyet sistemini uygulamakta, genel üretim giderlerini (GÜG) direkt işçilik saatine (DİS) göre yüklemektedir. Esnek bütçeye göre toplam GÜG 4.000 DİS'te 220.000 ₺, 6.000 DİS'te 280.000 ₺'dir. Diğer bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 5.000 DİS |\n| Üretilen miktar | 1.150 birim |\n| Standart süre | 4 DİS/birim |\n| Fiili süre | 4.750 DİS |\n\nSabit gider yükleme oranı normal kapasiteye göre belirlenmektedir. Verimlilik farkı, sabit ve değişken giderleri içeren standart yükleme oranıyla hesaplanmaktadır.\n\nBuna göre GÜG verimlilik farkı aşağıdakilerden hangisidir?",
     "options": {
-      "A": "I ve II",
-      "B": "Yalnız I",
-      "C": "I, II ve III",
-      "D": "I ve III",
-      "E": "II ve III"
+      "A": "7.500 ₺ olumsuz",
+      "B": "12.500 ₺ olumsuz",
+      "C": "5.000 ₺ olumsuz",
+      "D": "4.500 ₺ olumlu",
+      "E": "4.500 ₺ olumsuz"
     },
     "answer": "A",
-    "solution": "**III yanlıştır:** Fiili maliyet standart maliyetten **büyükse** (fiili > standart) fazladan maliyet oluştuğundan sapma **olumsuz**'dur; olumlu değildir. **I** standart maliyet hedef maliyettir; **II** sapma = fiili − standart. Doğru cevap **I ve II**.",
+    "solution": "Değişken oran = 60.000 ÷ 2.000 = 30 ₺/DİS; sabit GÜG = 220.000 − 120.000 = 100.000 ₺, sabit oran 100.000 ÷ 5.000 = 20 ₺. Yükleme oranı 50 ₺/DİS'tir. Standart süre 4.600 DİS olduğundan verimlilik farkı (4.750 − 4.600) × 50 = **7.500 ₺ olumsuz**. Sık yapılan hata, yalnız değişken oranı kullanmaktır; kök toplam oranı istemektedir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet"
+      "legislationRef": "Maliyet muhasebesi: GÜG verimlilik farkı (MSUGT 7/A, 733)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -69,20 +69,20 @@
     "id": "mmuh-standart-gen-0004",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "DİMM miktar (kullanım) sapmasından genellikle hangi bölüm sorumlu tutulur?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme ofis koltuğu üretmektedir. Direkt işçilik iki bölümde gerçekleşmektedir. Dönemde 2.000 koltuk üretilmiş olup yarı mamul yoktur. Bölümlere ait bilgiler şöyledir:\n\n| Bilgi | Kesim | Montaj |\n|---|---|---|\n| Adet başına standart süre (saat) | 0,50 | 1,25 |\n| Standart ücret (₺/saat) | 120 | 100 |\n| Fiili süre (saat) | 1.060 | 2.440 |\n| Fiili ücret (₺/saat) | 122 | 101 |\n\nSüre farkı her bölümün kendi standart ücreti, ücret farkı ise fiili süresi üzerinden hesaplanmaktadır.\n\nBuna göre iki bölümün toplam direkt işçilik süre farkı aşağıdakilerden hangisidir?",
     "options": {
-      "A": "Pazarlama bölümü",
-      "B": "Finansman bölümü",
-      "C": "Hukuk bölümü",
-      "D": "Satın alma bölümü",
-      "E": "Üretim bölümü"
+      "A": "13.200 ₺ olumlu",
+      "B": "4.560 ₺ olumsuz",
+      "C": "13.200 ₺ olumsuz",
+      "D": "5.760 ₺ olumsuz",
+      "E": "1.200 ₺ olumsuz"
     },
     "answer": "E",
-    "solution": "DİMM **miktar (kullanım) sapması** malzemenin üretimde ne kadar kullanıldığıyla ilgili olduğundan genellikle **üretim bölümünün** sorumluluğundadır (fire, verimsizlik vb.).",
+    "solution": "Kesimde standart süre 1.000 saat: (1.060 − 1.000) × 120 = 7.200 ₺ olumsuz. Montajda standart süre 2.500 saat: (2.440 − 2.500) × 100 = 6.000 ₺ olumlu. Toplam süre farkı **1.200 ₺ olumsuz**. Toplam saat standarda eşit olsa da ücretler farklı olduğundan fark sıfırlanmaz. Sık yapılan hata, iki farkı yönüne bakmadan toplamaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - miktar sapması sorumluluğu"
+      "legislationRef": "Maliyet muhasebesi: direkt işçilik süre farkı (MSUGT 7/A, 723)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -91,20 +91,20 @@
     "id": "mmuh-standart-gen-0005",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Bir işletmede dönemde 1.000 birim üretilmiş (birim standart DİMM 4 kg, standart fiyat 15 ₺/kg) ve fiilen 4.200 kg malzeme kullanılmıştır. DİMM fiyat sapması 4.200 ₺ olumsuz olarak hesaplandığına göre malzemenin fiili alış fiyatı kaç ₺/kg'dır?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme müzik aleti üretmektedir. Dönem başı yarı mamul yoktur. Dönemde 1.500 çalgı tamamlanmış, 400 çalgı direkt işçilik açısından %50 tamamlanmış yarı mamul olarak kalmıştır. Direkt işçiliğe ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Fiili süre | 6.300 saat |\n| Fiili gider | 793.800 ₺ |\n| Ücret farkı | 37.800 ₺ olumsuz |\n| Süre farkı | 60.000 ₺ olumlu |\n\nÜcret farkı fiili süre, süre farkı standart ücret üzerinden hesaplanmaktadır. Sonuçlar gerektiğinde iki ondalığa yuvarlanacaktır.\n\nBuna göre bir çalgı için belirlenen standart direkt işçilik süresi kaç saattir?",
     "options": {
-      "A": "15",
-      "B": "15,95",
-      "C": "16",
-      "D": "13",
-      "E": "14"
+      "A": "3,41",
+      "B": "3,58",
+      "C": "3,71",
+      "D": "4",
+      "E": "4,53"
     },
-    "answer": "C",
-    "solution": "Fiyat sapması = (fiili fiyat − standart fiyat) × fiili miktar. Buradan fiili fiyat = standart fiyat + (sapma ÷ fiili miktar) = 15 + (4.200 ÷ 4.200) = 15 + 1 = **16 ₺/kg**. Sapma olumsuz olduğundan fiili fiyat standardın üzerindedir.",
+    "answer": "D",
+    "solution": "Standart ücret = (793.800 − 37.800) ÷ 6.300 = 120 ₺. Süre farkı 60.000 ÷ 120 = 500 saat; olumlu olduğundan standart süre fiiliden uzundur: 6.800 saat. Eşdeğer üretim 1.500 + 200 = 1.700 çalgı. Birim standart süre = 6.800 ÷ 1.700 = **4 saat**. Sık yapılan hata, yarı mamulde yapılan işi eşdeğer üretime katmamaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet ve sapma analizi (çok adımlı)"
+      "legislationRef": "Maliyet muhasebesi: farktan standart süreyi bulma (MSUGT 7/A, 722-723)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -113,20 +113,20 @@
     "id": "mmuh-standart-gen-0006",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Bir işletme 1.200 birim mamul üretmiştir; birim başına standart direkt işçilik süresi 3 saat ve standart saat ücreti 25 ₺'dir. Dönemde fiilen 3.500 saat çalışılmıştır. Direkt işçilik SÜRE (verimlilik) sapması ne kadardır ve yönü nedir?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletmenin fark hesaplarının dönem sonu tutarları şöyledir:\n\n| Fark | Tutar |\n|---|---|\n| 712 Fiyat farkı | 14.000 ₺ olumsuz |\n| 713 Miktar farkı | 9.000 ₺ olumlu |\n| 722 Ücret farkı | 21.000 ₺ olumsuz |\n| 723 Süre farkı | 4.000 ₺ olumlu |\n| 732-734 toplamı | 8.000 ₺ olumsuz |\n\nÜretim normal kapasitede gerçekleşmiş, atıl kapasite ve normalin üzerinde fire oluşmamıştır. Farklar önemli olduğundan stoklara ve satışların maliyetine, hesapların borç bakiyeleri oranında dağıtılacaktır. Dağıtımdan önce 151 Yarı Mamuller – Üretim 50.000 ₺, 152 Mamuller 150.000 ₺, 620 Satılan Mamuller Maliyeti 300.000 ₺ borç bakiyesi vermektedir.\n\nBuna göre dağıtımdan sonra 152 Mamuller hesabının borç bakiyesi kaç ₺ olur?",
     "options": {
-      "A": "2.600 ₺ olumlu",
-      "B": "2.500 ₺ olumsuz",
-      "C": "100 ₺ olumlu",
-      "D": "2.500 ₺ olumlu",
-      "E": "3.500 ₺ olumlu"
+      "A": "141.000",
+      "B": "153.000",
+      "C": "159.000",
+      "D": "166.800",
+      "E": "168.000"
     },
-    "answer": "D",
-    "solution": "Standart süre = 1.200 × 3 = 3.600 saat. Süre sapması = (3.500 − 3.600) × standart ücret 25 = −2.500 ₺, yani **2.500 ₺ olumlu** (standarttan 100 saat az çalışılmış). Fiili ücretle (26 ₺) hesaplamak 2.600 ₺ verir ve yanlıştır.",
+    "answer": "C",
+    "solution": "Net fark = 14.000 + 21.000 + 8.000 − 9.000 − 4.000 = 30.000 ₺ olumsuzdur. 152'nin payı 150.000 ÷ 500.000 = %30, yani 9.000 ₺. Olumsuz fark fiili maliyetin standardı aştığını gösterdiğinden bakiyeye eklenir: 150.000 + 9.000 = **159.000 ₺**. Sık yapılan hata, olumlu farkları netleştirmeden bütün tutarları toplamaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet ve sapma analizi (çok adımlı)"
+      "legislationRef": "Maliyet muhasebesi: farkların dağıtımı (MSUGT 7/A, 712-734 fark hesapları; TMS 2 p.13)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -135,20 +135,20 @@
     "id": "mmuh-standart-gen-0007",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "DİG süre (verimlilik) sapmasından genellikle hangi bölüm sorumlu tutulur?",
+    "stem": "Tarım makinesi dişlisi üreten bir işletme standart maliyet sistemini uygulamakta, genel üretim giderlerini (GÜG) direkt işçilik saati (DİS) esasına göre yüklemektedir. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Üretilen dişli | 2.600 adet |\n| Standart süre | 2 DİS/adet |\n| Normal kapasite | 5.000 DİS |\n| Standart GÜG yükleme oranı | 46 ₺/DİS |\n| Verimlilik farkı | 9.200 ₺ olumsuz |\n| Kapasite farkı | 12.000 ₺ olumlu |\n\nVerimlilik farkı fiili ve standart DİS farkının toplam yükleme oranıyla, kapasite farkı normal ve fiili DİS farkının sabit yükleme oranıyla çarpımıdır.\n\nBuna göre dönem için bütçelenen sabit GÜG kaç ₺'dir?",
     "options": {
-      "A": "Satın alma (tedarik) bölümü sorumludur",
-      "B": "Pazarlama ve satış bölümü sorumludur",
-      "C": "Üretim bölümü (işçilik verimliliği)",
-      "D": "Finansman (fon yönetimi) birimi",
-      "E": "Genel muhasebe ve raporlama birimi"
+      "A": "80.000",
+      "B": "150.000",
+      "C": "156.000",
+      "D": "162.000",
+      "E": "230.000"
     },
-    "answer": "C",
-    "solution": "DİG **süre (verimlilik) sapması** işçilerin bir mamulü ne kadar sürede ürettiğiyle ilgili olduğundan genellikle **üretim bölümünün** sorumluluğundadır.",
+    "answer": "B",
+    "solution": "Standart süre 5.200 DİS'tir. Verimlilik farkı 9.200 ÷ 46 = 200 saat fazla çalışmayı gösterir; fiili süre 5.400 DİS. Fiili süre normal kapasiteyi 400 DİS aştığı için kapasite farkı olumludur; sabit oran 12.000 ÷ 400 = 30 ₺/DİS. Bütçelenen sabit GÜG = 30 × 5.000 = **150.000 ₺**. Sık yapılan hata, sabit oranı fiili süreyle çarpmaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - süre sapması sorumluluğu"
+      "legislationRef": "Maliyet muhasebesi: farktan sabit gideri bulma (MSUGT 7/A, 733-734)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -157,20 +157,20 @@
     "id": "mmuh-standart-gen-0008",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart saat ücreti 25 ₺, fiili saat ücreti 24 ₺, fiili süre 2.900 saattir. DİG ücret sapması ne kadardır ve yönü nedir?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme, bebek arabası üretiminde standarttan ucuz bir kumaş kullanmıştır. Kumaşın kalitesi düşük olduğu için hem kumaş kullanımı hem işçilik süresi artmıştır. Dönemde 4.000 araba üretilmiş olup yarı mamul yoktur. Bilgiler şöyledir:\n\n| Bilgi | Standart | Fiili |\n|---|---|---|\n| Kumaş | 3 m/adet | 12.600 m |\n| Kumaş fiyatı | 50 ₺/m | 47 ₺/m |\n| Süre | 0,5 saat/adet | 2.150 saat |\n| Ücret | 140 ₺/saat | 140 ₺/saat |\n\nFiyat farkı fiili miktar, miktar ve süre farkları standart fiyat ve ücret üzerinden hesaplanmaktadır.\n\nBuna göre bu tercihin yol açtığı farkların net toplamı ve yönü aşağıdakilerden hangisidir?",
     "options": {
-      "A": "2.900 ₺ olumlu",
-      "B": "Sapma yoktur",
-      "C": "2.500 ₺ olumlu",
-      "D": "2.900 ₺ olumsuz",
-      "E": "100 ₺ olumsuz"
+      "A": "13.200 ₺ olumsuz",
+      "B": "88.800 ₺ olumlu",
+      "C": "88.800 ₺ olumsuz",
+      "D": "7.800 ₺ olumlu",
+      "E": "16.800 ₺ olumlu"
     },
     "answer": "A",
-    "solution": "Ücret sapması = (24 − 25) × 2.900 = (−1) × 2.900 = −2.900 ₺ → **2.900 ₺ olumlu** (standarttan düşük ücret ödenmiş).",
+    "solution": "Fiyat farkı (50 − 47) × 12.600 = 37.800 ₺ olumlu. Miktar farkı (12.600 − 12.000) × 50 = 30.000 ₺ olumsuz. Süre farkı (2.150 − 2.000) × 140 = 21.000 ₺ olumsuz. Net: 51.000 − 37.800 = **13.200 ₺ olumsuz**; ucuz kumaş maliyeti artırmıştır. Sık yapılan hata, işçilikteki artışı karara bağlamayıp yalnız kumaş farklarına bakmaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - DİG ücret sapması"
+      "legislationRef": "Maliyet muhasebesi: farkların birlikte yorumu (MSUGT 7/A, 712-713-723)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -201,16 +201,16 @@
     "id": "mmuh-standart-gen-0010",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet sistemini uygulayan bir işletmenin standart maliyet kartına göre bir birim mamul için 4 kg direkt ilk madde kullanılması ve bir birim mamulün direkt ilk madde giderinin 480 ₺ olması gerekmektedir. Dönemde 61.500 kg direkt ilk madde kullanılarak 15.000 birim mamul üretilmiş ve direkt ilk madde gideri toplam 7.564.500 ₺ olarak gerçekleşmiştir. Buna göre aşağıdakilerden hangisi yanlıştır?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletmenin standart maliyet kartına göre bir birim mamul için 4 kg direkt ilk madde kullanılması ve bir birim mamulün direkt ilk madde giderinin 480 ₺ olması gerekmektedir. Dönemde 61.500 kg direkt ilk madde kullanılarak 15.000 birim mamul üretilmiş ve direkt ilk madde gideri toplam 7.564.500 ₺ olarak gerçekleşmiştir. Fiyat farkı fiili kullanım miktarı, miktar farkı standart fiyat üzerinden hesaplanmaktadır.\n\nBuna göre aşağıdakilerden hangisi yanlıştır?",
     "options": {
       "A": "Direkt ilk maddenin fiili birim fiyatı 123 ₺/kg olarak gerçekleşmiştir.",
-      "B": "Fiyat farkı standart miktar üzerinden hesaplanır ve 180.000 ₺ olumsuzdur.",
+      "B": "Direkt ilk madde fiyat farkı 180.000 ₺ olumsuzdur.",
       "C": "Fiili üretim için standart direkt ilk madde miktarı 60.000 kg'dır.",
       "D": "Direkt ilk madde miktar farkı 180.000 ₺ olumsuzdur.",
       "E": "Mamullere yüklenmesi gereken standart gider 7.200.000 ₺'dir."
     },
     "answer": "B",
-    "solution": "Fiyat farkı **fiili miktar** üzerinden hesaplanır: (123 − 120) × 61.500 = 184.500 ₺ olumsuz; standart miktarla bulunan 180.000 ₺ yanlıştır. Diğerleri doğrudur: standart miktar 15.000 × 4 = 60.000 kg; miktar farkı (61.500 − 60.000) × 120 = 180.000 ₺ olumsuz; fiili fiyat 7.564.500 ÷ 61.500 = 123 ₺; standart gider 60.000 × 120 = 7.200.000 ₺.",
+    "solution": "Fiyat farkı **fiili miktar** üzerinden hesaplanır: (123 − 120) × 61.500 = 184.500 ₺ olumsuz; 180.000 ₺ ancak standart miktarla bulunur. Diğerleri doğrudur: standart miktar 15.000 × 4 = 60.000 kg; miktar farkı (61.500 − 60.000) × 120 = 180.000 ₺ olumsuz; fiili fiyat 7.564.500 ÷ 61.500 = 123 ₺; standart gider 60.000 × 120 = 7.200.000 ₺.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
@@ -311,20 +311,20 @@
     "id": "mmuh-standart-gen-0015",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet yöntemini uygulayan bir işletmenin dönem sonu kapanış kaydında 721 Direkt İşçilik Giderleri Yansıtma hesabının tutarı 640.000 ₺'dir. 722 Direkt İşçilik Ücret Farkları hesabına 24.000 ₺ alacak, 723 Direkt İşçilik Süre Farkları hesabına 56.000 ₺ borç kaydı yapılmıştır. Buna göre 720 Direkt İşçilik Giderleri hesabının kapanış kaydındaki tutarı kaç ₺'dir?",
+    "stem": "Rüzgâr türbini kanadı parçası üreten bir işletme standart maliyet sistemini uygulamakta ve genel üretim giderlerini (GÜG) direkt işçilik saati (DİS) esasına göre yüklemektedir. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 8.000 DİS |\n| Bütçelenen sabit GÜG | 224.000 ₺ |\n| Değişken GÜG oranı | 22 ₺/DİS |\n| Standart süre | 2 DİS/birim |\n| Fiili GÜG | 375.000 ₺ |\n| GÜG toplam farkı | 15.000 ₺ olumsuz |\n\nSabit GÜG yükleme oranı normal kapasiteye göre belirlenmiştir. Dönem başı ve sonunda yarı mamul yoktur.\n\nBuna göre dönemde üretilen parça sayısı kaçtır?",
     "options": {
-      "A": "672.000",
-      "B": "696.000",
-      "C": "736.000",
-      "D": "720.000",
-      "E": "728.000"
+      "A": "3.600",
+      "B": "3.750",
+      "C": "3.900",
+      "D": "4.000",
+      "E": "7.200"
     },
     "answer": "A",
-    "solution": "Kapanış kaydında borç ve alacak eşittir. Borç: 721 640.000 + 723 56.000 = 696.000 ₺. Alacak: 720 x + 722 24.000. x = 696.000 − 24.000 = **672.000 ₺** (fiili direkt işçilik gideri). Süre farkı olumsuz (borç), ücret farkı olumlu (alacak).",
+    "solution": "Yükleme oranı = 224.000 ÷ 8.000 + 22 = 50 ₺/DİS. Fark olumsuz olduğundan yüklenen standart gider fiiliden düşüktür: 375.000 − 15.000 = 360.000 ₺. Standart süre 360.000 ÷ 50 = 7.200 DİS, üretim 7.200 ÷ 2 = **3.600 birim**. Sık yapılan hata, olumsuz farkı fiili gidere eklemektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet (kapanış kaydı)"
+      "legislationRef": "Maliyet muhasebesi: farktan üretim miktarını bulma (MSUGT 7/A, 730-731)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -357,13 +357,13 @@
     "konu": "standart_maliyet",
     "stem": "Tek malzemeden tek işçilik operasyonuyla tek çeşit mamul üreten ve standart maliyet sistemini kullanan bir işletmede dönem sonunda üretim giderlerine ilişkin toplam fark 12.000 ₺ olumsuzdur. Direkt ilk madde ve malzeme toplam farkı 18.000 ₺ olumlu, genel üretim giderleri toplam farkı 21.000 ₺ olumsuzdur. Dönemde 900 direkt işçilik saati çalışılmış; fiili üretim için standart süre 750 saattir. Direkt işçilik ücret farkı sıfır olduğuna göre standart saat ücreti kaç ₺'dir?",
     "options": {
-      "A": "40",
-      "B": "20",
-      "C": "60",
-      "D": "12",
-      "E": "10"
+      "A": "10",
+      "B": "12",
+      "C": "20",
+      "D": "40",
+      "E": "60"
     },
-    "answer": "C",
+    "answer": "E",
     "solution": "Toplam fark = DİMM + DİG + GÜG → 12.000 (olumsuz) = −18.000 + DİG + 21.000 → DİG = 12.000 + 18.000 − 21.000 = 9.000 ₺ olumsuz. Ücret farkı sıfır olduğundan DİG farkının tamamı süre farkıdır: (900 − 750) × SÜ = 9.000 → SÜ = 9.000 ÷ 150 = **60 ₺**.",
     "source": {
       "kind": "generated",
@@ -423,13 +423,13 @@
     "konu": "standart_maliyet",
     "stem": "Standart maliyet sistemini kullanan bir işletmede dönemde 2.500 birim mamul üretilmiş, 5.300 saat direkt işçilik çalışılmıştır. Standart saat ücreti 40 ₺ olup 12.000 ₺ olumsuz süre farkı hesaplanmıştır. Buna göre birim başına standart direkt işçilik süresi kaç saattir?",
     "options": {
-      "A": "2,12",
-      "B": "2,24",
-      "C": "2,20",
-      "D": "0,12",
-      "E": "2"
+      "A": "0,12",
+      "B": "2",
+      "C": "2,12",
+      "D": "2,20",
+      "E": "2,24"
     },
-    "answer": "E",
+    "answer": "B",
     "solution": "Süre farkı = (fiili − standart) × standart ücret → 12.000 = (5.300 − SS) × 40 → 5.300 − SS = 300 → SS = 5.000 saat. Birim başına standart süre = 5.000 ÷ 2.500 = **2** saat. Fark olumsuz olduğundan fiili süre standarttan fazladır.",
     "source": {
       "kind": "generated",
@@ -443,20 +443,20 @@
     "id": "mmuh-standart-gen-0021",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Sapma analizinin yapılmasının temel nedeni aşağıdakilerden hangisidir?",
+    "stem": "Süt soğutma tankı üreten bir işletme standart maliyet sistemini uygulamakta, genel üretim giderlerini (GÜG) direkt işçilik saati (DİS) esasına göre yüklemektedir. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 6.000 DİS |\n| Bütçelenen sabit GÜG | 180.000 ₺ |\n| Değişken GÜG oranı | 20 ₺/DİS |\n| Kapasite farkı | 9.000 ₺ olumsuz |\n| Bütçe farkı | 5.600 ₺ olumlu |\n\nKapasite farkı, normal kapasite ile fiili DİS arasındaki farkın sabit yükleme oranıyla çarpımıdır. Bütçe farkı ise fiili GÜG ile fiili DİS'e göre düzenlenen esnek bütçenin karşılaştırılmasıyla bulunmaktadır.\n\nBuna göre dönemin fiili GÜG tutarı kaç ₺'dir?",
     "options": {
-      "A": "Duran varlıkların dönem amortismanını hesaplayarak ilgili gider kayıtlarını oluşturmak",
-      "B": "Fiili ile standart arasındaki farkın nedenini bulup sorumluları belirlemek ve düzeltici önlem almak",
-      "C": "Yasal defterlerdeki fiili maliyet kayıtlarını standart tutarlarla değiştirerek dönem kârını yeniden hesaplamak",
-      "D": "Ürünün gerçek maliyetini müşteriden gizleyip satış fiyatını olduğundan yüksek göstermek",
-      "E": "Standart ile fiili arasındaki farkı vergi matrahından indirerek ödenecek kurumlar vergisini azaltmak"
+      "A": "279.400",
+      "B": "288.400",
+      "C": "294.400",
+      "D": "299.600",
+      "E": "300.400"
     },
     "answer": "B",
-    "solution": "Sapma analizi; fiili ile standart arasındaki farkın **nedenini (fiyat/miktar/süre)** bulup **sorumlu bölümü** belirlemeye ve **düzeltici önlem** almaya olanak sağlar.",
+    "solution": "Sabit oran 180.000 ÷ 6.000 = 30 ₺/DİS. Kapasite farkı 9.000 ÷ 30 = 300 DİS eksik çalışmayı gösterir; fiili süre 5.700 DİS. Esnek bütçe = 180.000 + 5.700 × 20 = 294.000 ₺. Bütçe farkı olumlu olduğundan fiili GÜG daha düşüktür: 294.000 − 5.600 = **288.400 ₺**. Sık yapılan hata, sabit gideri fiili süreye göre azaltmaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - sapma analizi"
+      "legislationRef": "Maliyet muhasebesi: farktan fiili GÜG'ü bulma (MSUGT 7/A, 732-734)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -487,20 +487,20 @@
     "id": "mmuh-standart-gen-0023",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Bir işletme 2.000 birim mamul üretmiştir; birim başına standart DİMM 3 kg ve standart fiyat 12 ₺/kg'dır. Dönemde fiilen 6.500 kg malzeme kullanılmıştır. DİMM MİKTAR (kullanım) sapması ne kadardır ve yönü nedir?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme, ürettiği yangın söndürme tüpünde iki direkt ilk madde kullanmaktadır. Dönemde 2.500 tüp üretilmiştir. Standart kullanım tüp başına A maddesinden 3,5 kg, B maddesinden 1,2 kg'dır. Diğer bilgiler şöyledir:\n\n| Bilgi | A | B |\n|---|---|---|\n| Standart fiyat (₺/kg) | 64 | 45 |\n| Fiili fiyat (₺/kg) | 66 | 42 |\n| Fiili kullanım (kg) | 8.600 | 3.100 |\n\nFiyat farkı fiili kullanım miktarı, miktar farkı standart fiyat üzerinden hesaplanmaktadır.\n\nBuna göre iki maddenin toplam fiyat farkı ne kadardır ve yönü nedir?",
     "options": {
-      "A": "500 ₺ olumsuz",
-      "B": "5.500 ₺ olumsuz",
-      "C": "6.500 ₺ olumsuz",
-      "D": "6.000 ₺ olumlu",
-      "E": "6.000 ₺ olumsuz"
+      "A": "8.500 ₺ olumsuz",
+      "B": "26.500 ₺ olumsuz",
+      "C": "2.800 ₺ olumsuz",
+      "D": "2.800 ₺ olumlu",
+      "E": "7.900 ₺ olumsuz"
     },
     "answer": "E",
-    "solution": "Standart miktar = 2.000 birim × 3 kg = 6.000 kg. Miktar sapması = (6.500 − 6.000) × standart fiyat 12 = **6.000 ₺ olumsuz** (standarttan 500 kg fazla kullanılmış). Fiili fiyatla (11 ₺) hesaplamak 5.500 ₺ verir ve yanlıştır.",
+    "solution": "A maddesi: (66 − 64) × 8.600 = 17.200 ₺ olumsuz. B maddesi: (42 − 45) × 3.100 = 9.300 ₺ olumlu. Toplam fiyat farkı 17.200 − 9.300 = **7.900 ₺ olumsuz**. Fiili fiyatı standardı aşan madde olumsuz, altında kalan olumlu fark verir. Sık yapılan hata, iki farkı yönüne bakmadan toplamaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet ve sapma analizi (çok adımlı)"
+      "legislationRef": "Maliyet muhasebesi: DİMM fiyat farkı (MSUGT 7/A, 712)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -531,20 +531,20 @@
     "id": "mmuh-standart-gen-0025",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Toplam DİMM sapmasının fiyat ve miktar sapmalarına ayrılmasının temel yararı aşağıdakilerden hangisidir?",
+    "stem": "Hastane yatağı üreten bir işletme standart maliyet sistemini uygulamakta, genel üretim giderlerini (GÜG) direkt işçilik saati (DİS) esasına göre yüklemektedir. Dönem başı yarı mamul yoktur. Dönemde 2.000 yatak tamamlanmış, 500 yatak GÜG açısından %60 tamamlanmış yarı mamul olarak kalmıştır. Diğer bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 4.000 DİS |\n| Bütçelenen sabit GÜG | 120.000 ₺ |\n| Değişken GÜG oranı | 14 ₺/DİS |\n| Standart süre | 1,5 DİS/yatak |\n| Fiili süre | 3.600 DİS |\n| Fiili GÜG | 160.000 ₺ |\n\nBuna göre dönem sonunda 731 Genel Üretim Giderleri Yansıtma hesabında izlenen standart gider tutarı kaç ₺'dir?",
     "options": {
-      "A": "Mamulün piyasadaki satış fiyatını ve uygulanacak kâr marjını hesaplamaya yönelik bir fiyatlandırma aracı işlevi görür",
-      "B": "Sapmanın fiyattan mı yoksa kullanım (miktar) verimliliğinden mi kaynaklandığını ayırt ederek doğru sorumluya yönelmek",
-      "C": "Fiyat ve miktar farkları ayrıştırılınca toplam fark ortadan kalkar; böylece dönem sonunda fark kapanış kaydı gerekmez",
-      "D": "Ödenecek verginin hesaplanacağı matrahı değiştirir; böylece işletmenin kurumlar vergisi yükünü doğrudan azaltır",
-      "E": "Toplam sapmayı olduğundan daha büyük göstererek dönem kârını yapay biçimde düşürmeyi ve vergiyi ertelemeyi sağlar"
+      "A": "103.500",
+      "B": "132.000",
+      "C": "151.800",
+      "D": "158.400",
+      "E": "160.000"
     },
-    "answer": "B",
-    "solution": "Toplam sapmayı **fiyat** ve **miktar** bileşenlerine ayırmak, sapmanın alış fiyatından mı yoksa üretimdeki kullanım verimliliğinden mi kaynaklandığını gösterir; böylece doğru bölüm (satın alma / üretim) sorumlu tutulur.",
+    "answer": "C",
+    "solution": "Eşdeğer üretim = 2.000 + 500 × 0,60 = 2.300 yatak; standart süre 2.300 × 1,5 = 3.450 DİS. Yükleme oranı = 120.000 ÷ 4.000 + 14 = 44 ₺/DİS. Yansıtılan standart gider = 3.450 × 44 = **151.800 ₺**. Sık yapılan hata, oranı fiili 3.600 saatle çarpmaktır; standart sistemde fiili üretimin standart süresi esas alınır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - sapma ayrıştırma"
+      "legislationRef": "Maliyet muhasebesi: yansıtma tutarı (MSUGT 7/A, 731)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -575,20 +575,20 @@
     "id": "mmuh-standart-gen-0027",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "GÜG 'bütçe (harcama) sapması' ile anlatılmak istenen aşağıdakilerden hangisidir?",
+    "stem": "Beton direk üreten bir işletme standart maliyet sistemini uygulamakta, genel üretim giderlerini (GÜG) direkt işçilik saatine (DİS) göre yüklemektedir. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 9.000 DİS |\n| Bütçelenen sabit GÜG | 270.000 ₺ |\n| Değişken GÜG oranı | 18 ₺/DİS |\n| Standart süre | 3 DİS/birim |\n| Üretilen miktar | 2.900 birim |\n| Fiili süre | 8.900 DİS |\n| Fiili GÜG | 434.000 ₺ |\n\nBütçe farkı fiili DİS'e göre esnek bütçeyle, verimlilik farkı standart yükleme oranıyla (sabit + değişken), kapasite farkı ise normal ve fiili DİS arasındaki farkla hesaplanmaktadır.\n\nBuna göre aşağıdakilerden hangisi doğrudur?",
     "options": {
-      "A": "Fiili GÜG ile fiili faaliyet düzeyine göre bütçelenmesi gereken GÜG arasındaki fark (harcama kontrolü)",
-      "B": "Duran varlıklar için ayrılan dönem amortismanı ile önceki dönemin amortismanı arasında oluşan tutar farkı",
-      "C": "Dönem satış hasılatı ile satılan mamullerin toplam maliyeti arasındaki brüt kâra ilişkin fark",
-      "D": "Dönemde fiilen gerçekleşen üretim miktarı ile başlangıçta bütçelenen üretim miktarı arasındaki hacim farkı",
-      "E": "Yabancı para cinsinden borçların dönem sonu kur değerlemesinden doğan kur farkı tutarı"
+      "A": "Kapasite farkı 3.000 ₺ olumsuzdur.",
+      "B": "Bütçe farkı 3.800 ₺ olumludur.",
+      "C": "GÜG toplam farkı 2.000 ₺ olumsuzdur.",
+      "D": "Verimlilik farkı 3.600 ₺ olumsuzdur.",
+      "E": "Mamullere yüklenen standart GÜG 427.200 ₺'dir."
     },
     "answer": "A",
-    "solution": "GÜG **bütçe (harcama) sapması**, fiili GÜG ile fiili faaliyet düzeyine göre olması gereken (esnek bütçe) GÜG arasındaki farktır; **harcama kontrolünü** ifade eder.",
+    "solution": "Sabit oran 30, toplam oran 48 ₺/DİS; standart süre 8.700 DİS. Bütçe: 434.000 − (270.000 + 160.200) = 3.800 ₺ olumsuz. Verimlilik: 200 × 48 = 9.600 ₺ olumsuz. Kapasite: (9.000 − 8.900) × 30 = **3.000 ₺ olumsuz**. Toplam 16.400 ₺, yani 434.000 − 417.600. Sık yapılan hata, standart gideri fiili süreyle hesaplamaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - GÜG bütçe sapması"
+      "legislationRef": "Maliyet muhasebesi: GÜG üçlü fark analizi (MSUGT 7/A, 732-734)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -597,20 +597,20 @@
     "id": "mmuh-standart-gen-0028",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Dönem sonunda önemsiz (küçük) tutarlı sapmalar genellikle nasıl işleme tabi tutulur?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme, dönem için 4.000 adet elektrikli ısıtıcı üretmeyi planlamış ancak 3.600 adet üretmiştir. Isıtıcı başına standart kullanım 2,5 kg sac, standart fiyat 48 ₺/kg'dır. Sac stokuna ait bilgiler şöyledir:\n\n| Bilgi | Miktar |\n|---|---|\n| Dönem başı sac stoku | 1.400 kg |\n| Dönemde satın alınan | 9.000 kg |\n| Dönem sonu sac stoku | 1.250 kg |\n\nKullanılan sacın fiili fiyatı 49 ₺/kg'dır. Fiyat farkı fiili kullanım miktarı, miktar farkı standart fiyat üzerinden hesaplanmaktadır.\n\nBuna göre direkt ilk madde ve malzeme miktar farkı aşağıdakilerden hangisidir?",
     "options": {
-      "A": "Sapma hesaplarında bakiye olarak bırakılır ve izleyen dönemin standartları bu bakiyeye göre düzeltilir",
-      "B": "Özkaynaklar içinde ayrı bir yedek hesabına aktarılarak dönem sonucu dışında bırakılır",
-      "C": "Dönem kârından ortaklara dağıtılacak kâr payı olarak hesaplanıp temettü şeklinde ödenir",
-      "D": "Doğrudan dönemin satılan malın maliyetine/gelir tablosuna aktarılarak kapatılır",
-      "E": "Bir sonraki hesap dönemine olduğu gibi devredilir ve o dönemin sapmalarına eklenir"
+      "A": "7.200 ₺ olumsuz",
+      "B": "7.200 ₺ olumlu",
+      "C": "9.150 ₺ olumsuz",
+      "D": "40.800 ₺ olumlu",
+      "E": "7.350 ₺ olumsuz"
     },
-    "answer": "D",
-    "solution": "Önemsiz tutarlı sapmalar genellikle dönem sonunda **satılan malın maliyetine / gelir tablosuna** aktarılarak kapatılır. (Önemli tutarlı sapmalar ise stok ve SMM arasında dağıtılabilir.)",
+    "answer": "A",
+    "solution": "Fiili kullanım = 1.400 + 9.000 − 1.250 = 9.150 kg. Standart miktar fiili üretime göre bulunur: 3.600 × 2,5 = 9.000 kg. Miktar farkı = (9.150 − 9.000) × 48 = **7.200 ₺ olumsuz**. Sık yapılan hata, standart miktarı planlanan 4.000 adede göre hesaplamaktır; bu durumda 850 kg tasarruf varmış gibi görünür.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - sapma kapatma"
+      "legislationRef": "Maliyet muhasebesi: DİMM miktar farkı (MSUGT 7/A, 713)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -619,20 +619,20 @@
     "id": "mmuh-standart-gen-0029",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet sistemini uygulayan bir işletmenin standart maliyet kartına göre bir birim mamul için 4 kg direkt ilk madde kullanılması ve bir birim mamulün direkt ilk madde giderinin 480 ₺ olması gerekmektedir. Dönemde 61.500 kg direkt ilk madde kullanılarak 15.000 birim mamul üretilmiş ve direkt ilk madde gideri toplam 7.564.500 ₺ olarak gerçekleşmiştir. Buna göre işletmenin direkt ilk madde ve malzeme toplam farkı aşağıdakilerden hangisidir?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme dönemde 4.500 adet su sayacı üretmiştir. Dönem başında ve sonunda yarı mamul yoktur. Direkt giderlere ait bilgiler şöyledir:\n\n| Bilgi | Malzeme | İşçilik |\n|---|---|---|\n| Standart miktar | 3 kg | 0,8 saat |\n| Standart fiyat | 40 ₺ | 110 ₺ |\n| Fiili miktar | 13.900 kg | 3.500 saat |\n| Fiili fiyat | 39 ₺ | 114 ₺ |\n\nStandart miktarlar bir adet sayaç içindir; fiyatlar kg ve saat başınadır.\n\nBuna göre malzeme ve işçilik farklarının toplamı ne kadardır ve yönü nedir?",
     "options": {
-      "A": "4.500 ₺ olumsuz",
-      "B": "364.500 ₺ olumlu",
-      "C": "364.500 ₺ olumsuz",
-      "D": "184.500 ₺ olumsuz",
-      "E": "180.000 ₺ olumsuz"
+      "A": "5.100 ₺ olumlu",
+      "B": "900 ₺ olumsuz",
+      "C": "5.100 ₺ olumsuz",
+      "D": "100 ₺ olumsuz",
+      "E": "5.000 ₺ olumsuz"
     },
     "answer": "C",
-    "solution": "Standart birim fiyat = 480 ÷ 4 = 120 ₺/kg; fiili fiyat = 7.564.500 ÷ 61.500 = 123 ₺/kg. Standart miktar = 15.000 × 4 = 60.000 kg; standart gider = 60.000 × 120 = 7.200.000 ₺. Toplam fark = 7.564.500 − 7.200.000 = **364.500 ₺ olumsuz**. Ayrıştırma: fiyat farkı (123 − 120) × 61.500 = 184.500 ₺ olumsuz; miktar farkı (61.500 − 60.000) × 120 = 180.000 ₺ olumsuz.",
+    "solution": "Malzeme: fiili 13.900 × 39 = 542.100 ₺, standart 4.500 × 3 × 40 = 540.000 ₺; fark 2.100 ₺ olumsuz. İşçilik: fiili 3.500 × 114 = 399.000 ₺, standart 4.500 × 0,8 × 110 = 396.000 ₺; fark 3.000 ₺ olumsuz. Toplam **5.100 ₺ olumsuz**. Yalnız fiyat ve ücret farklarını toplamak 100 ₺, yalnız miktar ve süre farklarını toplamak 5.000 ₺ verir; toplam fark ikisini de içerir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet (DİMM farkları)"
+      "legislationRef": "Maliyet muhasebesi: malzeme ve işçilik toplam farkı"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -665,13 +665,13 @@
     "konu": "standart_maliyet",
     "stem": "Standart maliyet yöntemini uygulayan bir işletmeye ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Olumsuz direkt ilk madde ve malzeme miktar farkı | 2.000.000 ₺ |\n| Toplam fiili tüketim | 15.000 kg |\n| Standart fiyat | 2.000 ₺/kg |\n| Standart miktar | 8 kg/mamul |\n\nBu bilgilere göre dönemde üretilen mamul miktarı kaç adettir?",
     "options": {
-      "A": "1.750",
-      "B": "2.000",
-      "C": "125",
+      "A": "125",
+      "B": "1.000",
+      "C": "1.750",
       "D": "1.875",
-      "E": "1.000"
+      "E": "2.000"
     },
-    "answer": "A",
+    "answer": "C",
     "solution": "Miktar farkı = (fiili miktar − standart miktar) × standart fiyat → 2.000.000 = (15.000 − SM) × 2.000 → 15.000 − SM = 1.000 → SM = 14.000 kg. Fark olumsuz olduğu için standart miktar fiiliden azdır. Üretim = 14.000 ÷ 8 = **1.750** adet.",
     "source": {
       "kind": "generated",
@@ -707,20 +707,20 @@
     "id": "mmuh-standart-gen-0033",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet sistemini uygulayan bir işletme genel üretim giderlerini (GÜG) direkt işçilik saati (DİS) esasına göre yüklemektedir. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 5.000 DİS |\n| Bütçelenen sabit GÜG | 100.000 ₺ |\n| Değişken GÜG oranı | 12 ₺/DİS |\n| Birim başına standart süre | 2 DİS |\n| Dönemde üretilen | 2.200 birim |\n| Gerçekleşen süre | 4.600 DİS |\n| Fiili GÜG | 158.000 ₺ |\n\nFarklar üçlü analizle incelenmektedir: bütçe farkı fiili DİS'e göre esnek bütçeyle, verimlilik farkı standart GÜG yükleme oranıyla hesaplanmaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?",
+    "stem": "Standart maliyet sistemini uygulayan ve elektrik panosu üreten bir işletme genel üretim giderlerini (GÜG) direkt işçilik saati (DİS) esasına göre yüklemektedir. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Normal kapasite | 6.500 DİS |\n| Bütçelenen sabit GÜG | 195.000 ₺ |\n| Değişken GÜG oranı | 20 ₺/DİS |\n| Standart süre | 1,6 DİS/adet |\n| Üretilen pano | 3.900 adet |\n| Fiili süre | 6.300 DİS |\n| Fiili GÜG | 317.000 ₺ |\n\nBütçe farkı fiili DİS'e göre esnek bütçeyle, verimlilik farkı standart yükleme oranıyla, kapasite farkı ise normal ve fiili DİS arasındaki farkla hesaplanmaktadır.\n\nBuna göre aşağıdakilerden hangisi yanlıştır?",
     "options": {
-      "A": "Standart GÜG yükleme oranı 32 ₺/DİS'tir.",
-      "B": "GÜG bütçe farkı 5.200 ₺ olumsuzdur.",
-      "C": "GÜG kapasite farkı 8.000 ₺ olumsuzdur.",
-      "D": "GÜG toplam farkı 17.200 ₺ olumsuzdur.",
-      "E": "Mamullere yüklenen standart GÜG 140.800 ₺'dir."
+      "A": "GÜG bütçe farkı 4.000 ₺ olumludur.",
+      "B": "GÜG kapasite farkı 7.800 ₺ olumsuzdur.",
+      "C": "GÜG verimlilik farkı 3.000 ₺ olumsuzdur.",
+      "D": "GÜG toplam farkı 5.000 ₺ olumsuzdur.",
+      "E": "Mamullere yüklenen GÜG 312.000 ₺'dir."
     },
     "answer": "B",
-    "solution": "Bütçe farkı fiili DİS'e göre esnek bütçeyle bulunur: 158.000 − (100.000 + 12 × 4.600) = 2.800 ₺ olumsuz; standart DİS'e göre bütçeyle bulunan 5.200 ₺ yanlıştır. Diğerleri doğrudur: oran 20 + 12 = 32; yüklenen 4.400 × 32 = 140.800 ₺; kapasite farkı 8.000 ₺ olumsuz; toplam 158.000 − 140.800 = 17.200 ₺ olumsuz (= 2.800 + 6.400 + 8.000).",
+    "solution": "Sabit oran 30, toplam oran 50 ₺/DİS; standart süre 6.240 DİS. Kapasite farkı (6.500 − 6.300) × 30 = **6.000 ₺ olumsuzdur**; 7.800 ₺ standart süre kullanılınca çıkar. Bütçe: 317.000 − (195.000 + 126.000) = 4.000 ₺ olumlu. Verimlilik: 60 × 50 = 3.000 ₺ olumsuz. Yüklenen 6.240 × 50 = 312.000 ₺, toplam fark 5.000 ₺ olumsuz.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet (GÜG farkları)"
+      "legislationRef": "Maliyet muhasebesi: GÜG farkları (MSUGT 7/A, 732-734)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -773,7 +773,7 @@
     "id": "mmuh-standart-gen-0036",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet sistemini uygulayan bir işletmede dönemde 1.100 adet mamul tamamlanmış, 400 adet yarı mamul direkt işçilik açısından %50 tamamlanmış olarak kalmıştır. Standart süre 0,4 DİS/adet, standart ücret 25 ₺/DİS'tir. Dönemde 530 DİS çalışılmış ve saat başına 24 ₺ ödenmiştir. Buna göre direkt işçilik toplam farkı aşağıdakilerden hangisidir?",
+    "stem": "Standart maliyet sistemini uygulayan ve dönem başı yarı mamulü bulunmayan bir işletmede dönemde 1.100 adet mamul tamamlanmış, 400 adet yarı mamul direkt işçilik açısından %50 tamamlanmış olarak kalmıştır. Standart süre 0,4 DİS/adet, standart ücret 25 ₺/DİS'tir. Dönemde 530 DİS çalışılmış ve saat başına 24 ₺ ödenmiştir. Buna göre direkt işçilik toplam farkı aşağıdakilerden hangisidir?",
     "options": {
       "A": "280 ₺ olumsuz",
       "B": "2.280 ₺ olumlu",
@@ -797,13 +797,13 @@
     "konu": "standart_maliyet",
     "stem": "Bir işletmenin standart maliyet kartı aşağıdaki gibidir:\n\n| Maliyet unsuru | Standart miktar | Standart fiyat |\n|---|---|---|\n| Direkt ilk madde ve malzeme | 2,5 kg | 40 ₺/kg |\n| Direkt işçilik | 1,2 DİS | 50 ₺/DİS |\n| Genel üretim gideri | 1,2 DİS | 35 ₺/DİS |\n\nBuna göre bir birim mamulün standart maliyeti kaç ₺'dir?",
     "options": {
-      "A": "160",
-      "B": "195",
-      "C": "202",
-      "D": "125",
+      "A": "125",
+      "B": "160",
+      "C": "195",
+      "D": "202",
       "E": "244"
     },
-    "answer": "C",
+    "answer": "D",
     "solution": "DİMM 2,5 × 40 = 100 ₺; direkt işçilik 1,2 × 50 = 60 ₺; GÜG 1,2 DİS × 35 = 42 ₺. Birim standart maliyet **202 ₺**. GÜG, yükleme esası olan DİS ile çarpılmadan toplanamaz.",
     "source": {
       "kind": "generated",
@@ -841,13 +841,13 @@
     "konu": "standart_maliyet",
     "stem": "Bir işletmede K mamulünün bir kg'ını üretmek için standart olarak 3 direkt işçilik saati (DİS) harcanacağı ve standart saat ücretinin 20 ₺ olacağı planlanmıştır. Ay içinde üretilen 9.000 kg K mamulü için 28.000 DİS harcanmış, gerçekleşen direkt işçilik gideri 574.000 ₺ olmuştur. Buna göre direkt işçilik süre farkı kaç ₺'dir?",
     "options": {
-      "A": "20.000",
-      "B": "380.000",
-      "C": "34.000",
-      "D": "14.000",
-      "E": "20.500"
+      "A": "14.000",
+      "B": "20.000",
+      "C": "20.500",
+      "D": "34.000",
+      "E": "380.000"
     },
-    "answer": "A",
+    "answer": "B",
     "solution": "Standart süre = 9.000 × 3 = 27.000 DİS. Süre farkı = (28.000 − 27.000) × standart ücret 20 = **20.000 ₺** (olumsuz). Fiili ücret 20,50 ₺ yalnız ücret farkında kullanılır (14.000 ₺ olumsuz).",
     "source": {
       "kind": "generated",
@@ -883,20 +883,20 @@
     "id": "mmuh-standart-gen-0041",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet ile 'tahmini maliyet' arasındaki temel fark aşağıdakilerden hangisidir?",
+    "stem": "Standart maliyet sistemini uygulayan ve kamp çadırı üreten bir işletmede dönemin fiili üretim giderleri 752.000 ₺, maliyetlere yüklenen standart giderler 800.000 ₺'dir. Dönemin net satışları 900.000 ₺'dir. Farklar dağıtılmadan önce hesapların borç bakiyeleri şöyledir:\n\n| Hesap | Tutar (₺) |\n|---|---|\n| 151 Yarı Mamuller – Üretim | 80.000 |\n| 152 Mamuller | 160.000 |\n| 620 Satılan Mamuller Maliyeti | 560.000 |\n\nİşletme toplam farkı bu üç hesaba bakiyeleri oranında dağıtmıştır.\n\nFarkın tamamı yalnız 620 hesabına aktarılsaydı brüt satış kârı, yapılan dağıtıma göre nasıl değişirdi?",
     "options": {
-      "A": "Her ikisi de geçmiş dönemin fiili kayıtlarından türetilen tarihsel maliyetlerdir; gelecek dönem için hedef veya norm niteliği taşımazlar",
-      "B": "Tahmini maliyet direkt ilk madde için, standart maliyet ise genel üretim giderleri için belirlenen ayrı birer öngörüdür",
-      "C": "Standart maliyet bilimsel/teknik esaslarla belirlenen olması gereken maliyettir; tahmini maliyet ise daha çok geçmiş verilere dayalı bir öngörüdür",
-      "D": "Tahmini maliyet bilimsel ve teknik analizlerle belirlenen olması gereken maliyettir; standart maliyet ise geçmişe dayalı kaba bir öngörüdür",
-      "E": "Standart maliyet dönem sonunda fiili maliyetler kesinleştikten sonra belirlenir; bu nedenle aralarında fark oluşması beklenmez"
+      "A": "33.600 ₺ artardı",
+      "B": "14.400 ₺ azalırdı",
+      "C": "33.600 ₺ azalırdı",
+      "D": "48.000 ₺ artardı",
+      "E": "14.400 ₺ artardı"
     },
-    "answer": "C",
-    "solution": "**Standart maliyet** bilimsel/teknik analizle belirlenen **olması gereken** maliyettir (hedef/norm). **Tahmini maliyet** ise genellikle geçmiş verilere dayalı bir **öngörüdür**; kontrol standardı olma niteliği daha zayıftır.",
+    "answer": "E",
+    "solution": "Toplam fark 800.000 − 752.000 = 48.000 ₺ olumludur. Dağıtımda 620'nin payı 560.000 ÷ 800.000 = %70, yani 33.600 ₺'dir. Farkın tamamı 620'ye aktarılsaydı satışların maliyeti 48.000 − 33.600 = 14.400 ₺ daha azalır, brüt kâr **14.400 ₺ artardı**. Sık yapılan hata, dağıtımla zaten verilen 33.600 ₺'yi düşmemektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet"
+      "legislationRef": "Maliyet muhasebesi: farkların dağıtımının kâra etkisi (MSUGT 7/A; TMS 2 p.21)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -905,20 +905,20 @@
     "id": "mmuh-standart-gen-0042",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet ve sapma analizinin 'sorumluluk muhasebesi' ile ilişkisi aşağıdakilerden hangisidir?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletmede dönemin fiili direkt ilk madde ve malzeme gideri 520.000 ₺, direkt işçilik gideri 310.000 ₺, genel üretim gideri 268.000 ₺ ve pazarlama satış dağıtım gideri 45.000 ₺'dir. Dönem sonunda hesaplanan farklar şöyledir:\n\n| Fark | Tutar |\n|---|---|\n| Fiyat farkı | 12.000 ₺ olumsuz |\n| Miktar farkı | 7.000 ₺ olumlu |\n| Ücret farkı | 9.000 ₺ olumsuz |\n| Süre farkı | 6.000 ₺ olumsuz |\n| Bütçe farkı | 4.000 ₺ olumlu |\n| Verimlilik farkı | 3.000 ₺ olumsuz |\n| Kapasite farkı | 11.000 ₺ olumsuz |\n\nBuna göre dönemde mamul maliyetlerine yüklenen standart üretim gideri toplamı kaç ₺'dir?",
     "options": {
-      "A": "Sapma analizi sadece dönem satış hasılatını ölçmeye yarar; maliyet kontrolü veya bölüm performansı ile herhangi bir ilişkisi bulunmamaktadır",
-      "B": "Her sapma, ilgili bölüm/yöneticinin sorumluluğuyla ilişkilendirilerek performans değerlendirmesine ve hesap verebilirliğe olanak sağlar",
-      "C": "Sapma analizi ödenecek verginin hesaplanmasında kullanılır; bölümlerin performansı veya sorumluluğu ile ilgilenmez",
-      "D": "Sapmalar sorumluluk merkezlerine değil mamullere göre izlenir; bölüm yöneticileri bütçe farkları dışında sorumlu tutulmaz",
-      "E": "Tüm sapmalar genel müdürlüğün sorumluluğunda toplanır; fiyat ve miktar sapmaları ayrı bölümlere yüklenmez"
+      "A": "1.046.000",
+      "B": "1.057.000",
+      "C": "1.068.000",
+      "D": "1.098.000",
+      "E": "1.113.000"
     },
-    "answer": "B",
-    "solution": "Sapma analizi, her sapmayı **sorumlu bölüm/yönetici** ile ilişkilendirir (ör. fiyat sapması satın alma, miktar sapması üretim). Böylece sorumluluk muhasebesi ve performans değerlendirmesi desteklenir.",
+    "answer": "C",
+    "solution": "Fiili üretim gideri = 520.000 + 310.000 + 268.000 = 1.098.000 ₺; pazarlama gideri dönem gideridir. Olumsuz farklar 41.000, olumlu farklar 11.000 ₺; net fark 30.000 ₺ olumsuzdur. Olumsuz fark fiilinin standardı aşan kısmıdır: 1.098.000 − 30.000 = **1.068.000 ₺**. Sık yapılan hata, olumlu farkları da fiili giderden düşmektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - sorumluluk muhasebesi"
+      "legislationRef": "Maliyet muhasebesi: yüklenen standart gider (MSUGT 7/A, 711-721-731)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -927,20 +927,20 @@
     "id": "mmuh-standart-gen-0043",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "DİMM fiyat sapmasından genellikle hangi bölüm sorumlu tutulur?",
+    "stem": "Deri çanta üreten bir işletme standart maliyet sistemini uygulamaktadır. Bir çanta için standart direkt işçilik süresi 3 saattir. Dönemde 1.800 çanta üretilmiş olup dönem başı ve sonunda yarı mamul yoktur. Direkt işçiliğe ait diğer bilgiler şöyledir:\n\n| Bilgi | Tutar |\n|---|---|\n| Fiili direkt işçilik gideri | 436.800 ₺ |\n| Direkt işçilik toplam farkı | 4.800 ₺ olumsuz |\n| Direkt işçilik ücret farkı | 20.800 ₺ olumsuz |\n\nÜcret farkı fiili süre, süre farkı standart ücret üzerinden hesaplanmaktadır.\n\nBuna göre dönemde ödenen fiili saat ücreti kaç ₺'dir?",
     "options": {
-      "A": "Üretim (imalat) bölümü",
-      "B": "Genel muhasebe ve raporlama",
-      "C": "İnsan kaynakları birimi",
-      "D": "Pazarlama ve satış bölümü",
-      "E": "Satın alma (tedarik) bölümü"
+      "A": "76",
+      "B": "80",
+      "C": "80,89",
+      "D": "83,85",
+      "E": "84"
     },
     "answer": "E",
-    "solution": "DİMM **fiyat sapması** malzemenin alış fiyatıyla ilgili olduğundan genellikle **satın alma (tedarik) bölümünün** sorumluluğundadır.",
+    "solution": "Standart gider = 436.800 − 4.800 = 432.000 ₺; standart süre 5.400 saat, standart ücret 80 ₺'dir. Fiili sürenin standart ücretle tutarı 436.800 − 20.800 = 416.000 ₺, fiili süre 416.000 ÷ 80 = 5.200 saattir. Fiili ücret = 436.800 ÷ 5.200 = **84 ₺**. Sık yapılan hata, ücret farkını fiili süre yerine standart süreye bölmektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - fiyat sapması sorumluluğu"
+      "legislationRef": "Maliyet muhasebesi: farktan fiili ücreti bulma (MSUGT 7/A, 722-723)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -971,7 +971,7 @@
     "id": "mmuh-standart-gen-0045",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "DİMM sapmaları ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Fiyat sapması = (fiili fiyat − standart fiyat) × fiili miktar.\n\nII. Miktar sapması = (fiili miktar − standart miktar) × standart fiyat.\n\nIII. Toplam DİMM sapması = fiyat sapması + miktar sapması.",
+    "stem": "Fiyat sapmasını üretimde kullanılan miktar üzerinden hesaplayan bir işletmenin direkt ilk madde ve malzeme (DİMM) sapmalarıyla ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Fiili fiyat standart fiyatın altında kalırsa fiyat sapması olumludur.\n\nII. Kullanılan miktar, fiili üretimin standart miktarını aşarsa miktar sapması olumsuzdur.\n\nIII. Toplam DİMM sapması, fiili DİMM gideri ile fiili üretimin standart DİMM gideri arasındaki farktır.",
     "options": {
       "A": "II ve III",
       "B": "Yalnız I",
@@ -980,11 +980,11 @@
       "E": "I ve III"
     },
     "answer": "D",
-    "solution": "Üçü de doğrudur: **I** fiyat sapması formülü; **II** miktar sapması formülü; **III** toplam = fiyat + miktar. Doğru cevap **I, II ve III**.",
+    "solution": "Üçü de doğrudur. **I**: malzeme standarttan ucuza alındığında gider azalır, fark olumludur. **II**: fazla kullanım gideri artırır, fark olumsuzdur. **III**: fiyat sapması (fiili fiyat − standart fiyat) × kullanılan miktar, miktar sapması (kullanılan − standart miktar) × standart fiyattır; ikisinin toplamı fiili gider ile standart gider arasındaki farkı verir. Doğru cevap **I, II ve III**.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - DİMM sapması"
+      "legislationRef": "Maliyet muhasebesi: DİMM sapmaları"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -993,20 +993,20 @@
     "id": "mmuh-standart-gen-0046",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "DİG ücret sapmasından genellikle hangi taraf/bölüm sorumlu tutulur?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme çelik raf üretmektedir. Direkt ilk madde ve malzemeye (DİMM) ait dönem bilgileri şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Üretilen raf | 3.000 adet |\n| Standart kullanım | 4 kg/adet |\n| Standart fiyat | 75 ₺/kg |\n| Miktar farkı | 30.000 ₺ olumsuz |\n| DİMM toplam farkı | 7.200 ₺ olumlu |\n\nMiktar farkı standart fiyat, fiyat farkı ise fiili kullanım miktarı üzerinden hesaplanmaktadır. Dönem başı ve dönem sonunda yarı mamul yoktur.\n\nBuna göre dönemde kullanılan malzemenin fiili fiyatı kaç ₺/kg'dır?",
     "options": {
-      "A": "Malzeme alış fiyatını görüşen satın alma (tedarik) bölümü",
-      "B": "Çalışma verimliliğinden sorumlu tutulan üretim ustabaşı",
-      "C": "Ücret politikasını belirleyen insan kaynakları / yönetim",
-      "D": "Mamulü teslim alan nihai müşteri ile bayi ağı",
-      "E": "Ürünün tanıtımını yürüten pazarlama ve satış bölümü"
+      "A": "71,90",
+      "B": "72",
+      "C": "73,10",
+      "D": "74,40",
+      "E": "78"
     },
-    "answer": "C",
-    "solution": "DİG **ücret sapması** saat ücreti düzeyiyle ilgili olduğundan genellikle **ücret politikasını belirleyen insan kaynakları/yönetimin** sorumluluğundadır. (Süre/verimlilik sapması ise üretim yönetiminin sorumluluğundadır.)",
+    "answer": "B",
+    "solution": "Standart miktar 12.000 kg'dır. Miktar farkı 30.000 ÷ 75 = 400 kg fazla kullanımı gösterir; fiili miktar 12.400 kg. Toplam 7.200 ₺ olumlu olduğuna göre fiyat farkı 7.200 + 30.000 = 37.200 ₺ olumludur. Kg başına 37.200 ÷ 12.400 = 3 ₺; fiili fiyat 75 − 3 = **72 ₺**. Sık yapılan hata, farkı standart miktara bölmektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - ücret sapması sorumluluğu"
+      "legislationRef": "Maliyet muhasebesi: farktan fiili fiyatı bulma (MSUGT 7/A, 712-713)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1015,20 +1015,20 @@
     "id": "mmuh-standart-gen-0047",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "GÜG 'kapasite (hacim) sapması' ile anlatılmak istenen aşağıdakilerden hangisidir?",
+    "stem": "Standart maliyet sistemini uygulayan ve kol saati kutusu üreten bir işletme, ay sonunda 720 ile 721 numaralı hesapları karşılıklı kapatmakta, farkları aynı kayıtta 722 ve 723 numaralı hesaplara almaktadır. Direkt işçiliğe ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Üretilen kutu | 3.200 adet |\n| Standart süre | 0,75 saat/adet |\n| Standart ücret | 90 ₺/saat |\n| Fiili süre | 2.350 saat |\n| Fiili gider | 218.550 ₺ |\n\nÜcret farkı fiili süre, süre farkı standart ücret üzerinden hesaplanmaktadır. Yarı mamul yoktur.\n\nBuna göre 720 ve 721 numaralı hesapları kapatan bu kayıtla ilgili aşağıdakilerden hangisi doğrudur?",
     "options": {
-      "A": "Planlanan (normal) kapasite ile fiili kullanılan kapasite farkından doğan, sabit GÜG'ün eksik/fazla yüklenmesine ilişkin sapma",
-      "B": "Dönem kazancı üzerinden hesaplanan vergi ile önceki dönem vergisi arasındaki farkı gösteren bir vergi kalemi",
-      "C": "Satılan mamullerden dönem içinde geri alınanların hasılattan düşülmesiyle ortaya çıkan satış iadesi tutarı",
-      "D": "Malzemenin fiili alış fiyatı ile standart fiyatı arasındaki farktan doğan, ilk madde giderine ait fiyat sapması",
-      "E": "İşçilere ödenen fiili saat ücreti ile bütçelenen standart saat ücreti arasındaki farktan doğan, işçilik giderine ilişkin ücret sapması"
+      "A": "723 Direkt İşçilik Süre Farkları hesabı 4.500 ₺ alacaklandırılır.",
+      "B": "722 Direkt İşçilik Ücret Farkları hesabı 7.050 ₺ alacaklandırılır.",
+      "C": "722 Direkt İşçilik Ücret Farkları hesabı 7.200 ₺ borçlandırılır.",
+      "D": "721 Direkt İşçilik Giderleri Yansıtma hesabı 218.550 ₺ borçlandırılır.",
+      "E": "720 Direkt İşçilik Giderleri hesabı 216.000 ₺ alacaklandırılır."
     },
     "answer": "A",
-    "solution": "GÜG **kapasite (hacim) sapması**, planlanan (normal) kapasite ile fiilen kullanılan kapasite arasındaki farktan doğar; özellikle **sabit GÜG'ün** eksik ya da fazla yüklenmesini yansıtır.",
+    "solution": "Standart süre 2.400 saat, standart gider 216.000 ₺'dir. Fiili ücret 218.550 ÷ 2.350 = 93 ₺; ücret farkı 3 × 2.350 = 7.050 ₺ olumsuz. Süre farkı 50 × 90 = 4.500 ₺ olumlu. Kayıtta 721 216.000 ve 722 7.050 ₺ borçlanır; 720 218.550 ve **723 4.500 ₺ alacaklanır**. Sık yapılan hata, 720 ile 721'in tutarlarını karıştırmaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - GÜG kapasite sapması"
+      "legislationRef": "Maliyet muhasebesi: işçilik kapanış kaydı (MSUGT 7/A, 720-723)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1037,20 +1037,20 @@
     "id": "mmuh-standart-gen-0048",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Aşağıdakilerden hangisi direkt işçilik sapmalarından biri DEĞİLDİR?",
+    "stem": "Standart maliyet sistemini uygulayan ve aylık raporlama yapan bir işletme bahçe hortumu üretmektedir. Direkt ilk madde ve malzeme (DİMM) hesapları için ay sonunda yapılan kapanış kaydının tutarları aşağıdadır; 711 hesabının tutarı okunamamaktadır:\n\n| Hesap | Borç (₺) | Alacak (₺) |\n|---|---|---|\n| 711 | ? |  |\n| 712 | 18.000 |  |\n| 710 |  | 642.000 |\n| 713 |  | 26.000 |\n\n710 DİMM giderleri, 711 yansıtma, 712 fiyat farkı, 713 miktar farkı hesabıdır. Standart fiyat 52 ₺/kg'dır. Fiyat farkı fiili miktar, miktar farkı standart fiyat üzerinden hesaplanmaktadır.\n\nBuna göre ayda kullanılan malzemenin fiili fiyatı kaç ₺/kg'dır?",
     "options": {
-      "A": "Süre (zaman/verimlilik) sapması",
-      "B": "Malzeme fiyat sapması",
-      "C": "Toplam DİG sapması bu ikisinin toplamıdır",
-      "D": "Ücret (fiyat) sapması",
-      "E": "Bunların ikisi de direkt işçilik sapmasıdır"
+      "A": "50,50",
+      "B": "51,36",
+      "C": "53,44",
+      "D": "53,50",
+      "E": "54,17"
     },
-    "answer": "B",
-    "solution": "Direkt işçilik sapmaları **ücret (fiyat)** ve **süre (verimlilik)** sapmalarıdır; toplamları toplam DİG sapmasını verir. **Malzeme fiyat sapması** ise DİMM (malzeme) sapmasıdır, işçilik sapması değildir.",
+    "answer": "D",
+    "solution": "711'in borcu = 642.000 + 26.000 − 18.000 = 650.000 ₺; standart miktar 650.000 ÷ 52 = 12.500 kg. 713 alacaklandığı için miktar farkı olumludur: 26.000 ÷ 52 = 500 kg az kullanılmıştır, fiili miktar 12.000 kg. Fiili fiyat = 642.000 ÷ 12.000 = **53,50 ₺**. Sık yapılan hata, fiili gideri standart miktara bölmektir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - DİG sapmaları"
+      "legislationRef": "Maliyet muhasebesi: kapanış kaydından yorum (MSUGT 7/A, 710-713)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1059,20 +1059,20 @@
     "id": "mmuh-standart-gen-0049",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet ve sapma analizi ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\n\nI. DİG toplam sapması = ücret sapması + süre sapması.\n\nII. Fiili maliyet standarttan düşükse sapma olumsuzdur.\n\nIII. GÜG toplam sapması = fiili GÜG − mamullere yüklenen (standart) GÜG.",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme bakır boru üretmektedir. Bir boruda kalması gereken net bakır 4 kg'dır. Üretime verilen bakırın %20'si işleme sırasında kaçınılmaz olarak fire olmakta, standart kullanım miktarı bu fireyi de kapsamaktadır. Döneme ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Üretilen boru | 1.600 adet |\n| Standart fiyat | 36 ₺/kg |\n| Fiili kullanım | 8.250 kg |\n| Fiili bakır gideri | 292.875 ₺ |\n\nMiktar farkı standart fiyat üzerinden hesaplanmaktadır.\n\nBuna göre direkt ilk madde ve malzeme miktar farkı aşağıdakilerden hangisidir?",
     "options": {
-      "A": "I, II ve III",
-      "B": "Yalnız I",
-      "C": "I ve II",
-      "D": "II ve III",
-      "E": "I ve III"
+      "A": "8.875 ₺ olumsuz",
+      "B": "9.000 ₺ olumlu",
+      "C": "20.520 ₺ olumsuz",
+      "D": "66.600 ₺ olumsuz",
+      "E": "9.000 ₺ olumsuz"
     },
     "answer": "E",
-    "solution": "**II yanlıştır:** Fiili maliyet standarttan DÜŞÜKSE işletme öngörülenden az harcamış demektir; bu OLUMLU sapmadır, olumsuz değildir (olumsuz sapma fiili > standart durumunda oluşur). **I** DİG toplam sapması = ücret sapması + süre sapması ve **III** GÜG toplam sapması = fiili GÜG − yüklenen (standart) GÜG doğrudur. Doğru cevap **I ve III**.",
+    "solution": "Net 4 kg, üretime verilen bakırın %80'idir; standart kullanım 4 ÷ 0,80 = 5 kg/adet. Standart miktar 1.600 × 5 = 8.000 kg. Miktar farkı = (8.250 − 8.000) × 36 = **9.000 ₺ olumsuz**; fazla kullanım maliyeti artırır. Sık yapılan hata, fireyi net miktarın %20'si alıp standardı 4,8 kg bulmaktır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet"
+      "legislationRef": "Maliyet muhasebesi: fireli standart miktar (MSUGT 7/A, 713)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1081,20 +1081,20 @@
     "id": "mmuh-standart-gen-0050",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet sistemini uygulayan bir işletmenin standart maliyet kartına göre bir birim mamul için 4 kg direkt ilk madde kullanılması ve bir birim mamulün direkt ilk madde giderinin 480 ₺ olması gerekmektedir. Dönemde 61.500 kg direkt ilk madde kullanılarak 15.000 birim mamul üretilmiş ve direkt ilk madde gideri toplam 7.564.500 ₺ olarak gerçekleşmiştir. İşletme dönem sonunda 710, 711, 712 ve 713 numaralı hesapları birbirine kapatmaktadır. Buna göre kapanış kaydıyla ilgili aşağıdakilerden hangisi doğrudur?",
+    "stem": "Standart maliyet sistemini uygulayan ve boya kutusu üreten bir işletme, dönem sonunda 710 ile 711 numaralı hesapları karşılıklı kapatmakta, farkları aynı kayıtta 712 ve 713 numaralı hesaplara almaktadır. Direkt ilk madde ve malzemeye (DİMM) ait bilgiler şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Üretilen kutu | 8.000 adet |\n| Standart kullanım | 2,5 kg/adet |\n| Standart fiyat | 90 ₺/kg |\n| Fiili kullanım | 19.400 kg |\n| Fiili gider | 1.804.200 ₺ |\n\nFiyat farkı fiili kullanım miktarı, miktar farkı standart fiyat üzerinden hesaplanmaktadır. Yarı mamul yoktur.\n\nBuna göre bu kayıtla ilgili aşağıdakilerden hangisi doğrudur?",
     "options": {
-      "A": "711 Direkt İlk Madde ve Malzeme Giderleri Yansıtma hesabı 7.564.500 ₺ borçlandırılır.",
-      "B": "713 Direkt İlk Madde ve Malzeme Miktar Farkı hesabı 180.000 ₺ alacaklandırılır.",
-      "C": "711 Direkt İlk Madde ve Malzeme Giderleri Yansıtma hesabı 7.200.000 ₺ alacaklandırılır.",
-      "D": "710 Direkt İlk Madde ve Malzeme Giderleri hesabı 7.564.500 ₺ alacaklandırılır.",
-      "E": "712 Direkt İlk Madde ve Malzeme Fiyat Farkı hesabı 184.500 ₺ alacaklandırılır."
+      "A": "711 numaralı DİMM yansıtma hesabı 1.804.200 ₺ borçlandırılır.",
+      "B": "712 numaralı DİMM fiyat farkı hesabı 58.200 ₺ alacaklandırılır.",
+      "C": "710 numaralı DİMM giderleri hesabı 1.800.000 ₺ alacaklandırılır.",
+      "D": "713 numaralı DİMM miktar farkı hesabı 54.000 ₺ alacaklandırılır.",
+      "E": "713 numaralı DİMM miktar farkı hesabı 55.800 ₺ borçlandırılır."
     },
     "answer": "D",
-    "solution": "Fiili gider 710'un borcunda, standart gider 711'in alacağında birikir. Kapanışta 711 standart tutarla (7.200.000 ₺) borçlandırılır, 710 fiili tutarla (**7.564.500 ₺**) alacaklandırılır. Olumsuz farklar borç tarafına yazılır: 712 fiyat farkı 184.500 ₺ ve 713 miktar farkı 180.000 ₺ borç. Sağlama: 7.200.000 + 184.500 + 180.000 = 7.564.500 ₺.",
+    "solution": "Standart miktar 20.000 kg, standart gider 1.800.000 ₺'dir. Fiili fiyat 1.804.200 ÷ 19.400 = 93 ₺; fiyat farkı 3 × 19.400 = 58.200 ₺ olumsuz. Miktar farkı 600 × 90 = 54.000 ₺ olumlu. Kayıtta 711 1.800.000 ₺ ve 712 58.200 ₺ borçlanır; 710 1.804.200 ₺ ve **713 54.000 ₺ alacaklanır**. İki taraf da 1.858.200 ₺'dir. Olumlu fark alacak, olumsuz fark borç tarafına yazılır.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet (kapanış kaydı)"
+      "legislationRef": "Maliyet muhasebesi: DİMM kapanış kaydı (MSUGT 7/A, 710-713)"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1103,20 +1103,20 @@
     "id": "mmuh-standart-gen-0051",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Standart maliyet yöntemini uygulayan bir işletme bir adet mamul için standart olarak 6 direkt işçilik saati (DİS) çalışılması ve DİS ücretinin 30 ₺ olması gerektiğini belirlemiştir. Dönemde üretilen 20.000 adet mamul için 126.000 DİS harcanmış ve 252.000 ₺ olumsuz direkt işçilik ücret farkı ortaya çıkmıştır. Buna göre dönemde gerçekleşen DİS ücreti kaç ₺'dir?",
+    "stem": "Standart maliyet sistemini uygulayan bir işletme ofis koltuğu üretmektedir. Dönem başında ve sonunda yarı mamul yoktur. Direkt işçiliğe ait dönem bilgileri şöyledir:\n\n| Bilgi | Değer |\n|---|---|\n| Standart süre | 2,5 saat/adet |\n| Standart ücret | 64 ₺/saat |\n| Fiili süre | 18.900 saat |\n| Fiili gider | 1.247.400 ₺ |\n| Süre farkı | 38.400 ₺ olumlu |\n\nÜcret farkı fiili süre, süre farkı ise standart ücret üzerinden hesaplanmaktadır. Dönemde üretilen koltuk sayısı kayıtlarda bulunamamıştır.\n\nBuna göre dönemde kaç koltuk üretilmiştir?",
     "options": {
-      "A": "28",
-      "B": "34",
-      "C": "32,10",
-      "D": "30",
-      "E": "32"
+      "A": "7.320",
+      "B": "7.560",
+      "C": "7.800",
+      "D": "8.160",
+      "E": "19.500"
     },
-    "answer": "E",
-    "solution": "Ücret farkı = (fiili ücret − standart ücret) × **fiili süre**. 252.000 = (x − 30) × 126.000 → x − 30 = 2 → x = **32 ₺**. Fark olumsuz olduğundan fiili ücret standardın üzerindedir; standart süreye (120.000 DİS) bölmek 32,10 ₺ verir ve yanlıştır.",
+    "answer": "C",
+    "solution": "Süre farkı standart ücretle hesaplandığından 38.400 ÷ 64 = 600 saattir. Fark olumlu olduğu için fiili süre standart süreden kısadır: standart süre 18.900 + 600 = 19.500 saat. Üretim 19.500 ÷ 2,5 = **7.800 adet**. Farkın yönünü ters alıp 600 saati düşmek 7.320 adet verir. Fiili gider ücret farkı için gereklidir, bu soruda kullanılmaz.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (tablolu çok adımlı; gerçek sınav profiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - standart maliyet (DİG ücret farkı)"
+      "legislationRef": "Maliyet muhasebesi: direkt işçilik süre farkı"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1127,13 +1127,13 @@
     "konu": "standart_maliyet",
     "stem": "Standart maliyet sistemini kullanan bir işletmede dönemde 2.000 adet mamulün üretimi tamamlanmıştır. Mamul başına standart direkt ilk madde miktarı 6 kg'dır. Dönemde kg'ı 18 ₺'den 13.000 kg direkt ilk madde tüketilmiş ve 20.000 ₺ olumsuz miktar farkı hesaplanmıştır. Buna göre mamullerin tamamı için yüklenmesi gereken standart direkt ilk madde ve malzeme gideri kaç ₺'dir?",
     "options": {
-      "A": "240.000",
-      "B": "234.000",
-      "C": "214.000",
-      "D": "216.000",
+      "A": "214.000",
+      "B": "216.000",
+      "C": "234.000",
+      "D": "240.000",
       "E": "260.000"
     },
-    "answer": "A",
+    "answer": "D",
     "solution": "Standart miktar = 2.000 × 6 = 12.000 kg. Miktar farkı (13.000 − 12.000) × SF = 20.000 → SF = 20.000 ÷ 1.000 = 20 ₺/kg. Standart gider = 12.000 kg × 20 = **240.000 ₺**. Fiili fiyat (18 ₺) standart gideri belirlemez.",
     "source": {
       "kind": "generated",
@@ -1213,7 +1213,7 @@
     "id": "mmuh-standart-gen-0056",
     "ders": "maliyet_muhasebesi",
     "konu": "standart_maliyet",
-    "stem": "Tek mamul üreten bir işletmede dönemde 900 adet mamul tamamlanmış, 300 adet yarı mamul olarak kalmıştır. Yarı mamuller direkt işçilik açısından %40 tamamlanmıştır. Direkt işçiliğe ilişkin veriler şöyledir:\n\n| Veri | Değer |\n|---|---|\n| Standart süre | 0,5 DİS/adet |\n| Standart ücret | 20 ₺/DİS |\n| Fiili ücret | 22 ₺/DİS |\n| Fiili süre | 540 DİS |\n\nBuna göre direkt işçilik süre farkı aşağıdakilerden hangisidir?",
+    "stem": "Tek mamul üreten ve dönem başı yarı mamulü bulunmayan bir işletmede dönemde 900 adet mamul tamamlanmış, 300 adet yarı mamul olarak kalmıştır. Yarı mamuller direkt işçilik açısından %40 tamamlanmıştır. Direkt işçiliğe ilişkin veriler şöyledir:\n\n| Veri | Değer |\n|---|---|\n| Standart süre | 0,5 DİS/adet |\n| Standart ücret | 20 ₺/DİS |\n| Fiili ücret | 22 ₺/DİS |\n| Fiili süre | 540 DİS |\n\nBuna göre direkt işçilik süre farkı aşağıdakilerden hangisidir?",
     "options": {
       "A": "600 ₺ olumlu",
       "B": "1.800 ₺ olumsuz",
@@ -1281,13 +1281,13 @@
     "konu": "standart_maliyet",
     "stem": "Standart maliyet sistemini uygulayan bir işletmede birim başına standart direkt işçilik süresi 2 saat, standart saat ücreti 45 ₺'dir. Dönemde 5.000 birim mamul üretilmiş ve 18.000 ₺ olumlu direkt işçilik süre farkı hesaplanmıştır. Buna göre dönemde fiilen çalışılan süre kaç saattir?",
     "options": {
-      "A": "10.000",
-      "B": "10.400",
-      "C": "400",
-      "D": "9.200",
-      "E": "9.600"
+      "A": "400",
+      "B": "9.200",
+      "C": "9.600",
+      "D": "10.000",
+      "E": "10.400"
     },
-    "answer": "E",
+    "answer": "C",
     "solution": "Standart süre = 5.000 × 2 = 10.000 saat. Süre farkı = (fiili − standart) × standart ücret → −18.000 = (x − 10.000) × 45 → x − 10.000 = −400 → x = **9.600** saat. Fark olumlu olduğundan standarttan az çalışılmıştır.",
     "source": {
       "kind": "generated",

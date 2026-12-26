@@ -154,13 +154,14 @@ q(f"Birim satış fiyatı {tl(bf7)} ₺, birim değişken maliyeti {tl(bd7)} ₺
 
 kp8, kar8 = 500000, 100000
 assert kp8 / kar8 == 5
-q(f"Bir işletmenin dönem toplam katkı payı {tl(kp8)} ₺, faaliyet kârı ise {tl(kar8)} ₺'dir. Buna göre "
+q(f"Bir işletmenin dönem toplam katkı payı {tl(kp8)} ₺, faaliyet kârı ise {tl(kar8)} ₺'dir. Satış miktarı "
+  f"değiştiğinde birim fiyat, birim değişken maliyet ve toplam sabit maliyet değişmemektedir.\n\nBuna göre "
   f"işletmenin faaliyet kaldıracı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
-  f"Satışlar %10 azalırsa faaliyet kârı da %10 azalarak {tl(90000)} ₺'ye iner",
-  [f"Satışlar %10 artarsa faaliyet kârı %50 artarak {tl(150000)} ₺'ye yükselir",
-   "Faaliyet kaldıraç derecesi 5 olup toplam katkı payının faaliyet kârına bölünmesiyle bulunur",
-   "İşletme başabaş noktasına yaklaştıkça faaliyet kaldıraç derecesi büyür",
-   "Sabit maliyetlerin toplam maliyet içindeki payı arttıkça aynı satış düzeyinde kaldıraç derecesi yükselir"],
+  f"Satış miktarı %10 azalırsa faaliyet kârı da %10 azalarak {tl(90000)} ₺'ye iner",
+  [f"Satış miktarı %10 artarsa faaliyet kârı %50 artarak {tl(150000)} ₺'ye yükselir",
+   "Faaliyet kaldıraç derecesi 5 olup kârın satışlardaki değişime duyarlılığını gösterir",
+   "Satış miktarı azalıp başabaş noktasına yaklaştıkça faaliyet kaldıraç derecesi büyür",
+   "Aynı satış ve toplam maliyette, sabit maliyetin payı daha yüksek olan işletmenin kaldıracı da yüksektir"],
   f"Kaldıraç derecesi = {tl(kp8)} ÷ {tl(kar8)} = 5. Satışlardaki %10 azalma kârı %10 değil, 5 katı yani "
   f"**%50** azaltır; kâr {tl(kar8)} ₺'den {tl(50000)} ₺'ye iner. Kaldıraç iki yönde de çarpan olarak işler.",
   "Maliyet muhasebesi - faaliyet kaldıracı (olumsuz kök)")

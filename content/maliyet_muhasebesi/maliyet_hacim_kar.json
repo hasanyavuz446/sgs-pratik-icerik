@@ -408,7 +408,7 @@
       "E": "6.000"
     },
     "answer": "B",
-    "solution": "Birim katkı payı = 120 − 80 = 40 ₺. Başabaş miktar = 320.000 ÷ 40 = 8.000 adet. Güvenlik marjı = Fiili satış − Başabaş satış = 12.000 − 8.000 = **4.000 adet**. (Başabaşın kendisi 8.000; fiili satış 12.000 değil.)",
+    "solution": "Birim katkı payı = 120 − 80 = 40 ₺. Başabaş miktar = 320.000 ÷ 40 = 8.000 adet. Güvenlik marjı = Fiili satış − Başabaş satış = 12.000 − 8.000 = **4.000 adet**. 8.000 adet başabaş miktarıdır; güvenlik marjı, satışların zarara düşmeden azalabileceği miktarı gösterir.",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (çok adımlı hesap; 2024-2026 sınav zorluğuna kalibre)",
@@ -474,7 +474,7 @@
       "E": "10.000"
     },
     "answer": "A",
-    "solution": "Vergi öncesi (brüt) hedef kâr = Net kâr ÷ (1 − vergi oranı) = 160.000 ÷ 0,80 = 200.000 ₺. Gereken miktar = (Sabit + brüt kâr) ÷ katkı payı = (400.000 + 200.000) ÷ 50 = **12.000 adet**. (Vergiyi ihmal edip 160.000 kullanmak 11.200 verir — yanlış.)",
+    "solution": "Vergi öncesi hedef kâr = Net kâr ÷ (1 − vergi oranı) = 160.000 ÷ 0,80 = 200.000 ₺. Gereken miktar = (Sabit maliyet + vergi öncesi kâr) ÷ birim katkı payı = (400.000 + 200.000) ÷ 50 = **12.000 adet**. (Vergiyi ihmal edip 160.000 kullanmak 11.200 verir — yanlış.)",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (çok adımlı hesap; 2024-2026 sınav zorluğuna kalibre)",
@@ -927,20 +927,20 @@
     "id": "mmuh-mhk-gen-0043",
     "ders": "maliyet_muhasebesi",
     "konu": "maliyet_hacim_kar",
-    "stem": "Birim satış fiyatı 25 ₺, birim katkı payı 10 ₺ (katkı payı oranı %40), toplam sabit maliyeti 50.000 ₺ olan bir işletmenin başabaş satış TUTARI kaç ₺'dir?",
+    "stem": "Tek tip ajanda üreten bir işletmenin döneme ait satış hasılatı 1.800.000 ₺, değişken maliyetlerinin toplamı 1.170.000 ₺ ve sabit maliyetlerinin toplamı 420.000 ₺'dir. Dönem başında ve sonunda stok yoktur. Birim satış fiyatı, birim değişken maliyet ve toplam sabit maliyet değişmemektedir.\n\nBuna göre işletmenin başabaş noktası satış tutarı kaç ₺'dir?",
     "options": {
-      "A": "125.000",
-      "B": "20.000",
-      "C": "5.000",
-      "D": "50.000",
-      "E": "500.000"
+      "A": "210.000",
+      "B": "630.000",
+      "C": "646.154",
+      "D": "1.200.000",
+      "E": "1.590.000"
     },
-    "answer": "A",
-    "solution": "Başabaş Tutar = Sabit Maliyet ÷ Katkı Payı Oranı = 50.000 ÷ 0,40 = **125.000 ₺** (= 5.000 adet × 25 ₺).",
+    "answer": "D",
+    "solution": "Toplam katkı payı 1.800.000 − 1.170.000 = 630.000 ₺, katkı payı oranı 630.000 ÷ 1.800.000 = %35'tir. Başabaş tutarı 420.000 ÷ 0,35 = **1.200.000 ₺**. Sabit maliyeti %65'lik değişken maliyet oranına bölmek 646.154 ₺ verir; başabaşta sabit maliyeti karşılayan kısım katkı payıdır. 210.000 ₺ ise dönem kârıdır.",
     "source": {
       "kind": "generated",
-      "styleRef": "SGS Maliyet Muhasebesi (hesaplama-başabaş tutar; sınav stiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - başabaş tutar"
+      "styleRef": "SGS Maliyet Muhasebesi (çok adımlı hesap; 2024-2026 sınav zorluğuna kalibre)",
+      "legislationRef": "Maliyet muhasebesi: başabaş satış tutarı"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1037,20 +1037,20 @@
     "id": "mmuh-mhk-gen-0048",
     "ders": "maliyet_muhasebesi",
     "konu": "maliyet_hacim_kar",
-    "stem": "Birim satış fiyatı 200 ₺, birim değişken maliyeti 120 ₺ (katkı payı oranı %40), toplam sabit maliyeti 400.000 ₺ olan bir işletmenin başabaş satış TUTARI kaç ₺'dir?",
+    "stem": "Bir işletme sırt çantasını 160 ₺'den satmaktadır. Birim değişken maliyet 100 ₺, dönemin toplam sabit maliyeti 540.000 ₺'dir. İşletme gelecek dönem satış fiyatını %25 artırmayı, bunun için 35.000 ₺ ek reklam gideri yapmayı planlamaktadır. Reklam gideri sabit maliyet niteliğindedir; birim değişken maliyet değişmeyecektir.\n\nBuna göre gelecek dönemin başabaş noktası satış tutarı kaç ₺'dir?",
     "options": {
-      "A": "400.000",
-      "B": "160.000",
-      "C": "5.000",
-      "D": "1.000.000",
-      "E": "2.000.000"
+      "A": "5.750",
+      "B": "1.080.000",
+      "C": "1.150.000",
+      "D": "1.440.000",
+      "E": "1.533.333"
     },
-    "answer": "D",
-    "solution": "Başabaş Tutar = 400.000 ÷ 0,40 = **1.000.000 ₺** (= 5.000 adet × 200 ₺).",
+    "answer": "C",
+    "solution": "Yeni fiyat 160 × 1,25 = 200 ₺, birim katkı payı 200 − 100 = 100 ₺, katkı payı oranı %50'dir. Yeni sabit maliyet 540.000 + 35.000 = 575.000 ₺. Başabaş tutarı 575.000 ÷ 0,50 = **1.150.000 ₺** (5.750 adet). Reklam giderini unutmak 1.080.000 ₺, eski katkı payı oranını (%37,5) kullanmak 1.533.333 ₺ verir.",
     "source": {
       "kind": "generated",
-      "styleRef": "SGS Maliyet Muhasebesi (çok adımlı-başabaş tutar; sınav stiline kalibre)",
-      "legislationRef": "Maliyet muhasebesi - başabaş tutar"
+      "styleRef": "SGS Maliyet Muhasebesi (çok adımlı hesap; 2024-2026 sınav zorluğuna kalibre)",
+      "legislationRef": "Maliyet muhasebesi: başabaş satış tutarı, fiyat ve sabit maliyet değişimi"
     },
     "validYear": 2026,
     "mockExamId": null
@@ -1068,7 +1068,7 @@
       "E": "2.400.000"
     },
     "answer": "A",
-    "solution": "Vergi öncesi kâr = 270.000 ÷ (1 − 0,25) = 270.000 ÷ 0,75 = 360.000 ₺. Gereken tutar = (Sabit + brüt kâr) ÷ katkı payı oranı = (480.000 + 360.000) ÷ 0,40 = **2.100.000 ₺**. (Vergiyi ihmal edip 270.000 kullanmak 1.875.000 verir.)",
+    "solution": "Vergi öncesi kâr = 270.000 ÷ (1 − 0,25) = 270.000 ÷ 0,75 = 360.000 ₺. Gereken tutar = (Sabit maliyet + vergi öncesi kâr) ÷ katkı payı oranı = (480.000 + 360.000) ÷ 0,40 = **2.100.000 ₺**. (Vergiyi ihmal edip 270.000 kullanmak 1.875.000 verir.)",
     "source": {
       "kind": "generated",
       "styleRef": "SGS Maliyet Muhasebesi (çok adımlı hesap; 2024-2026 sınav zorluğuna kalibre)",
@@ -1477,13 +1477,13 @@
     "id": "mmuh-mhk-gen-0068",
     "ders": "maliyet_muhasebesi",
     "konu": "maliyet_hacim_kar",
-    "stem": "Bir işletmenin dönem toplam katkı payı 500.000 ₺, faaliyet kârı ise 100.000 ₺'dir. Buna göre işletmenin faaliyet kaldıracı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+    "stem": "Bir işletmenin dönem toplam katkı payı 500.000 ₺, faaliyet kârı ise 100.000 ₺'dir. Satış miktarı değiştiğinde birim fiyat, birim değişken maliyet ve toplam sabit maliyet değişmemektedir.\n\nBuna göre işletmenin faaliyet kaldıracı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
     "options": {
-      "A": "Satışlar %10 artarsa faaliyet kârı %50 artarak 150.000 ₺'ye yükselir",
-      "B": "Satışlar %10 azalırsa faaliyet kârı da %10 azalarak 90.000 ₺'ye iner",
-      "C": "Faaliyet kaldıraç derecesi 5 olup toplam katkı payının faaliyet kârına bölünmesiyle bulunur",
-      "D": "İşletme başabaş noktasına yaklaştıkça faaliyet kaldıraç derecesi büyür",
-      "E": "Sabit maliyetlerin toplam maliyet içindeki payı arttıkça aynı satış düzeyinde kaldıraç derecesi yükselir"
+      "A": "Satış miktarı %10 artarsa faaliyet kârı %50 artarak 150.000 ₺'ye yükselir",
+      "B": "Satış miktarı %10 azalırsa faaliyet kârı da %10 azalarak 90.000 ₺'ye iner",
+      "C": "Faaliyet kaldıraç derecesi 5 olup kârın satışlardaki değişime duyarlılığını gösterir",
+      "D": "Satış miktarı azalıp başabaş noktasına yaklaştıkça faaliyet kaldıraç derecesi büyür",
+      "E": "Aynı satış ve toplam maliyette, sabit maliyetin payı daha yüksek olan işletmenin kaldıracı da yüksektir"
     },
     "answer": "B",
     "solution": "Kaldıraç derecesi = 500.000 ÷ 100.000 = 5. Satışlardaki %10 azalma kârı %10 değil, 5 katı yani **%50** azaltır; kâr 100.000 ₺'den 50.000 ₺'ye iner. Kaldıraç iki yönde de çarpan olarak işler.",

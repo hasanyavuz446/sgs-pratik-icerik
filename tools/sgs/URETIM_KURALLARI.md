@@ -563,6 +563,12 @@ negatif sonuç korunur. 51 pakette 418 şık değişti; havuz [203, 291, 292, 26
 (iki builder), hukuk ve Atatürk (yıl/süre şıklarında aynalanan değer başka olaya denk
 gelebilir; n küçük).
 
+**Sayısal şıklar küçükten büyüğe sıralanır** (2026-12-26 ölçümü). Beş şıkkı da sayı olan
+sorularda A en küçük, E en büyük değerdir; doğru cevabın harfini değerinin sırası belirler.
+Harf dağılımı bu yüzden çeldirici değerleriyle dengelenir (yukarıdaki sıra dağılımı kuralı);
+harf dengesi için sıra bozulmaz. İlk uygulama maliyet muhasebesinin altı paketidir; öteki
+paketler elden geçtikçe uyarlanır.
+
 ⚠️ **Çare doğru şıkkı kısaltmak değil, çeldiriciye gerçek içerik eklemektir** —
 yanlış iddianın kendi sonucunu yazdır ("…kaydedilir **ve varlık 455.000 ₺'ye
 indirilir**"). Mekanik kısaltma boyu düzeltir, bilgiyi götürür.
