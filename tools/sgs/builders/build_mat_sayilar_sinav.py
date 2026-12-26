@@ -240,7 +240,7 @@ q("Bir hastanede A, B, C, D, E ve F adlı altı doktor bu sırayla birer gün n�
   "D — Salı", ["D — Pazartesi", "C — Salı", "E — Çarşamba", "D — Çarşamba"],
   "Birinci günden 100. güne 99 gün ilerlenir. 99 = 6 · 16 + 3 olduğundan sıra A'dan 3 adım sonra D'ye gelir. 99 = 7 · 14 + 1 olduğundan gün pazartesiden 1 adım sonra salıdır.",
   verify=((99 % 6) * 10 + 99 % 7, 31))
-q("Bir bahçıvan 72 fidanı, her sırada eşit sayıda fidan bulunacak ve hiç fidan artmayacak biçimde sıralara dikecektir. Hem sıra sayısı hem de bir sıradaki fidan sayısı 1'den büyük olmalıdır. Buna göre bahçıvan kaç farklı düzen oluşturabilir?",
+q("Bir bahçıvan 72 fidanı, her sırada eşit sayıda fidan bulunacak ve hiç fidan artmayacak biçimde sıralara dikecektir. Hem sıra sayısı hem de bir sıradaki fidan sayısı 1'den büyük olmalıdır. 8 sırada 9'ar fidan ile 9 sırada 8'er fidan farklı düzenler sayıldığına göre bahçıvan kaç farklı düzen oluşturabilir?",
   "10", ["12", "6", "11", "8"],
   "Sıra sayısı 72'nin bir böleni olmalıdır; 72 = 2³ · 3² olduğundan 4 · 3 = 12 pozitif böleni vardır. Sıra sayısı 1 ve 72 olamaz (bir sırada 1 fidan da olamaz), 12 − 2 = 10 düzen kalır.",
   verify=(len(sp.divisors(72)) - 2, 10))

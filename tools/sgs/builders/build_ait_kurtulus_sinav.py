@@ -271,7 +271,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0019': patch(
-        "Kurtuluş Savaşı'nın askerî bölümünü sona erdiren ve İstanbul, Boğazlar ile Doğu Trakya'nın savaşılmadan geri alınmasını sağlayan ateşkes aşağıdakilerden hangisidir?",
+        "Kurtuluş Savaşı'nın askerî bölümünü sona erdiren ve Doğu Trakya'nın savaşılmadan geri alınmasını sağlayan ateşkes aşağıdakilerden hangisidir?",
         {
             'A': 'Mudanya Ateşkes Antlaşması',
             'B': 'Gümrü Antlaşması',
@@ -280,7 +280,8 @@ _PATCHES = {
             'E': 'Moskova Antlaşması',
         },
         'A',
-        "11 Ekim 1922'de imzalanan Mudanya Ateşkesi ile savaş fiilen bitmiş; İstanbul, Boğazlar ve Doğu Trakya savaşılmadan TBMM'ye bırakılmıştır.",
+        "11 Ekim 1922'de imzalanan Mudanya Ateşkesi ile Kurtuluş Savaşı'nın askerî bölümü sona ermiş, Doğu Trakya savaşılmadan TBMM yönetimine bırakılmıştır. İstanbul ve Boğazlar ise bu ateşkesle boşaltılmamış; İtilaf askerlerinin barış yapılıncaya kadar bulundukları yerlerde kalması kabul edilmiştir.",
+        "Atatürk Ansiklopedisi (ATAM): Mudanya Mütarekesi",
     ),
     # düzey 2
     '0020': patch(
@@ -302,15 +303,16 @@ _PATCHES = {
             'A': "Havza'da halkı mitinglerle işgallere karşı tepki göstermeye çağırdı.",
             'B': "Samsun'dan doğrudan Ankara'ya geçerek aynı ay içinde TBMM'yi açtı.",
             'C': "Amasya'da yayımlanan genelgeyle Sivas'ta bir kongre toplanacağını duyurdu.",
-            'D': "Erzurum Kongresi'ne katılabilmek için askerlik görevinden istifa etti.",
-            'E': "Sivas Kongresi'nde Temsil Heyeti'nin başkanlığına seçildi.",
+            'D': "Erzurum'da bulunduğu sırada askerlik görevinden istifa etti.",
+            'E': "Sivas Kongresi'nin açılışında kongre başkanlığına seçildi.",
         },
         'B',
-        "Mustafa Kemal Samsun'dan sonra Havza ve Amasya'ya geçmiş, Erzurum ve Sivas kongrelerine katılmış, Ankara'ya ancak Aralık 1919'da gelmiştir. TBMM 23 Nisan 1920'de açılmıştır.",
+        "Mustafa Kemal Samsun'dan sonra Havza ve Amasya'ya geçmiş, Erzurum ve Sivas kongrelerine katılmış, Ankara'ya ancak 27 Aralık 1919'da gelmiştir. TBMM 23 Nisan 1920'de açılmıştır. Askerlikten istifası 8/9 Temmuz 1919 gecesi Erzurum'dadır; Temsil Heyeti Erzurum Kongresi'nde kurulmuş, Sivas Kongresi'nde genişletilmiştir.",
+        "Atatürk Ansiklopedisi (ATAM): Havza Genelgesi; Amasya Tamimi; Erzurum Kongresi; Heyet-i Temsiliye; Sivas Kongresi",
     ),
     # düzey 2
     '0022': patch(
-        "31 Mart Vakası'nı bastırmak için Selanik'ten İstanbul'a gelen Hareket Ordusu'nun kurmay başkanı aşağıdakilerden hangisidir?",
+        "31 Mart Vakası'nı bastırmak üzere Hüseyin Hüsnü Paşa komutasında Selanik'ten yola çıkan Hareket Ordusu'nun kurmay başkanı aşağıdakilerden hangisidir?",
         {
             'A': 'Enver Bey',
             'B': 'Kâzım Karabekir',
@@ -319,7 +321,8 @@ _PATCHES = {
             'E': 'Cemal Paşa',
         },
         'C',
-        "Mahmut Şevket Paşa komutasındaki Hareket Ordusu'nun kurmay başkanı Mustafa Kemal'dir.",
+        "Hareket Ordusu Selanik'ten Hüseyin Hüsnü Paşa komutasında yola çıkmış, bu aşamada kurmay başkanlığını Mustafa Kemal yapmıştır. Ordunun komutasını sonradan Mahmut Şevket Paşa üstlenince kurmay başkanlığına Enver Bey getirilmiştir.",
+        "Atatürk Ansiklopedisi (ATAM): 31 Mart Vakası; Belleten: Hareket Ordusu",
     ),
     # düzey 2
     '0023': patch(
@@ -375,7 +378,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0027': patch(
-        "Sivas Kongresi'nde kesin olarak reddedilen, bir devletin koruyuculuğunu kabul etme anlamına gelen görüş aşağıdakilerden hangisidir?",
+        "Sivas Kongresi'nde uzun süre tartışılan ancak kabul edilmeyen, büyük bir devletin koruyuculuğu altına girmeyi savunan görüş aşağıdakilerden hangisidir?",
         {
             'A': 'Millî egemenlik',
             'B': 'Tam bağımsızlık',
@@ -384,7 +387,8 @@ _PATCHES = {
             'E': 'Manda ve himaye',
         },
         'E',
-        "Sivas Kongresi'nde bir devletin (özellikle ABD'nin) koruyuculuğunu kabul etme anlamındaki manda ve himaye fikri tartışılmış ve kesin olarak reddedilmiştir. Tam bağımsızlık ilkesi benimsenmiştir.",
+        "Manda ve himaye, büyük bir devletin koruyuculuğu altına girmeyi savunan görüştür. Sivas Kongresi'nde Amerikan mandasını isteyen bir önerge verilmiş, görüş uzun süre tartışılmış ancak benimsenmemiştir.",
+        "Atatürk Ansiklopedisi (ATAM): Mandacılık; Sivas Kongresi",
     ),
     # düzey 2
     '0028': patch(
@@ -440,7 +444,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0032': patch(
-        "Ermenistan ve Gürcistan ile imzalanan antlaşmalarla kesinleşen; bugünkü Türkiye'nin doğu sınırını belirleyen antlaşma aşağıdakilerden hangisidir?",
+        "TBMM Hükûmeti'nin Ermenistan, Azerbaycan ve Gürcistan ile imzaladığı ve Türkiye'nin Kafkas sınırını kesinleştiren antlaşma aşağıdakilerden hangisidir?",
         {
             'A': 'Lozan Antlaşması',
             'B': 'Sevr Antlaşması',
@@ -449,7 +453,8 @@ _PATCHES = {
             'E': 'Kars Antlaşması',
         },
         'E',
-        "13 Ekim 1921'de imzalanan Kars Antlaşması ile Doğu sınırı kesin biçimde belirlenmiştir. Bu antlaşma bugünkü Türkiye-Ermenistan/Gürcistan sınırının temelini oluşturur.",
+        "13 Ekim 1921'de Ermenistan, Azerbaycan ve Gürcistan ile imzalanan Kars Antlaşması, Moskova Antlaşması'nda belirlenen Kafkas sınırını kesinleştirmiştir. Bu sınır bugünkü sınırın temelidir.",
+        "Atatürk Ansiklopedisi (ATAM): Kars Antlaşması",
     ),
     # düzey 2
     '0033': patch(
@@ -475,7 +480,8 @@ _PATCHES = {
             'E': 'Temsil Heyeti',
         },
         'E',
-        "Sivas Kongresi'nde oluşturulan Temsil Heyeti, ulusal iradeyi temsil etmiş ve TBMM açılana kadar bir tür yürütme görevi görmüştür. Başkanı Mustafa Kemal'dir.",
+        "Temsil Heyeti Erzurum Kongresi'nde kurulmuş, Sivas Kongresi'nde bütün yurdu temsil edecek biçimde genişletilmiştir. TBMM açılana kadar millî mücadeleyi yürüten kurulun başkanı Mustafa Kemal'dir.",
+        "Atatürk Ansiklopedisi (ATAM): Heyet-i Temsiliye",
     ),
     # düzey 2
     '0035': patch(
@@ -501,7 +507,8 @@ _PATCHES = {
             'E': 'Balkan Savaşları sürecinde Arnavutluk bağımsızlığını kazandı.',
         },
         'C',
-        "Osmanlı Devleti II. Balkan Savaşı'nda yalnızca Edirne ve Kırklareli'yi geri alabilmiştir; Selanik Yunanistan'da kalmıştır. Diğer ifadeler doğrudur.",
+        "Selanik, I. Balkan Savaşı'nda Yunanistan'ın eline geçmiş ve geri alınamamıştır. Osmanlı Devleti II. Balkan Savaşı'nda Edirne ve Kırklareli'yi geri almıştır. Diğer ifadeler doğrudur.",
+        "Atatürk İlkeleri ve İnkılap Tarihi: Balkan Savaşları",
     ),
     # düzey 3
     '0037': patch(
@@ -544,20 +551,21 @@ _PATCHES = {
     ),
     # düzey 2
     '0040': patch(
-        "Erzurum Kongresi'nin toplanmasında öncülük eden ve Doğu illerini temsil eden cemiyet aşağıdakilerden hangisidir?",
+        "Trabzon'daki cemiyetle birlikte Erzurum Kongresi'nin toplanmasına öncülük eden ve Doğu illerinin haklarını savunan cemiyet aşağıdakilerden hangisidir?",
         {
             'A': 'Trakya-Paşaeli Cemiyeti',
             'B': 'Mavri Mira Cemiyeti',
             'C': 'İzmir Müdafaa-i Hukuk Cemiyeti',
-            'D': 'Doğu Anadolu Müdafaa-i Hukuk Cemiyeti',
+            'D': 'Vilâyât-ı Şarkiye Müdafaa-i Hukuk Cemiyeti',
             'E': 'Kilikyalılar Cemiyeti',
         },
         'D',
-        "Erzurum Kongresi, Doğu Anadolu Müdafaa-i Hukuk Cemiyeti'nin öncülüğünde toplanmıştır. Amaç, Doğu illerinin Ermenilere verilmesini önlemekti.",
+        "Erzurum Kongresi'ni Vilâyât-ı Şarkiye (Doğu İlleri) Müdafaa-i Hukuk Cemiyeti'nin Erzurum şubesi ile Trabzon Muhafaza-i Hukuk Cemiyeti hazırlamıştır. Amaçlardan biri, Doğu illerinin Ermenilere verilmesini önlemekti. Doğudaki cemiyetler kongrede Şarkî (Doğu) Anadolu Müdafaa-i Hukuk Cemiyeti adıyla birleştirilmiştir.",
+        "Atatürk Ansiklopedisi (ATAM): Vilâyât-ı Şarkiyye Müdâfaa-i Hukûk-ı Milliye Cemiyeti; Erzurum Kongresi",
     ),
     # düzey 2
     '0041': patch(
-        "Yunan ordusunun İzmir'e çıkmasına tepki olarak kurulan ve işgale karşı direnişi örgütleyen cemiyetlerden biri aşağıdakilerden hangisidir?",
+        "İzmir'in Yunanistan'a verilmesini önlemek için kurulan ve işgale karşı halkı direnişe çağıran cemiyet aşağıdakilerden hangisidir?",
         {
             'A': 'Taşnak Cemiyeti',
             'B': 'Etnik-i Eterya Cemiyeti',
@@ -566,7 +574,8 @@ _PATCHES = {
             'E': 'Mavri Mira Cemiyeti',
         },
         'D',
-        "Redd-i İlhak Cemiyeti, İzmir'in Yunanlılarca işgaline karşı kurulan yararlı bir cemiyettir. Diğer seçeneklerdeki cemiyetler azınlıkların kurduğu zararlı cemiyetlerdir.",
+        "Redd-i İlhak Cemiyeti, İzmir'in Yunanistan'a katılmasını önlemek için kurulmuş ve işgalden önceki gece halkı mitinge çağırmış millî bir cemiyettir. Diğer seçeneklerdekiler Rum ya da Ermeni örgütleridir.",
+        "Atatürk Ansiklopedisi (ATAM): İzmir Redd-i İlhak Heyet-i Milliyesi",
     ),
     # düzey 2
     '0042': patch(
@@ -596,7 +605,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0044': patch(
-        "TBMM'nin açılmasından sonra çıkan iç ayaklanmaları yargılamak ve düzeni sağlamak için kurulan mahkemeler aşağıdakilerden hangisidir?",
+        "TBMM'nin asker kaçaklarını yargılamak için Eylül 1920'de kurduğu, zamanla ayaklanma, casusluk ve bozgunculuk davalarına da bakan mahkemeler aşağıdakilerden hangisidir?",
         {
             'A': 'İstiklal Mahkemeleri',
             'B': 'Şûra-yı Devlet',
@@ -605,7 +614,8 @@ _PATCHES = {
             'E': 'Nizamiye Mahkemeleri',
         },
         'A',
-        "TBMM, iç isyanları bastırmak ve asker kaçaklarını yargılamak için İstiklal Mahkemeleri'ni kurmuştur. Bu mahkemeler, Millî Mücadele döneminde düzenin sağlanmasında etkili olmuştur.",
+        "İstiklal Mahkemeleri, 11 Eylül 1920 tarihli Firariler Hakkında Kanun'la asker kaçaklarını yargılamak üzere kurulmuştur. Görevleri kısa sürede genişlemiş; ayaklanma, casusluk ve bozgunculuk gibi suçlara da bakmışlardır.",
+        "Atatürk Ansiklopedisi (ATAM): İstiklal Mahkemeleri",
     ),
     # düzey 2
     '0045': patch(
@@ -644,7 +654,8 @@ _PATCHES = {
             'E': 'Bursa',
         },
         'B',
-        "Büyük Taarruz'un ardından 9 Eylül 1922'de İzmir'e girilmesiyle Batı Anadolu'nun işgali sona ermiştir. İzmir'in kurtuluşu, savaşın simgelerinden biridir.",
+        "Büyük Taarruz'un ardından Türk ordusu 9 Eylül 1922'de İzmir'e girmiş, 11 Eylül'de Bursa kurtarılmıştır. Takip harekâtı 18 Eylül'e kadar sürmüş ve Batı Anadolu'daki Yunan işgali bu tarihte sona ermiştir.",
+        "Atatürk Ansiklopedisi (ATAM): Büyük Taarruz",
     ),
     # düzey 2
     '0048': patch(
@@ -700,7 +711,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0052': patch(
-        "Lozan Antlaşması'nda çözümlenerek nüfus esasına göre gerçekleştirilen ve Türkiye ile Yunanistan arasında yapılan uygulama aşağıdakilerden hangisidir?",
+        "Lozan Konferansı sırasında Türkiye ile Yunanistan arasında imzalanan sözleşmeyle kararlaştırılan ve din esasına göre yapılan uygulama aşağıdakilerden hangisidir?",
         {
             'A': 'Doğu sınırının belirlenmesi',
             'B': 'Nüfus (ahali) mübadelesi',
@@ -709,7 +720,8 @@ _PATCHES = {
             'E': 'Kapitülasyonların sürdürülmesi',
         },
         'B',
-        "Lozan'da Türkiye ile Yunanistan arasında bir nüfus (ahali) mübadelesi kararlaştırılmıştır. Belirli istisnalar dışında Türkiye'deki Rumlarla Yunanistan'daki Türkler karşılıklı yer değiştirmiştir.",
+        "30 Ocak 1923'te Lozan'da imzalanan sözleşmeyle Türkiye'deki Rum Ortodoks Türk uyrukları ile Yunanistan'daki Müslüman Yunan uyruklarının zorunlu mübadelesi kararlaştırılmıştır. İstanbul Rumları ile Batı Trakya Müslümanları kapsam dışında bırakılmıştır.",
+        "Yunan ve Türk Halklarının Mübadelesine İlişkin Sözleşme (30 Ocak 1923) m.1-2",
     ),
     # düzey 2
     '0053': patch(

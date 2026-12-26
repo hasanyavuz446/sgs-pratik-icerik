@@ -205,7 +205,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0013': patch(
-        'Kârını maksimize eden bir monopole ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Talep eğrisinin elastik (|e| > 1) kesiminde üretim yapar.\n\nII. Fiyatı marjinal maliyetin üzerinde belirler.\n\nIII. Arz eğrisi marjinal maliyet eğrisinin ortalama değişken maliyetin üzerindeki kısmıdır.',
+        'Marjinal maliyeti pozitif olan ve bütün birimleri aynı fiyattan satan bir monopol, kârını maksimize etmektedir. Bu monopole ilişkin aşağıdaki ifadelerden hangileri doğrudur?\n\nI. Talep eğrisinin elastik (|e| > 1) kesiminde üretim yapar.\n\nII. Fiyatı marjinal maliyetin üzerinde belirler.\n\nIII. Arz eğrisi marjinal maliyet eğrisinin ortalama değişken maliyetin üzerindeki kısmıdır.',
         {
             'A': 'I ve II',
             'B': 'I, II ve III',
@@ -214,7 +214,7 @@ _PATCHES = {
             'E': 'II ve III',
         },
         'A',
-        "Monopol MR = MC'de üretir; MC pozitif olduğundan MR de pozitiftir, bu da talebin **elastik** kesimine karşılık gelir (I). Fiyat, talep eğrisinden MR'nin üzerinde belirlenir: P > MC (II). Monopolün fiyat ile miktar arasında tek bir ilişkisi olmadığı için **arz eğrisi yoktur**; tanımlanan arz eğrisi tam rekabetçi firmaya aittir (III yanlış).",
+        "Monopol MR = MC'de üretir; marjinal maliyet pozitif olduğundan MR de pozitiftir, bu da talebin **elastik** kesimine karşılık gelir (I). Fiyat, talep eğrisinden MR'nin üzerinde belirlenir: P > MC (II). Monopolün fiyat ile miktar arasında tek bir ilişkisi olmadığı için **arz eğrisi yoktur**; tanımlanan arz eğrisi tam rekabetçi firmaya aittir (III yanlış).",
         'Mikroekonomi: monopol',
     ),
     # düzey 2
@@ -261,7 +261,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0017': patch(
-        "Bir öğrenci, saatine 150 ₺ kazandığı yarı zamanlı işini bırakarak 4 saatlik ücretsiz bir seminere katılmış ve seminer için 100 ₺ ulaşım gideri yapmıştır. Seminere katılmanın fırsat maliyeti kaç ₺'dir?",
+        "Bir öğrenci, saatine 150 ₺ kazandığı işinde 4 saat çalışmak yerine aynı saatlerdeki ücretsiz bir seminere katılmış ve yalnız seminer için 100 ₺ ulaşım gideri yapmıştır. Açık ve örtük maliyetler birlikte dikkate alındığında, seminere katılmanın toplam fırsat maliyeti kaç ₺'dir?",
         {
             'A': '600',
             'B': '250',
@@ -270,7 +270,7 @@ _PATCHES = {
             'E': '150',
         },
         'C',
-        'Fırsat maliyeti, vazgeçilen en iyi alternatifin değeri ile yapılan açık harcamaların toplamıdır: vazgeçilen kazanç 4 × 150 = 600 ₺ + ulaşım gideri 100 ₺ = **700 ₺**. 600 ₺ yalnız örtük maliyeti, 100 ₺ yalnız açık maliyeti gösterir.',
+        'Toplam fırsat maliyeti, örtük maliyet (vazgeçilen en iyi alternatifin değeri) ile açık maliyetin (yapılan harcama) toplamıdır: vazgeçilen kazanç 4 × 150 = 600 ₺ + ulaşım gideri 100 ₺ = **700 ₺**. 600 ₺ yalnız örtük maliyeti, 100 ₺ yalnız açık maliyeti gösterir.',
         'Mikroekonomi: fırsat maliyeti',
     ),
     # düzey 1
@@ -303,7 +303,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0020': patch(
-        "Tam rekabet piyasasında faaliyet gösteren bir firmanın ürettiği 100 birimde ortalama toplam maliyet 25 ₺, ortalama değişken maliyet 18 ₺'dir. Piyasa fiyatı 20 ₺ ise firmanın kısa dönemdeki kararı ve sonucu aşağıdakilerden hangisidir?",
+        "Tam rekabet piyasasında faaliyet gösteren bir firmada, fiyatın marjinal maliyete eşit olduğu 100 birimlik üretim düzeyinde ortalama toplam maliyet 25 ₺, ortalama değişken maliyet 18 ₺'dir. Piyasa fiyatı 20 ₺ ise firmanın kısa dönemdeki kararı ve sonucu aşağıdakilerden hangisidir?",
         {
             'A': 'Üretime devam eder; 500 ₺ zarar eder',
             'B': 'Üretime devam eder; 200 ₺ kâr eder',
@@ -569,7 +569,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0039': patch(
-        'Bir tüketicinin X malından elde ettiği toplam fayda TU = 30X − X² biçimindedir. Tüketici 10. birimi tüketirken marjinal fayda ve toplam faydanın seyri aşağıdakilerden hangisidir?',
+        'Bir tüketicinin X malından elde ettiği toplam fayda TU = 30X − X² biçimindedir. Marjinal fayda, toplam fayda fonksiyonunun türevi olarak alındığında, X = 10 düzeyinde marjinal fayda ve toplam faydanın seyri aşağıdakilerden hangisidir?',
         {
             'A': "Marjinal fayda 200'dür; toplam fayda artmaya devam eder",
             'B': "Marjinal fayda 10'dur; toplam fayda artmaya devam eder",
@@ -578,7 +578,7 @@ _PATCHES = {
             'E': "Marjinal fayda −10'dur; toplam fayda azalmaktadır",
         },
         'B',
-        "Marjinal fayda MU = dTU/dX = 30 − 2X; X = 10 için MU = **10**. Marjinal fayda pozitif olduğu sürece toplam fayda **artmaya devam eder**; artış X = 15'te (MU = 0, doyum noktası) durur. 200, 10. birimdeki toplam faydadır (300 − 100).",
+        "Marjinal fayda MU = dTU/dX = 30 − 2X; X = 10 için MU = **10**. Marjinal fayda pozitif olduğu sürece toplam fayda **artmaya devam eder**; artış X = 15'te (MU = 0, doyum noktası) durur. 200, X = 10 düzeyindeki toplam faydadır (300 − 100).",
         'Mikroekonomi: marjinal fayda',
     ),
     # düzey 2
@@ -599,7 +599,7 @@ _PATCHES = {
     '0041': patch(
         'Tüketicilerin geliri %10 arttığında bir malın talep edilen miktarı %15 artmıştır. Bu mal aşağıdakilerden hangisidir?',
         {
-            'A': 'Zorunlu (normal) mal',
+            'A': 'Zorunlu mal',
             'B': 'Lüks mal',
             'C': 'Tamamlayıcı mal',
             'D': 'Giffen malı',
