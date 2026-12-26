@@ -41,11 +41,11 @@ STYLE_REF = "SGS Meslek Hukuku (gercek sinav yapisina kalibre: olay + kural uygu
 ONEK = "staj-gen-"
 
 
-def patch(stem, options, answer, solution):
+def patch(stem, options, answer, solution, ref="3568 sayili SMMM ve YMM Kanunu"):
     return {
         "stem": stem, "options": options, "answer": answer, "solution": solution,
         "source": {"kind": "generated", "styleRef": STYLE_REF,
-                   "legislationRef": "3568 sayili SMMM ve YMM Kanunu"},
+                   "legislationRef": ref},
         "validYear": 2026, "mockExamId": None,
     }
 
@@ -53,16 +53,17 @@ def patch(stem, options, answer, solution):
 _PATCHES = {
     # düzey 3
     '0001': patch(
-        'Üç aday SMMM olmak için başvurmuştur: (A) medeni hakları kullanma ehliyetine sahip, hiçbir mahkûmiyeti bulunmayan lisans mezunu; (B) geçmişte kasten işlediği bir suçtan hüküm giymiş ancak cezası affa uğramış lisans mezunu; (C) disiplin soruşturması sonucu memuriyetten çıkarılmış lisans mezunu. Buna göre genel şartlar bakımından aşağıdakilerden hangisi doğrudur?',
+        'Mesleğe giriş için gereken öteki genel şartları taşıyan üç adaydan (I) hırsızlık suçundan mahkûm olmuş ve affa uğramış, (II) taksirle işlediği bir suçtan altı ay hapis cezası almış, (III) kasten işlediği bir suçtan iki yıl hapis cezası almış ve Türk Ceza Kanunu’nun 53’üncü maddesindeki süreler geçmiştir. 3568 sayılı Kanun’a göre bu adaylardan hangileri, mahkûm olmamaya ilişkin genel şartı taşır?',
         {
-            'A': 'Yalnızca A ve B genel şartları taşımaz',
-            'B': 'A ve C genel şartları taşır',
-            'C': 'Üç aday da genel şartları taşır',
-            'D': 'A ve B genel şartları taşır',
-            'E': 'Yalnızca A genel şartları taşır',
+            'A': 'Yalnız I',
+            'B': 'I ve II',
+            'C': 'II ve III',
+            'D': 'I, II ve III',
+            'E': 'Yalnız II',
         },
         'E',
-        "3568 md. 4: genel şartlar T.C. vatandaşlığı, medeni hakları kullanma ehliyeti, kamu haklarından mahrum bulunmamak, AFFA UĞRAMIŞ OLSA BİLE sayılan suçlardan hüküm giymemiş olmak ve ceza ya da disiplin soruşturması sonucu MEMURİYETTEN ÇIKARILMAMIŞ olmaktır. Af B'nin engelini kaldırmaz; C ise memuriyetten çıkarılma nedeniyle şartı taşımaz.",
+        '3568 md. 4/d: Hırsızlık gibi maddede sayılan suçlardan mahkûm olanlar AFFA UĞRAMIŞ OLSA BİLE şartı taşımaz (I). Kasten işlenen bir suçtan bir yıl veya daha fazla hapis cezasına mahkûm olanlar da Türk Ceza Kanunu md. 53’teki süreler geçmiş olsa bile şartı taşımaz (III). Taksirle işlenen suçtan alınan altı aylık hapis cezası bu bendin kapsamında değildir (II).',
+        ref='3568 sayılı Kanun md. 4',
     ),
     # düzey 3
     '0002': patch(
@@ -157,16 +158,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0009': patch(
-        'Bir aday, stajına ara vermiş ve bir süre sonra kaldığı yerden devam etmek istemektedir. Buna göre staj süresinin hesabı bakımından aşağıdakilerden hangisi yanlıştır?',
+        'Serbest Muhasebeci Mali Müşavirlik Staj Yönetmeliği’ne göre staj süresi ve staja ara verilmesiyle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Staj süresi fiilen geçen süreler üzerinden hesaplanır',
-            'B': 'Staja ara veren aday stajını baştan yapar',
-            'C': 'Ara verilen dönemler süreye eklenmez',
-            'D': 'Süre adayın beyanına göre belirlenmez',
-            'E': 'Süre meslek mensubunun takdirine bırakılmamıştır',
+            'A': 'Serbest muhasebeci mali müşavir adayları için staj süresi üç yıldır',
+            'B': 'İşten çıkma veya çıkarılma nedeniyle staja toplamda en fazla iki yıl ara verilebilir',
+            'C': 'Yönetmelikte belirtilen süreyi aşacak şekilde stajına ara veren adayın stajı iptal edilir',
+            'D': 'Mücbir sebebin ortadan kalkmasından itibaren 15 gün içinde durum belgeleriyle yazılı olarak bildirilir',
+            'E': 'Yurt dışında eğitim veya çalışma öncesinde TESMER’e yazılı olarak başvurulup izin alınır',
         },
         'B',
-        'Staj yönetmeliği: staj süresi fiilen çalışılan süreler üzerinden hesaplanır; ara verilen dönemler süreye dâhil edilmez. Ara verme stajı baştan yapmayı gerektirmez; aday kaldığı yerden devam eder. Süre ne adayın beyanına ne de meslek mensubunun takdirine bırakılmıştır.',
+        'Staj Yönetmeliği md. 8: Stajın yapıldığı işyerinin kapanması, askerlik sonrası staja başlama, nakil, işten çıkma ya da çıkarılma gibi nedenlerle staja toplamda en fazla BİR YIL ara verilebilir. Bu süreyi aşanların stajı iptal edilir (md. 24/b). Üç yıllık staj süresi, mücbir sebebin 15 gün içinde bildirilmesi ve yurt dışı için TESMER’den izin alınması da md. 8’de düzenlenmiştir.',
+        ref='SMMM Staj Yönetmeliği md. 8, 24',
     ),
     # düzey 2
     '0010': patch(
@@ -209,16 +211,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0013': patch(
-        'Meslek sınavında başarısız olan bir aday, yeniden sınava girmek istemektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Staj dosyasını 24 Şubat 2025’ten sonra açtırmış bir aday, serbest muhasebeci mali müşavirlik sınavında başarılı olamamıştır. Yeminli Mali Müşavirlik ve Serbest Muhasebeci Mali Müşavirlik Sınav Yönetmeliği’ne göre bu adayın yeniden sınava girmesiyle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Başarısızlık sınav hakkını ortadan kaldırmaz',
-            'B': 'Aday sınırsız sayıda ve süresiz olarak sınava girebilir',
-            'C': 'Yeniden sınava girmek için stajın tekrarı gerekmez',
-            'D': 'Hakkın kullanılması oda yönetim kurulunun iznine bağlı değildir',
-            'E': 'Yeniden sınav hakkı mevzuattaki esaslara göre kullanılır',
+            'A': 'İlk sınav tarihinden itibaren iki yıl içinde açılacak tüm sınavlara girebilir',
+            'B': 'Haklı bir mazereti varsa iki yıllık sınav süresi altı ay uzatılır',
+            'C': 'İki yıllık sürede başarılı olamazsa altı ay süreyle meslek sınavlarına alınmaz',
+            'D': 'Altı aylık süreyi doldurduktan sonra dilerse yeniden sınavlara katılabilir',
+            'E': 'Altı aylık süreden sonra yeniden katıldığında tüm konulardan sınava girer',
         },
         'B',
-        'Sınav yönetmeliği: başarısız olan adaya belirlenen sayı ve süre sınırları içinde yeniden sınav hakkı tanınır. Hak ne tümüyle sona erer ne de sınırsızdır; stajın tekrarı ya da oda izni gerekmez.',
+        'Sınav Yönetmeliği md. 21: Başarılı olamayanlar, ilk sınav tarihinden itibaren iki yıl içinde yılda üç kez açılacak tüm sınavlara girebilir; bu süre HİÇBİR NEDENLE uzatılamaz. Süresinde başarılı olamayanlar altı ay sınavlara alınmaz. Altı ayı dolduranlardan dileyenler, tüm konuları kapsamak üzere yeniden sınavlara katılabilir. 24.02.2025’ten önce staj dosyası açtırmış ve staja giriş sınavını kazanmış adaylara ise eski üç yıllık süre uygulanır (geçici md. 2).',
+        ref='YMM ve SMMM Sınav Yönetmeliği md. 21, geçici md. 2',
     ),
     # düzey 2
     '0014': patch(
@@ -703,16 +706,17 @@ _PATCHES = {
     ),
     # düzey 1
     '0051': patch(
-        'Bir aday, tanıdığı herhangi bir meslek mensubunun yanında staj yapabileceğini düşünmektedir. Buna göre staj yapılacak meslek mensubunun niteliği bakımından aşağıdakilerden hangisi doğrudur?',
+        '3568 sayılı Kanun’a göre serbest muhasebeci mali müşavirlik stajının yapılacağı yerle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Yanında staj yapılacak kişinin bağımsız çalışan bir SMMM ya da YMM olması gerekir',
-            'B': 'Staj yeri adayın serbest seçimine bırakılmıştır',
-            'C': 'Herhangi bir meslek mensubu yanında staj yapılabilir',
-            'D': 'Staj yalnızca yeminli mali müşavir yanında yapılabilir; SMMM yanında yapılamaz',
-            'E': 'Bir işyerine hizmet akdiyle bağlı çalışan SMMM yanında da staj yapılabilir',
+            'A': 'Özel kuruluşun muhasebe biriminde meslek mensubunun gözetiminde geçen sürenin stajdan sayılması için oda nezdinde staj dosyası açtırılması aranmaz',
+            'B': 'Staj, bağımsız çalışan bir serbest muhasebeci mali müşavirin yanında yapılabilir',
+            'C': 'Staj, bağımsız çalışan bir yeminli mali müşavirin şirketinde yapılabilir',
+            'D': 'Kamu kuruluşunun muhasebe biriminde görev yapan meslek mensubunun gözetim ve denetiminde geçen süre, koşulları yerine getirilirse stajdan sayılır',
+            'E': 'Muhasebe biriminde gözetim ve denetim altında staj yapan adayların sayısı, orada görev yapan meslek mensuplarının sayısını geçemez',
         },
         'A',
-        '3568 md. 6: staj, BAĞIMSIZ ÇALIŞAN serbest muhasebeci mali müşavir veya yeminli mali müşavir yanında ya da şirketlerinde yapılır. Bir işyerine bağlı çalışan meslek mensubu yanında staj yapılamaz; staj yeri adayın serbest seçimine de bırakılmamıştır. SMMM yanında staj mümkündür.',
+        '3568 md. 6: Staj, bağımsız çalışan SMMM veya YMM yanında ya da şirketlerinde yapılır. Maddenin (ı) bendine göre kamu kuruluşlarının veya bilanço esasında defter tutan özel kuruluşların muhasebe birimlerinde görev yapan SMMM veya YMM’nin gözetim ve denetiminde, bunların sayısını geçmemek üzere geçen süreler de stajdan sayılır. Bunun için adayın staja giriş sınavını kazanmış ve oda nezdinde staj dosyası AÇTIRMIŞ olması gerekir.',
+        ref='3568 sayılı Kanun md. 6',
     ),
     # düzey 2
     '0052': patch(

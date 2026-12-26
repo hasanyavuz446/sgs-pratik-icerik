@@ -44,11 +44,11 @@ STYLE_REF = "SGS Meslek Hukuku (gercek sinav yapisina kalibre: olay + kural uygu
 ONEK = "sorum-gen-"
 
 
-def patch(stem, options, answer, solution):
+def patch(stem, options, answer, solution, ref="3568 sayili Kanun / VUK mukerrer md. 227"):
     return {
         "stem": stem, "options": options, "answer": answer, "solution": solution,
         "source": {"kind": "generated", "styleRef": STYLE_REF,
-                   "legislationRef": "3568 sayili Kanun / VUK mukerrer md. 227"},
+                   "legislationRef": ref},
         "validYear": 2026, "mockExamId": None,
     }
 
@@ -264,16 +264,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0017': patch(
-        'Bir yeminli mali müşavir, tasdik hizmeti verdiği şirkette pay sahibidir ve şirketin yönetim kurulunda görev almaktadır. Buna göre bağımsızlık bakımından aşağıdakilerden hangisi doğrudur?',
+        'Serbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavirlerin Çalışma Usul ve Esasları Hakkında Yönetmelik’e göre yeminli mali müşavirlerin bakamayacakları işlerle ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Pay sahipliği ve yöneticilik bağımsızlığı etkilemez',
-            'B': 'Bağımsızlık ortadan kalktığından meslek mensubu bu şirkete tasdik hizmeti veremez',
-            'C': 'Bağımsızlık yalnızca bağımsız denetim işlerinde aranır',
-            'D': 'Durum iş sahibine bildirilirse tasdik hizmeti verilebilir',
-            'E': 'Meslek mensubu yöneticilikten ayrılırsa pay sahipliği tek başına engel oluşturmaz',
+            'A': 'Kayınbiraderinin yöneticisi olduğu firmanın işlerine bakabilir',
+            'B': 'Boşandığı eşinin yöneticisi olduğu firmanın işlerine bakamaz',
+            'C': 'Kardeşinin yönetimde görev alarak ortak olduğu firmanın işlerine, durumu odaya bildirerek bakabilir',
+            'D': 'Amcası olan serbest muhasebeci mali müşavirin baktığı işleri tasdik edebilir',
+            'E': 'Kendisinin yöneticisi olduğu firmanın işlerine, tasdik dışındaki hizmetler için bakabilir',
         },
         'B',
-        '3568 md. 45 ve Meslek Ahlak Kuralları: hizmet verilen işletmeye ortak olmak ya da yönetiminde görev almak, kişisel çıkar ve kendi kendini denetleme tehditlerini doğurarak bağımsızlığı ORTADAN KALDIRIR. Bildirim bu sakatlığı gidermez; bağımsızlık tasdik işlerinin kurucu koşuludur.',
+        'Çalışma Usul ve Esasları Yönetmeliği md. 39: Yeminli mali müşavir; kendisinin, BOŞANMIŞ OLSA DAHİ eşinin, usul ve füruunun ve üçüncü dereceye kadar (üçüncü derece dâhil) kan ve sıhri hısımlarının veya bunların yönetici oldukları ya da yönetimde görev alarak ortak oldukları firmaların işlerine bakamaz. Kardeş ve kayınbirader ikinci, amca üçüncü derecededir. Bu yakınlıktaki serbest muhasebeci mali müşavirin baktığı işler de tasdik edilemez. Yönetmelik, bildirimi veya hizmetin türünü istisna saymamıştır.',
+        ref='Çalışma Usul ve Esasları Yönetmeliği md. 39',
     ),
     # düzey 2
     '0018': patch(
@@ -537,16 +538,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0038': patch(
-        'Bir meslek mensubu, başka bir meslek mensubunun müşterisini devralmak istemektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Serbest Muhasebeci, Serbest Muhasebeci Mali Müşavir ve Yeminli Mali Müşavir Ücretlerinin Esasları Hakkında Yönetmelik’e göre işin bırakılması ve devriyle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Önceki meslek mensubunun alacağı yeni meslek mensubuna geçmez',
-            'B': 'İşi devralacak meslek mensubunun önceki meslektaşa bildirimde bulunması gerekmez',
-            'C': 'İşi devralacak meslek mensubu, kabul öncesinde önceki meslektaşa yazılı bildirimde bulunur',
-            'D': 'Bildirim yükümlülüğü haksız rekabeti önlemeye yöneliktir',
-            'E': 'Önceki meslek mensubunun ücret alacağı araştırılır',
+            'A': 'Üzerine aldığı işi haklı bir sebep olmaksızın bırakan meslek mensubu, peşin aldığı ücreti geri verir',
+            'B': 'İş sahibi, faaliyete başka bir meslek mensubunu katarsa sözleşmedeki ücretin onunla paylaşılmasını isteyebilir',
+            'C': 'Sözleşmeyi iş sahibi feshederse, buna kusur ve ihmaliyle yol açmamış meslek mensubuna ücretin tamamı ödenir',
+            'D': 'Anlaşmaya göre peşin verilmesi gereken ücret ödenmezse, meslek mensubu işe başlamak zorunda değildir',
+            'E': 'İş sahibinin zorunlu bir durumda başka meslek mensubu katmaya yönelik yazılı istemi bir hafta cevapsız kalırsa sözleşme sona ermiş sayılır',
         },
         'B',
-        'Meslek Ahlak Kuralları ve Haksız Rekabet Yönetmeliği: bir meslektaşın işini devralmak isteyen meslek mensubu, işi kabul etmeden önce ÖNCEKİ MESLEK MENSUBUNA yazılı bildirimde bulunur ve ücret alacağı durumunu araştırır. Bu yükümlülük haksız rekabeti önlemeye yöneliktir.',
+        'Ücret Yönetmeliği md. 19: İş sahibi, zorunlu durumlarda faaliyete başka meslek mensubu katmak isterse sözleşme yaptığı meslek mensubunun olurunu alır; ancak sözleşmedeki ücretin azaltılmasını ya da yeni meslek mensubuyla paylaşılmasını İSTEYEMEZ. Yazılı istem bir hafta içinde kabul edilmez veya cevapsız kalırsa sözleşme sona ermiş sayılır. İşi haklı sebep olmaksızın bırakma, iş sahibinin feshi ve peşin ücretin ödenmemesi md. 17’de düzenlenmiştir.',
+        ref='Ücretlerin Esasları Hakkında Yönetmelik md. 17, 19',
     ),
     # düzey 2
     '0039': patch(

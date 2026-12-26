@@ -667,17 +667,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0046': patch(
-        'Bir meslek mensubu, başka bir meslek mensubunun sürmekte olan müşterisini devralmak istemektedir. Önceki meslektaşın ücret alacağı ödenmemiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir iş sahibi, meslek mensubu (K) ile olan sözleşmesini sona erdirmiş, ancak (K)’ye olan ücret borcunu ödememiştir. İş sahibi, aynı işler için meslek mensubu (L)’ye başvurmuştur. Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Mesleklerine İlişkin Haksız Rekabet ve Reklam Yasağı Yönetmeliği’ne göre (L)’nin durumuyla ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Bildirim yükümlülüğü haksız rekabeti önlemeye yöneliktir',
-            'B': 'İşi devralan meslek mensubu, önceki meslektaşına bildirimde bulunmaksızın işi kabul edebilir',
-            'C': 'Önceki meslek mensubunun alacağı, yeni meslek mensubuna geçmez',
-            'D': 'İşi devralacak meslek mensubu, işi kabul etmeden önce önceki meslektaşına yazılı bildirimde bulunmalıdır',
-            'E': 'Ücret alacağının bulunup bulunmadığı araştırılmalıdır',
+            'A': 'Ücret borcu önceki sözleşmeden doğduğundan, hizmet vermesi haksız rekabet sayılmaz',
+            'B': 'Ücret borcu ödenmemişken iş sahibine hizmet vermesi haksız rekabet sayılır',
+            'C': '(K)’ye yazılı bildirimde bulunursa, borç ödenmeden hizmet vermesi haksız rekabet sayılmaz',
+            'D': 'Hizmet vermeye başladığında, (K)’nin ücret alacağından iş sahibiyle birlikte sorumlu olur',
+            'E': 'Asgari ücret tarifesine uyarsa, borç ödenmeden hizmet vermesi haksız rekabet sayılmaz',
         },
         'B',
-        'Meslek Ahlak Kuralları ve Haksız Rekabet Yönetmeliği: bir meslektaşın işini devralmak isteyen meslek mensubu, işi kabul etmeden önce ÖNCEKİ MESLEK MENSUBUNA yazılı bildirimde bulunur ve ücret alacağı durumunu araştırır. Bu yükümlülük haksız rekabeti önler; ancak alacak yeni meslek mensubuna geçmez.',
-        '3568 sayili Kanun / Meslek Ahlak Kurallari',
+        'Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 7/1-c: Bir meslek mensubuna olan ücret borcunu ödememiş iş sahibine hizmet vermek haksız rekabettir. Hüküm, bildirimde bulunulmasını veya tarifeye uyulmasını istisna saymamıştır. Tarifenin altında ücret istemek ayrı bir haksız rekabet hâlidir (md. 7/1-a). Yönetmelik, borcu yeni meslek mensubuna yüklemez; borçlu iş sahibidir.',
+        ref='Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 7',
     ),
     # düzey 2
     '0047': patch(
@@ -779,17 +779,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0054': patch(
-        'Müşteri kabulü ve iş devri bakımından aşağıdakilerden hangisi yanlıştır?',
+        'Serbest Muhasebeci Mali Müşavirler ve Yeminli Mali Müşavirlerin Mesleki Faaliyetlerinde Uyacakları Etik İlkeler Hakkında Yönetmelik’e göre, başka bir meslek mensubunun yerine geçmesi istenen meslek mensubunun sözleşmeyi kabul süreciyle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Meslek mensubu iş sahibini ve işi kabul öncesinde değerlendirir',
-            'B': 'İşi devralacak meslek mensubunun önceki meslektaşa bildirim yapması gerekmez',
-            'C': 'İşi devralacak meslek mensubu, kabul öncesinde önceki meslektaşa yazılı bildirimde bulunur',
-            'D': 'Bildirim yükümlülüğü haksız rekabeti önlemeye yöneliktir',
-            'E': 'İş sahibinin dürüstlüğüne ilişkin ciddi kuşkular tehdit oluşturur',
+            'A': 'Sözleşmeyi kabul etmemesini gerektiren nedenler bulunup bulunmadığını belirler',
+            'B': 'Mevcut meslek mensubu, müşterinin izni aranmaksızın müşteriye ilişkin her bilgiyi ona açıklar',
+            'C': 'Değişime ilişkin gerçeklerin ortaya konulması için mevcut meslek mensubuyla doğrudan iletişim kurulur',
+            'D': 'Karar vermeden önce, bilmesi gereken gerçeklerle ilgili mevcut meslek mensubundan bilgi isteyebilir',
+            'E': 'Temel etik ilkelere yönelik tehditleri belirler ve bunların önemini değerlendirir',
         },
         'B',
-        'Meslek Ahlak Kuralları ve Haksız Rekabet Yönetmeliği: bir meslektaşın işini devralmak isteyen meslek mensubu, işi kabul etmeden önce önceki meslek mensubuna YAZILI BİLDİRİMDE bulunur ve ücret alacağı durumunu araştırır. Bu yükümlülük haksız rekabeti önlemeye yöneliktir.',
-        '3568 sayili Kanun / Meslek Ahlak Kurallari',
+        'Etik Yönetmeliği md. 35: Mevcut meslek mensubu gizlilik ilkesine uymakla yükümlüdür. Müşterisi hakkında yapabileceği görüşmenin kapsamı, müşterinin izin vermesine ya da bu iletişime izin veren yasal veya etik gerekliliklere bağlıdır. Öteki şıklar aynı maddede yer alır: kabul etmemeyi gerektiren nedenler ve tehditler belirlenir, önemleri değerlendirilir, mevcut meslek mensubuyla doğrudan iletişim kurulur ve gerekli bilgi istenir.',
+        ref='Etik İlkeler Hakkında Yönetmelik md. 35',
     ),
     # düzey 1
     '0055': patch(
@@ -821,17 +821,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0057': patch(
-        'Meslek mensuplarının birbirleriyle ilişkileri bakımından aşağıdakilerden hangisi yanlıştır?',
+        'Aşağıdakilerden hangisi Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Mesleklerine İlişkin Haksız Rekabet ve Reklam Yasağı Yönetmeliği’nde meslek mensupları arasında ve iş sahipleriyle ilişkilerde haksız rekabet teşkil eden hâllerden biri olarak sayılmamıştır?',
         {
-            'A': 'Meslek örgütü, meslek mensupları arasındaki mesleki uyuşmazlıklarda arabuluculuk yapabilir',
-            'B': 'Meslektaşın işini devralmak isteyen meslek mensubu ona bildirimde bulunur',
-            'C': 'Meslek mensupları arasında haksız rekabet yasaktır',
-            'D': 'Meslek mensubu meslektaşlarına karşı dürüstlük ilkesiyle bağlıdır',
-            'E': 'Meslek mensubu, iş almak amacıyla meslektaşının yeterliği hakkında olumsuz beyanda bulunabilir',
+            'A': 'Başka bir meslek mensubuyla sözleşmesi bulunan iş sahibini, sözleşme yapmak amacıyla mevcut sözleşmesini feshetmeye yöneltmek',
+            'B': 'Menfaat karşılığında meslek mensubu olmayan bir kişiye mesleki faaliyette bulunma imkânı sağlamak',
+            'C': 'Bağımlı çalışırken aynı anda birden çok işletmede mesleki sorumluluk üstlenmek',
+            'D': 'Başka bir meslek mensubunun çalışanını, iş sahiplerinin iş sırlarını açıklamaya yöneltmek',
+            'E': 'Kendisine getirilen iş teklifini, iş sahibine gerekçe göstermeden reddetmek',
         },
         'E',
-        'Haksız Rekabet Yönetmeliği meslek mensupları arasında haksız rekabeti YASAKLAR; meslektaşı küçük düşüren ya da yeterliğini kötüleyen beyanlarla iş almaya çalışmak haksız rekabet sayılır ve md. 48 uyarınca disiplin cezası gerektirir.',
-        '3568 sayili Kanun / Meslek Ahlak Kurallari',
+        'Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 6, sözleşmesi bulunan iş sahibini feshe yöneltmeyi (b), meslek mensubu olmayana faaliyet imkânı sağlamayı (d), başka meslek mensubunun çalışanını sır açıklamaya yöneltmeyi (ğ) ve bağımlı çalışırken birden çok işletmede sorumluluk üstlenmeyi (h) sayar. İş teklifini gerekçe göstermeden reddetmek ise serbesttir; ret kararı iş sahibine gecikmeden bildirilir (Çalışma Usul ve Esasları Yönetmeliği md. 23).',
+        ref='Haksız Rekabet ve Reklam Yasağı Yönetmeliği md. 6; Çalışma Usul ve Esasları Yönetmeliği md. 23',
     ),
     # düzey 2
     '0058': patch(
