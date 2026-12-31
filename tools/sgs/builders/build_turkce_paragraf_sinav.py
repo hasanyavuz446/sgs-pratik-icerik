@@ -57,7 +57,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0003': patch(
-        "Bir belediyenin kütüphane kayıtlarına göre geçen yıl kütüphaneden 48 bin kitap ödünç alındı. Ödünç alınan kitapların yüzde 40'ını çocuk kitapları oluşturdu. Kütüphanenin kayıtlı üye sayısı 15 bine ulaşırken üyelerin yaklaşık 6 bini 18 yaşın altındaydı. Bu rakamlar, ilçede okuma alışkanlığının en çok çocuklar arasında yaygınlaştığını gösteriyor.\n\nBu parçada düşünceyi geliştirmek için ağırlıklı olarak aşağıdakilerden hangisine başvurulmuştur?",
+        'Belediye kütüphanesinden geçen yıl 48 bin kitap ödünç alındı; bunların 19 bini çocuk kitabıydı. Kütüphanenin 15 bin üyesinden 6 bini 18 yaşın altında. Bir başka deyişle her on üyeden dördü çocuk ya da genç. Kütüphanenin yeni bir çocuk bölümü açma kararı da bu tabloya dayanıyor.\n\nBu parçada düşünceyi geliştirmek için ağırlıklı olarak aşağıdakilerden hangisine başvurulmuştur?',
         {
             'A': 'Örneklendirme',
             'B': 'Sayısal verilerden yararlanma',
@@ -66,7 +66,7 @@ _PATCHES = {
             'E': 'Benzetme',
         },
         'B',
-        'Parçadaki yargı (okuma alışkanlığının çocuklar arasında yaygınlaştığı), ödünç alınan kitap sayısı, yüzdeler ve üye sayıları gibi sayısal verilerle desteklenmiştir.',
+        'Çocuk bölümü açma kararının dayanağı; ödünç alınan kitap sayısı, çocuk kitaplarının sayısı ve üyelerin yaş dağılımıyla ortaya konmuştur. Düşünce sayısal verilerle desteklenmiştir.',
     ),
     # düzey 3
     '0004': patch(
@@ -109,7 +109,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0007': patch(
-        'Köyün girişindeki çınar, gövdesini yılların ağırlığıyla hafifçe yana eğmişti. Geniş dallarının altında, yazın en sıcak günlerinde bile serin bir gölge dolaşırdı. Kabuğu yer yer soyulmuş, açılan yerlerde açık yeşil lekeler belirmişti. Rüzgâr estikçe yaprakları gümüşî bir parıltıyla dalgalanır, dibindeki çeşmenin şırıltısına karışırdı.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
+        'Köyün girişindeki çınar, gövdesini yılların ağırlığıyla hafifçe yana eğmişti. Geniş dallarının altında, yazın en sıcak günlerinde bile serin bir gölge dolaşırdı. Kabuğu yer yer soyulmuş, açılan yerlerde açık yeşil lekeler belirmişti. Rüzgâr estikçe yaprakları gümüşi bir parıltıyla dalgalanır, dibindeki çeşmenin şırıltısına karışırdı.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
         {
             'A': 'Açıklama',
             'B': 'Karşılaştırma',
@@ -135,7 +135,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0009': patch(
-        "(I) Kapadokya'daki peri bacaları, volkanik tüflerin rüzgâr ve yağmurla aşınması sonucu oluşmuştur. (II) Bölgedeki yeraltı şehirlerinin bir kısmı birkaç kat derinliğe ulaşır. (III) Gün doğumunda gökyüzünü dolduran balonlar, bölgenin en büyüleyici manzarasını oluşturur. (IV) Bölgedeki pek çok kaya oyma kilise, duvar resimleriyle süslenmiştir. (V) Kapadokya'nın bir bölümü, UNESCO Dünya Mirası Listesi'nde yer almaktadır.\n\nBu parçadaki numaralanmış cümlelerden hangisinde öznel bir yargı vardır?",
+        "(I) Kapadokya'daki peribacaları, volkanik tüflerin rüzgâr ve yağmurla aşınması sonucu oluşmuştur. (II) Bölgedeki yer altı şehirlerinin bir kısmı birkaç kat derinliğe ulaşır. (III) Gün doğumunda havalanan balonları izlemek, bölgede bir güne başlamanın en güzel yoludur. (IV) Bölgedeki pek çok kaya oyma kilise, duvar resimleriyle süslenmiştir. (V) Kapadokya'nın bir bölümü, UNESCO Dünya Mirası Listesi'nde yer almaktadır.\n\nBu parçadaki numaralanmış cümlelerden hangisinde öznel bir yargı vardır?",
         {
             'A': 'I',
             'B': 'II',
@@ -144,7 +144,7 @@ _PATCHES = {
             'E': 'V',
         },
         'C',
-        "III. cümledeki 'en büyüleyici manzara' değerlendirmesi kişiden kişiye değişebilen bir beğeniyi yansıtır; öznel yargıdır. Diğer cümleler doğruluğu araştırılarak kanıtlanabilecek bilgiler içerir.",
+        'Balonları izlemenin güne başlamanın “en güzel yolu” olduğu yargısı kişiden kişiye değişir; III. cümle özneldir. Öteki cümleler, doğruluğu araştırılarak kanıtlanabilecek bilgiler içerir.',
     ),
     # düzey 3
     '0010': patch(
@@ -241,14 +241,14 @@ _PATCHES = {
     '0017': patch(
         'Bir dili gerçekten öğrenmek, sözcükleri ve dil bilgisi kurallarını ezberlemekle tamamlanmaz. O dili konuşan insanların nasıl şaka yaptığını, neye üzüldüğünü, hangi sözü ayıp saydığını da bilmek gerekir. Sözlükte karşılığı bulunan pek çok ifade, gündelik konuşmada bambaşka bir anlam kazanır. Bu yüzden dil, kendisini besleyen kültürden ayrı düşünülemez.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?',
         {
-            'A': 'Bir dili öğrenmek, o dilin kültürünü de tanımayı gerektirir.',
-            'B': 'Sözlükler gündelik konuşmayı öğrenmek için yeterli kaynaklardır.',
-            'C': 'Şakalar ve deyimler her dilde aynı biçimde anlaşılır.',
-            'D': 'Yabancı dil öğrenmeye küçük yaşta başlamak gerekir.',
-            'E': 'Dil bilgisi kuralları bir dili öğrenmenin en zor bölümüdür.',
+            'A': 'Dil öğrenimi, o dilin kültürünü tanımayı da gerektirir.',
+            'B': 'Sözcükler, gündelik konuşmada farklı anlamlar kazanabilir.',
+            'C': 'Dil bilgisi kuralları, gündelik konuşmayı öğrenmeyi zorlaştırır.',
+            'D': 'Sözcük ezberi, dil öğreniminde kural bilgisinden önemlidir.',
+            'E': 'Bir toplumun mizahı, en iyi o toplumun dilinden anlaşılır.',
         },
         'A',
-        "Parça, sözcük ve kural bilgisinin yetmediğini, insanların gündelik yaşamını ve değerlerini bilmenin de gerektiğini anlatıp 'dil kültürden ayrı düşünülemez' yargısıyla bağlanıyor.",
+        'Parça, sözcük ve kural bilgisinin yetmediğini, insanların gündelik yaşamını ve değerlerini bilmenin de gerektiğini anlatıp “dil, kültürden ayrı düşünülemez” yargısına varıyor. Sözcüklerin farklı anlamlar kazanması parçada geçer; ancak ana düşünceyi destekleyen bir ayrıntıdır. Öteki yargılar parçada yer almaz.',
     ),
     # düzey 3
     '0018': patch(
@@ -332,14 +332,14 @@ _PATCHES = {
     '0024': patch(
         'Tasarruf çoğu zaman harcamaları kısmak olarak anlaşılır. Oysa gelir düzeyi ne olursa olsun, bütçesini planlamayan biri ay sonunu getirmekte zorlanabilir. Küçük ama düzenli birikimler, beklenmedik bir masraf karşısında büyük bir borca girmeyi önler. Bu nedenle tasarrufu bir yoksunluk değil, geleceğe dönük bir güvence olarak görmek gerekir.\n\nBu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?',
         {
-            'A': 'Yüksek gelirli kişilerin tasarruf yapmasına gerek yoktur.',
-            'B': 'Tasarruf, geleceğe dönük bir güvencedir.',
-            'C': 'Bütçe planlaması karmaşık bir uzmanlık gerektirir.',
-            'D': 'Harcamaları kısmak, birikim yapmanın en kısa yoludur.',
-            'E': 'Beklenmedik masraflar ancak borçlanarak karşılanabilir.',
+            'A': 'Tasarrufun ilk adımı, gereksiz harcamaları belirleyip kısmaktır.',
+            'B': 'Tasarruf, geleceği güvence altına alan bir davranış olarak görülmelidir.',
+            'C': 'Düzenli birikim yapabilmek, belirli bir gelir düzeyi gerektirir.',
+            'D': 'Beklenmedik masraflar, tasarruf yapmayı güçleştiren başlıca nedendir.',
+            'E': 'Bütçesini planlamayanlar ay sonunu getirmekte zorlanabilir.',
         },
         'B',
-        'Yazar, tasarrufun yoksunluk olarak değil, beklenmedik durumlara karşı bir güvence olarak görülmesi gerektiğini vurguluyor. Diğer seçenekler ya parçayla çelişiyor ya da parçada yer almıyor.',
+        'Yazar, tasarrufun yoksunluk değil geleceğe dönük bir güvence olarak görülmesi gerektiğini söyleyerek parçayı bağlıyor. Bütçesini planlamayanın zorlanabileceği parçada geçen bir yan düşüncedir. Birikimin belirli bir gelir düzeyi gerektirdiği yargısı, “gelir düzeyi ne olursa olsun” sözüyle bağdaşmaz; öteki iki yargı parçada yoktur.',
     ),
     # düzey 3
     '0025': patch(
@@ -378,7 +378,7 @@ _PATCHES = {
             'E': 'Yapıtların kusurlarından söz etmemeyi bir ilke olarak benimser.',
         },
         'D',
-        "Parçada iyi eleştirmenin yapıtı 'kendi zevkinin değil, kendi koşullarının içinde' değerlendirdiği söyleniyor; yani kişisel beğenisini ölçüt almaz. Beğenmediği romanı da incelediği ve kusurları görmeyi öğrettiği için diğer yargılar parçayla çelişir.",
+        'Parçada iyi eleştirmenin yapıtı “kendi zevkinin değil, kendi koşullarının içinde” değerlendirdiği söyleniyor; yani kişisel beğenisini ölçüt almaz. Beğenmediği romanı da incelediği ve okura kusurları görmeyi öğrettiği için C ile E parçayla çelişir. Yazarın amacını yapıtın değerinden önemli saydığına ve okurun zevkini gözettiğine ilişkin bir bilgi ise parçada yoktur.',
     ),
     # düzey 3
     '0028': patch(
@@ -395,7 +395,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0029': patch(
-        'Tren istasyona girdiğinde peronda kimse yoktu. Elindeki valizi yere bırakıp saatine baktı; beklediği kişi en az yarım saat gecikmişti. Bir süre bankta oturdu, sonra büfeye gidip bir çay aldı. Tam çayını bitirmişti ki arkasından tanıdık bir ses adını seslendi. Döndüğünde, yıllar önce aynı istasyonda vedalaştığı kardeşini karşısında buldu; ikisi de bir süre konuşamadan birbirine sarıldı.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
+        'Tren istasyona girdiğinde peronda kimse yoktu. Elindeki valizi yere bırakıp saatine baktı; beklediği kişi en az yarım saat gecikmişti. Bir süre bankta oturdu, sonra büfeye gidip bir çay aldı. Tam çayını bitirmişti ki arkasından tanıdık bir ses ona adıyla seslendi. Döndüğünde, yıllar önce aynı istasyonda vedalaştığı kardeşini karşısında buldu; ikisi de bir süre konuşamadan birbirine sarıldı.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
         {
             'A': 'Açıklama',
             'B': 'Karşılaştırma',
@@ -460,7 +460,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0034': patch(
-        'Bellek, her şeyi olduğu gibi saklayan bir arşivden çok, her açılışta yeniden düzenlenen bir çekmeceye benzer. Bir anıyı her hatırlayışımızda ona o günkü duygularımızdan bir şeyler ekleriz. Bu yüzden yıllar önce yaşadığımız bir olayı anlatırken aslında o olayın en son hatırladığımız biçimini anlatırız.\n\nBu parçada düşünceyi geliştirme yollarından hangisine başvurulmuştur?',
+        'Bir anıyı her hatırlayışımızda belleğin çekmecesini yeniden açar, içindekilerin yerini biraz değiştiririz. Üzerlerine o günkü duygularımızdan bir şeyler serpip çekmeceyi öyle kapatırız. Yıllar önce yaşadığımız bir olayı anlatırken de aslında o çekmeceden en son çıkardığımız biçimi anlatırız.\n\nBu parçada düşünceyi geliştirme yollarından hangisine başvurulmuştur?',
         {
             'A': 'Örneklendirme',
             'B': 'Sayısal verilerden yararlanma',
@@ -469,7 +469,7 @@ _PATCHES = {
             'E': 'Benzetme',
         },
         'E',
-        'Bellek, her açılışta yeniden düzenlenen bir çekmeceye benzetiliyor; düşünce bu benzetme üzerinden geliştiriliyor.',
+        'Bellek, her açılışta içi yeniden düzenlenen bir çekmeceye benzetilmiş; hatırlama, çekmeceyi açıp kapatma üzerinden anlatılmıştır. Parçada sayısal veri, başkasından aktarılan bir söz, kavram tanımı ya da somut bir örnek olay yoktur.',
     ),
     # düzey 2
     '0035': patch(
@@ -482,7 +482,7 @@ _PATCHES = {
             'E': 'ilk',
         },
         'D',
-        "'Geç vardık' sözünde 'geç', 'varmak' eyleminin zamanını bildirerek eylemi niteler; zarftır. 'İlk ışıklar', 'sıcak çorba', 'bu misafirperverlik' öbeklerinde sözcükler adları niteleyen sıfatlardır; 'uzundu' da adı niteleyen bir sıfatın ek-eylemle yüklem olmasıdır.",
+        '“Geç vardık” sözünde “geç”, “varmak” eyleminin zamanını bildirir; zarftır. “İlk ışıklar” sözünde “ilk” sıra bildiren, “bu misafirperverlik” sözünde “bu” işaret bildiren belirtme sıfatıdır; “sıcak çorba” sözünde “sıcak” niteleme sıfatıdır. “Uzundu” ise ek-eylem almış bir sıfattır ve yüklemdir.',
     ),
     # düzey 3
     '0036': patch(
@@ -512,7 +512,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0038': patch(
-        '(I) Bu nedenle yeni gelen çalışanlar, ilk haftalarını çoğunlukla gözlem yaparak geçirir. (II) Ardından deneyimli bir çalışanın yanında küçük görevler üstlenmeye başlarlar. (III) Birkaç ay sonra ise kendi müşteri dosyalarını yönetebilecek duruma gelirler. (IV) Bu aşamalı süreç, hataların en aza indirilmesini sağlar. (V) Muhasebe bürolarında işler, yasal süreler nedeniyle yoğun ve hataya kapalıdır.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın ilk cümlesi hangisi olur?',
+        '(I) Böyle bir ortamda yeni gelen çalışanlar, ilk haftalarını çoğunlukla gözlem yaparak geçirir. (II) Ardından deneyimli bir çalışanın yanında küçük görevler üstlenmeye başlarlar. (III) Birkaç ay sonra ise kendi müşteri dosyalarını yönetebilecek duruma gelirler. (IV) Bu aşamalı süreç, hataların en aza indirilmesini sağlar. (V) Muhasebe bürolarında işler, yasal süreler nedeniyle yoğun ve hataya kapalıdır.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın ilk cümlesi hangisi olur?',
         {
             'A': 'I',
             'B': 'II',
@@ -521,11 +521,11 @@ _PATCHES = {
             'E': 'V',
         },
         'E',
-        "Doğru sıra V-I-II-III-IV'tür. Konuyu ve gerekçeyi ortaya koyan V. cümle girişte yer alır; I. cümledeki 'Bu nedenle' ifadesi, V. cümlede verilen yoğunluk ve hataya kapalılık durumuna bağlanır.",
+        "Doğru sıra V-I-II-III-IV'tür. V. cümle, büroların yoğun ve hataya kapalı çalışma ortamını tanıtır; I. cümledeki “böyle bir ortamda” sözü buna bağlanır. “Ardından” ve “birkaç ay sonra” sözleri II ile III'ün yerini, “bu aşamalı süreç” sözü de IV'ün sonda olduğunu gösterir.",
     ),
     # düzey 3
     '0039': patch(
-        'Bitkiler ışığa doğru yönelir; bu hareket, gövdenin gölgede kalan tarafındaki hücrelerin daha hızlı uzamasıyla gerçekleşir. Saksısını sık sık döndürdüğünüz bir bitkinin dik büyümesinin nedeni de budur. Saksı hiç döndürülmezse bitki, zamanla pencereye doğru belirgin biçimde eğilir. Bu tepkiye fototropizma adı verilir ve bitkinin fotosentez için gereken ışıktan daha iyi yararlanmasını sağlar.\n\nBu parçadan aşağıdakilerin hangisi çıkarılabilir?',
+        'Bitkiler ışığa doğru yönelir; bu hareket, gövdenin gölgede kalan tarafındaki hücrelerin daha hızlı uzamasıyla gerçekleşir. Saksısını sık sık döndürdüğünüz bir bitkinin dik büyümesinin nedeni de budur. Saksı hiç döndürülmezse bitki, zamanla pencereye doğru belirgin biçimde eğilir. Fototropizm adı verilen bu tepki, bitkinin fotosentez için gereken ışıktan daha iyi yararlanmasını sağlar.\n\nBu parçadan aşağıdakilerin hangisi çıkarılabilir?',
         {
             'A': 'Bitkinin eğilmesi, gövdedeki hücrelerin farklı hızlarda uzamasından kaynaklanır.',
             'B': 'Bitkiler karanlık ortamda büyümeyi tamamen durdurur.',
@@ -590,16 +590,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0044': patch(
-        'Eski eşyaları onarmak, bir zamanlar zorunluluktan yapılan bir işti. Yırtılan giysi yamanır, bozulan saat ustaya götürülür, kırılan sandalye yeniden tutkallanırdı. Bugün ise yenisini almak çoğu zaman onarmaktan daha ucuz görünüyor. Oysa her atılan eşya, onu üretmek için harcanan emeği, enerjiyi ve hammaddeyi de çöpe gönderiyor. Onarım kültürünü yeniden canlandırmak, bütçemizle birlikte doğayı da korumanın yollarından biri olabilir.\n\nBu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?',
+        'Eski eşyaları onarmak, bir zamanlar zorunluluktan yapılan bir işti. Yırtılan giysi yamanır, bozulan saat ustaya götürülür, kırılan sandalye yeniden tutkallanırdı. Bugün ise yenisini almak çoğu zaman onarmaktan daha ucuz görünüyor. Oysa her atılan eşya, onu üretmek için harcanan emeği, enerjiyi ve ham maddeyi de çöpe gönderiyor. Onarım kültürünü yeniden canlandırmak, bütçemizle birlikte doğayı da korumanın yollarından biri olabilir.\n\nBu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?',
         {
-            'A': 'Eski ustaların sayısı gün geçtikçe azalmaktadır.',
-            'B': 'Üretimde harcanan enerji son yıllarda belirgin biçimde artmıştır.',
-            'C': 'Yeni eşya almak çoğu zaman onarmaktan daha pahalıya gelir.',
-            'D': 'Onarım kültürü hem bütçeyi hem doğayı korur.',
-            'E': 'Giysilerin yamanması geçmişte bir moda olarak görülürdü.',
+            'A': 'Yeni eşya almak, çoğu zaman onarmaktan daha ucuz görünmektedir.',
+            'B': 'Üretimde harcanan enerji, alınacak önlemlerle azaltılabilir.',
+            'C': 'Eşyalar geçmişte daha çok zorunluluk nedeniyle onarılırdı.',
+            'D': 'Onarım kültürünü canlandırmak hem bütçeye hem doğaya katkı sağlar.',
+            'E': 'Onarım ustalarının azalması, tüketimi artıran nedenlerden biridir.',
         },
         'D',
-        'Yazar, atılan her eşyanın emek, enerji ve hammadde kaybı olduğunu belirtip onarım kültürünün yeniden canlanmasının hem bütçeyi hem doğayı koruyacağını vurguluyor.',
+        'Yazar, atılan her eşyayla emeğin, enerjinin ve ham maddenin de yitirildiğini belirtip onarım kültürünün bütçeyi ve doğayı koruyacağı sonucuna varıyor. Yeni eşyanın ucuz görünmesi ve geçmişte zorunluluktan onarım yapılması parçada geçer; ancak bu sonuca hazırlayan yan düşüncelerdir. Öteki iki yargı parçada yoktur.',
     ),
     # düzey 3
     '0045': patch(
@@ -629,7 +629,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0047': patch(
-        "(I) Kızılırmak, tamamı Türkiye sınırları içinde kalan en uzun akarsudur. (II) Irmak, Sivas'ın doğusundaki dağlardan doğup Karadeniz'e dökülür. (III) Üzerinde enerji üretimi ve sulama amaçlı birçok baraj bulunmaktadır. (IV) Kıyısındaki kasabalar, ülkenin en huzurlu yerleşimleri arasında sayılmalıdır. (V) Irmak, adını sularına renk veren kızıl topraktan alır.\n\nBu parçadaki numaralanmış cümlelerden hangisinde nesnel bir yargıya yer verilmemiştir?",
+        "(I) Kızılırmak, tamamı Türkiye sınırları içinde kalan en uzun akarsudur. (II) Irmak, Sivas'ın doğusundaki dağlardan doğup Karadeniz'e dökülür. (III) Üzerinde enerji üretimi ve sulama amaçlı birçok baraj bulunmaktadır. (IV) Kıyısındaki kasabalarda günler, büyük kentlerdekinden daha huzurlu geçer. (V) Irmak, adını sularına renk veren kızıl topraktan alır.\n\nBu parçadaki numaralanmış cümlelerden hangisinde nesnel bir yargıya yer verilmemiştir?",
         {
             'A': 'I',
             'B': 'II',
@@ -638,7 +638,7 @@ _PATCHES = {
             'E': 'V',
         },
         'D',
-        "IV. cümledeki 'en huzurlu yerleşimler arasında sayılmalıdır' değerlendirmesi kişisel bir görüştür ve kanıtlanamaz. Diğer cümleler ırmağın uzunluğu, kaynağı, barajları ve adının kökeni hakkında denetlenebilir bilgiler verir.",
+        'Günlerin “daha huzurlu” geçtiği yargısı kişisel bir değerlendirmedir, kanıtlanamaz; IV. cümle özneldir. Öteki cümleler ırmağın uzunluğu, kaynağı, barajları ve adının kökeni hakkında denetlenebilir bilgiler verir.',
     ),
     # düzey 3
     '0048': patch(
@@ -655,16 +655,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0049': patch(
-        'Çocukken babam bana bisiklet sürmeyi öğretirken arkamdan tutuyormuş gibi yapardı. Bir gün arkama döndüğümde onun çoktan elini bıraktığını, metrelerce uzakta durduğunu gördüm. O ana kadar düşmemiştim; çünkü düşebileceğimi bilmiyordum. Bugün bile bir işe başlarken korktuğumda o anı hatırlarım. Çoğu zaman bizi durduranın yeteneğimiz değil, kendimize koyduğumuz sınırlar olduğunu o gün anlamıştım.\n\nBu parçada anlatıcının vurguladığı düşünce aşağıdakilerden hangisidir?',
+        'Çocukken babam bana bisiklet sürmeyi öğretirken selenin arkasından tutardı. Bir gün arkama döndüğümde onun bisikleti çoktan bıraktığını, metrelerce uzakta durduğunu gördüm. O ana kadar düşmemiştim çünkü düşebileceğimi bilmiyordum. Bugün bile bir işe başlarken korktuğumda o anı hatırlarım. Çoğu zaman bizi durduranın yeteneğimiz değil, kendimize koyduğumuz sınırlar olduğunu o gün anlamıştım.\n\nBu parçada anlatıcının vurguladığı düşünce aşağıdakilerden hangisidir?',
         {
-            'A': 'Çocuklara bisiklet sürmeyi öğretmek, anne babadan büyük bir sabır ister.',
-            'B': 'Babalar çocuklarını aşırı korumaktan kaçınmalıdır.',
-            'C': 'Çocukluk anıları zamanla bulanıklaşıp önemini yitirir.',
-            'D': 'İnsan, yapabileceklerini çoğu zaman kendine güvendiğinde fark eder.',
-            'E': 'Düşme korkusu, öğrenmeyi çoğu durumda hızlandırır.',
+            'A': 'Tehlikeyi önceden bilmek, insanın daha dikkatli davranmasını sağlar.',
+            'B': 'Çocukluk anıları, insanın ileride seçeceği mesleği etkiler.',
+            'C': 'Bir işi öğrenirken yakınların desteği, yetenekten daha belirleyicidir.',
+            'D': 'İnsanı çoğu zaman yeteneğinin azlığı değil, yapamayacağını düşünmesi engeller.',
+            'E': 'Çocuklukta öğrenilen beceriler, yetişkinlikte kolay kolay unutulmaz.',
         },
         'D',
-        'Anlatıcı, düşebileceğini bilmediği için düşmediğini ve korktuğunda bu anıyı hatırladığını söylüyor; vurgulanan düşünce, insanın kendine güvendiğinde yapabileceklerini fark ettiğidir.',
+        'Anlatıcı, düşebileceğini bilmediği için düşmediğini söylüyor ve insanı durduranın yeteneği değil, kendine koyduğu sınırlar olduğu sonucuna varıyor. İnsanı yapamayacağını düşünmesinin engellediği yargısı bu sonucu karşılar. Dikkatli davranma, yakınların desteği, becerilerin unutulmaması ve meslek seçimi parçanın konusu değildir.',
     ),
     # düzey 3
     '0050': patch(
@@ -707,7 +707,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0053': patch(
-        '(I) Toplanan yapraklar önce gölgede soldurulur. (II) Çay hasadı, ilkbaharda filizlerin sürmesiyle başlar. (III) Ardından yapraklar kıvrılarak hücre özsuyunun dışarı çıkması sağlanır. (IV) Rengi koyulaşan yapraklar son olarak kurutulur. (V) Kıvrılan yapraklar nemli bir ortamda bekletilerek fermente edilir.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın üçüncü cümlesi hangisi olur?',
+        '(I) Toplanan yapraklar önce gölgede soldurulur. (II) Çay hasadı, ilkbaharda filizlerin sürmesiyle başlar. (III) Ardından yapraklar kıvrılarak hücre öz suyunun dışarı çıkması sağlanır. (IV) Rengi koyulaşan yapraklar son olarak kurutulur. (V) Kıvrılan yapraklar nemli bir ortamda bekletilerek fermente edilir.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın üçüncü cümlesi hangisi olur?',
         {
             'A': 'I',
             'B': 'II',
@@ -720,7 +720,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0054': patch(
-        'Faiz, ödünç alınan bir paranın kullanılması karşılığında ödenen bedeldir. Borç alan kişi, anaparanın yanında belirli bir oran üzerinden hesaplanan bu bedeli de geri öder. Faiz oranı yükseldikçe borçlanmanın maliyeti artar; düştükçe azalır. Bu nedenle bankalar faiz oranını belirlerken enflasyonu, borç alanın geri ödeme gücünü ve kredinin vadesini dikkate alır.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
+        'Bankadan yüz bin lira ödünç alan kişi, vade sonunda bankaya yüz bin liradan fazlasını öder. Aradaki fark faizdir; ödünç alınan paranın kullanılmasının bedelidir. Banka bu bedeli belirlerken enflasyonu, kredinin vadesini ve borçlunun ödeme gücünü hesaba katar. Borcun geri ödenmeme olasılığı arttıkça istenen bedel de genellikle yükselir.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
         {
             'A': 'Tartışma',
             'B': 'Açıklama',
@@ -729,7 +729,7 @@ _PATCHES = {
             'E': 'Betimleme',
         },
         'B',
-        'Parça, faizin ne olduğunu ve oranın borçlanma maliyetine etkisini bilgi vermek amacıyla anlatıyor; bir görüşü savunmuyor, olay anlatmıyor, bir şeyi resmetmiyor. Bu, açıklayıcı anlatımdır.',
+        'Parça, faizin ne olduğunu ve bankaların onu neye göre belirlediğini öğretmek amacıyla yazılmıştır; açıklama ağır basar. Baştaki ödünç alma durumu bir olay anlatmak için değil, kavramı somutlaştırmak için verilmiştir. Parçada bir görüş çürütülmüyor, bir görüntü resmedilmiyor, okurla sohbet edilmiyor.',
     ),
     # düzey 3
     '0055': patch(
@@ -746,16 +746,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0056': patch(
-        'Ankara ( ) İstanbul hattında yeni seferler başladı ( ) Biletler internetten, gişelerden ve mobil uygulamadan alınabiliyor ( ) Yetkililer, yoğunluk sürerse sefer sayısının artırılacağını açıkladı ( ) Seferlerin ilk haftasında biletlerin büyük bölümü satıldı.\n\nBu parçada ayraçlarla ( ) belirtilen yerlere aşağıdaki noktalama işaretlerinden hangileri sırasıyla getirilmelidir?',
+        'Ankara ( ) İstanbul hattında yeni seferler başladı ( ) Biletler üç yoldan alınabiliyor ( ) internetten, gişelerden ve mobil uygulamadan ( ) Yetkililer, yoğunluk sürerse sefer sayısının artırılacağını açıkladı.\n\nBu parçada ayraçlarla ( ) belirtilen yerlere aşağıdaki noktalama işaretlerinden hangileri sırasıyla getirilmelidir?',
         {
-            'A': '(-) (.) (...) (!)',
-            'B': '(-) (;) (.) (.)',
+            'A': '(-) (.) (;) (.)',
+            'B': '(-) (;) (:) (.)',
             'C': '(/) (.) (:) (.)',
-            'D': '(,) (.) (.) (?)',
-            'E': '(-) (.) (.) (.)',
+            'D': '(,) (.) (:) (...)',
+            'E': '(-) (.) (:) (.)',
         },
         'E',
-        "İki yer adı arasında 'arasında, ile' anlamı veren kısa çizgi kullanılır (Ankara-İstanbul hattı). Diğer üç yer bitmiş bildirme cümlelerinin sonudur; nokta konur.",
+        'İki yer adı arasında “ile, arasında” anlamı veren kısa çizgi kullanılır: Ankara-İstanbul. Biten cümleden sonra nokta, bilet alma yolları sıralanmadan önce iki nokta, sıralama “ve” ile tamamlanıp cümle bittiği için sona nokta konur.',
     ),
     # düzey 3
     '0057': patch(
@@ -772,16 +772,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0058': patch(
-        'Fabrikanın **bacası** sabahtan beri tütüyordu. İşçiler **ağır** kasaları kamyona taşıyor, ustabaşı listeyi kontrol ediyordu. Öğle arasında herkes bahçedeki **uzun** masaya oturdu. Yemekte, emekliliği yaklaşan usta herkese **tatlı** bir veda konuşması yaptı. Konuşmanın sonunda masadaki **ekmekleri** paylaştılar. Akşam olunca fabrikanın kapısında herkes ustayla tek tek vedalaştı.\n\nBu parçadaki kalın yazılmış sözcüklerden hangisi mecaz anlamıyla kullanılmıştır?',
+        'İşçiler sabahtan beri **ağır** kasaları kamyona taşıyordu. Öğle arasında herkes bahçedeki **uzun** masaya oturdu, **soğuk** ayranlar elden ele dolaştı. Yemekten sonra, emekliliği yaklaşan usta kısa ama **sıcak** bir konuşma yaptı. Akşam olunca da arkadaşlarına, bahçesinden topladığı **ekşi** elmaları dağıttı.\n\nBu parçadaki kalın yazılmış sözcüklerden hangisi mecaz anlamıyla kullanılmıştır?',
         {
-            'A': 'tatlı',
-            'B': 'ekmekleri',
+            'A': 'sıcak',
+            'B': 'ekşi',
             'C': 'uzun',
-            'D': 'bacası',
+            'D': 'soğuk',
             'E': 'ağır',
         },
         'A',
-        "'Tatlı bir konuşma' ifadesinde 'tatlı', tat bildiren gerçek anlamından uzaklaşarak 'hoş, içten' anlamında kullanılmıştır. Baca, ağır kasalar, uzun masa ve ekmek sözcükleri gerçek anlamlarıyla kullanılmıştır.",
+        '“Sıcak bir konuşma” sözünde “sıcak”, ısı bildirmez; “içten, sevgi dolu” anlamına gelir ve mecazdır. Kasalar tartıca ağır, masa boyca uzun, ayranlar ısı bakımından soğuk, elmalar tat bakımından ekşidir; bu sözcükler gerçek anlamdadır.',
     ),
     # düzey 3
     '0059': patch(
@@ -800,14 +800,14 @@ _PATCHES = {
     '0060': patch(
         'Kayıt dışı ekonomi, devletin vergi gelirlerini azaltmakla kalmaz. Faturasız satış yapan bir işletme, vergisini düzenli ödeyen rakibine karşı haksız bir fiyat avantajı elde eder. Kayıt dışı çalıştırılan işçi ise sağlık güvencesinden ve emeklilik hakkından yoksun kalır. Bu nedenle kayıt dışılıkla mücadele, vergi gelirlerinin ötesinde adil rekabet ve sosyal güvenlik açısından da önem taşır.\n\nBu parçadan aşağıdakilerin hangisi çıkarılabilir?',
         {
-            'A': 'Faturasız satış yapan işletmeler daha yüksek fiyatla satış yapar.',
-            'B': 'Kayıt dışılıkla mücadele işçi ücretlerini düşürür.',
+            'A': 'Kayıt dışı çalışan işçiler, kayıtlı çalışanlardan daha düşük ücret alır.',
+            'B': 'Faturasız satış, en çok küçük ölçekli işletmelerde görülür.',
             'C': 'Kayıt dışı ekonomi, kurallara uyan işletmelerin rekabet gücünü zayıflatır.',
-            'D': 'Kayıt dışı çalışan işçiler emeklilik hakkı kazanabilir.',
-            'E': 'Kayıt dışı ekonominin zararı vergi gelirleriyle sınırlıdır.',
+            'D': 'Kayıt dışılıkla mücadele, öncelikle işçilerin bilinçlendirilmesine bağlıdır.',
+            'E': 'Kayıt dışı ekonominin en ağır sonucu, vergi gelirlerinin azalmasıdır.',
         },
         'C',
-        'Parçada faturasız satış yapan işletmenin vergisini ödeyen rakibine karşı haksız fiyat avantajı kazandığı söyleniyor; buradan kurallara uyan işletmelerin rekabet gücünün zayıfladığı çıkarılır.',
+        'Faturasız satış yapan işletmenin, vergisini ödeyen rakibine karşı haksız fiyat avantajı kazandığı söyleniyor; buradan kurallara uyan işletmelerin rekabet gücünün zayıfladığı çıkarılır. Parça, vergi kaybını en ağır sonuç olarak göstermez; işçi ücretlerine, bilinçlendirmeye ve işletme büyüklüğüne de değinmez.',
     ),
     # düzey 3
     '0061': patch(
@@ -837,7 +837,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0063': patch(
-        "(I) Arıcılık, Anadolu'da binlerce yıllık bir geçmişe sahiptir. (II) Kovanlar eskiden ağaç kütüklerinden ya da hasırdan yapılır, bal alınırken kovan çoğu zaman zarar görürdü. (III) Balın rengi ve tadı, arıların konduğu çiçeklere göre değişir. (IV) Çerçeveli modern kovanlar ise peteklerin kovana zarar vermeden alınmasını sağladı. (V) Bu yenilik, arıcılığı göçebe bir uğraştan planlı bir üretim dalına dönüştürdü.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+        "(I) Arıcılık, Anadolu'da binlerce yıllık bir geçmişe sahiptir. (II) Kovanlar eskiden ağaç kütüklerinden ya da hasırdan yapılır, bal alınırken kovan çoğu zaman zarar görürdü. (III) Balın rengi ve tadı, arıların konduğu çiçeklere göre değişir. (IV) Çerçeveli modern kovanlar ise peteklerin kovana zarar vermeden alınmasını sağladı. (V) Bu yenilik, aynı kovandan yıllarca ürün alınabilmesinin yolunu açtı.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
         {
             'A': 'I',
             'B': 'II',
@@ -846,11 +846,11 @@ _PATCHES = {
             'E': 'V',
         },
         'C',
-        'Parça kovan yapımındaki değişimi ve bunun arıcılığa etkisini anlatıyor. III. cümle balın rengi ve tadından söz ederek bu akışı kesiyor.',
+        'Parça, kovan yapımındaki değişimi ve bunun arıcılığa etkisini anlatıyor. III. cümle balın rengi ve tadından söz ederek bu akışı kesiyor; V. cümledeki “bu yenilik” sözü de IV. cümledeki modern kovanlara bağlanıyor.',
     ),
     # düzey 3
     '0064': patch(
-        '(I) Bir dili öğrenmenin en etkili yollarından biri, o dili konuşan insanlarla düzenli iletişim kurmaktır. (II) Ders kitaplarındaki kalıplar, gündelik konuşmanın hızını ve esnekliğini çoğu zaman yansıtmaz. (III) Karşılıklı konuşma ise öğrenciyi beklenmedik sorulara anında yanıt vermeye zorlar. (IV) Türkçe, eklemeli bir dil olarak sözcük türetmede oldukça zengindir. (V) Bu zorlanma, zamanla kişinin dili düşünmeden kullanabilmesini sağlar.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
+        '(I) Bir dili öğrenmenin en etkili yollarından biri, o dili konuşan insanlarla düzenli iletişim kurmaktır. (II) Ders kitaplarındaki kalıplar, gündelik konuşmanın hızını ve esnekliğini çoğu zaman yansıtmaz. (III) Karşılıklı konuşma ise öğrenciyi beklenmedik sorulara anında yanıt vermeye zorlar. (IV) Dil bilgisi kurallarının hangi yaşta öğretilmesi gerektiği ise eğitimciler arasında tartışmalıdır. (V) Bu zorlanma, zamanla kişinin dili düşünmeden kullanabilmesini sağlar.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
         {
             'A': 'I',
             'B': 'II',
@@ -859,11 +859,11 @@ _PATCHES = {
             'E': 'V',
         },
         'D',
-        "Parça dil öğreniminde karşılıklı konuşmanın yararını anlatıyor. IV. cümle Türkçenin yapısına geçerek akışı bozuyor; V. cümledeki 'Bu zorlanma' da III. cümleye bağlanıyor.",
+        'Parça, dil öğreniminde karşılıklı konuşmanın yararını anlatıyor. IV. cümle dil bilgisinin hangi yaşta öğretileceğine geçerek akışı bozuyor; V. cümledeki “bu zorlanma” sözü de III. cümleye bağlanıyor.',
     ),
     # düzey 3
     '0065': patch(
-        '(I) Bu nedenle sabah saatlerinde yapılan sulama hem tasarruf sağlar hem de bitkiyi korur. (II) Bahçe sulamasında en sık yapılan hata, suyu günün en sıcak saatlerinde vermektir. (III) Akşam sulaması ise yaprakların uzun süre ıslak kalmasına ve mantar hastalıklarına yol açabilir. (IV) Öğle güneşinde verilen suyun önemli bir kısmı köklere ulaşmadan buharlaşır. (V) Sabah serinliğinde verilen su ise toprağa yavaşça işler ve gün boyu bitkinin ihtiyacını karşılar.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın dördüncü cümlesi hangisi olur?',
+        '(I) Bu nedenle sabah saatlerinde yapılan sulama hem tasarruf sağlar hem de bitkiyi korur. (II) Bahçe sulamasında en sık yapılan hata, suyu günün en sıcak saatlerinde vermektir. (III) Suyu akşama bırakmak da çözüm değildir; yapraklar uzun süre ıslak kalır, mantar hastalıkları ortaya çıkabilir. (IV) Öğle güneşinde verilen suyun önemli bir kısmı köklere ulaşmadan buharlaşır. (V) Her iki sakıncadan da uzak olan sabah serinliğinde ise su toprağa yavaşça işler ve gün boyu bitkinin ihtiyacını karşılar.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın dördüncü cümlesi hangisi olur?',
         {
             'A': 'I',
             'B': 'II',
@@ -872,7 +872,7 @@ _PATCHES = {
             'E': 'V',
         },
         'E',
-        "Sıralama II-IV-III-V-I'dir: hata tanıtılır, öğle sulamasının sakıncası, akşam sulamasının sakıncası, sabah sulamasının yararı ve 'Bu nedenle' ile sonuç gelir. Dördüncü cümle V'tir.",
+        "Sıralama II-IV-III-V-I'dir: II. cümle hatayı tanıtır, IV. cümle öğle sulamasının sakıncasını açıklar. III. cümledeki “akşama bırakmak da” sözü ikinci sakıncayı ekler. V. cümledeki “her iki sakıncadan da uzak” sözü bu ikisinden sonra gelmek zorundadır; I. cümle sonucu bildirir. Dördüncü cümle V'tir.",
     ),
     # düzey 3
     '0066': patch(
@@ -889,7 +889,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0067': patch(
-        '(I) Böylece okul bahçesi, ders saatleri dışında da mahalleye açık bir alana dönüştü. (II) Okulun boş duran bahçesi uzun süre yalnızca teneffüslerde kullanılıyordu. (III) Okul yönetimi, velilerle birlikte bahçeye bir sebze tarhı ve oturma alanı yapmaya karar verdi. (IV) Hafta sonları öğrencilerle birlikte gelen aileler, tarhların bakımını sırayla üstlendi. (V) Bu deneyim, küçük bir düzenlemenin bir mekânın işlevini nasıl değiştirebileceğini gösteriyor.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın üçüncü cümlesi hangisi olur?',
+        '(I) Ailelerin bu ilgisi sayesinde bahçe, ders saatleri dışında da mahalleye açık bir alana dönüştü. (II) Okulun boş duran bahçesi uzun süre yalnızca teneffüslerde kullanılıyordu. (III) Okul yönetimi, velilerle birlikte bahçeye bir sebze tarhı ve oturma alanı yapmaya karar verdi. (IV) Hafta sonları öğrencilerle birlikte gelen aileler, tarhların bakımını sırayla üstlendi. (V) Bu deneyim, küçük bir düzenlemenin bir mekânın işlevini nasıl değiştirebileceğini gösteriyor.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın üçüncü cümlesi hangisi olur?',
         {
             'A': 'I',
             'B': 'II',
@@ -898,7 +898,7 @@ _PATCHES = {
             'E': 'V',
         },
         'D',
-        "Sıralama II-III-IV-I-V'tir: eski durum, karar, uygulama, 'Böylece' ile ortaya çıkan sonuç ve genel yargı. Üçüncü cümle IV'tür.",
+        "Sıralama II-III-IV-I-V'tir: eski durum, okulun kararı ve ailelerin bakımı üstlenmesi. I. cümledeki “ailelerin bu ilgisi” sözü IV. cümleye bağlandığından ondan sonra gelir; V. cümle deneyimden genel bir sonuç çıkarır. Üçüncü cümle IV'tür.",
     ),
     # düzey 3
     '0068': patch(
@@ -967,7 +967,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0073': patch(
-        'Kâğıt kitap, okura sayfalar arasında rahatça gidip gelme ve kenarına not alma imkânı verir. Elektronik kitap ise yüzlerce eseri tek bir cihazda taşımayı ve yazı boyutunu dilediğince ayarlamayı mümkün kılar. Biri dokunma ve sahiplenme duygusuyla, öteki pratikliğiyle öne çıkar. Kâğıt kitap uzun ekran okumasının yarattığı göz yorgunluğuna yol açmazken elektronik kitap, uzun yolculuklarda çantayı ağırlaştırmadan bir kitaplığı yanınızda taşımanızı sağlar.\n\nBu parçada düşünceyi geliştirmek için ağırlıklı olarak aşağıdakilerden hangisine başvurulmuştur?',
+        'Kâğıt kitapta sayfalar arasında gidip gelir, kenara notlar düşeriz. Elektronik kitapta pek çok yapıt tek bir cihaza sığar, yazının boyutu istendiği gibi ayarlanır. İlkinde kitaba dokunmanın ve ona sahip olmanın tadı vardır; ikincisi uzun yolculuklarda çantayı hafifletir. Gözü çabuk yorulanlar ilkinden, sık yolculuk edenler ikincisinden kolay kolay vazgeçemez.\n\nBu parçada düşünceyi geliştirmek için ağırlıklı olarak aşağıdakilerden hangisine başvurulmuştur?',
         {
             'A': 'Karşılaştırma',
             'B': 'Tanımlama',
@@ -976,7 +976,7 @@ _PATCHES = {
             'E': 'Benzetme',
         },
         'A',
-        'Parça kâğıt kitapla elektronik kitabın özelliklerini karşılaştırıyor.',
+        'Kâğıt kitap ile elektronik kitap; kullanım kolaylığı, taşınabilirlik ve okur tercihi bakımından yan yana getirilmiş, farkları gösterilmiştir. Düşünce karşılaştırmayla geliştirilmiştir. Kavram tanımı, aktarılan söz, sayısal veri ya da benzetme yoktur.',
     ),
     # düzey 3
     '0074': patch(
@@ -1006,7 +1006,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0076': patch(
-        'Sabahın ilk ışıkları limana vurduğunda kayıklar, durgun suyun üstünde hafifçe sallanıyordu. Rıhtım boyunca dizilmiş ağların arasından tuz ve yosun kokusu yükseliyor, martılar balıkçıların başında halkalar çiziyordu. Uzakta, sisin içinden adanın gri silueti belli belirsiz seçiliyordu. İskelenin ucundaki yaşlı balıkçı, kırışık elleriyle ağlarını sabırla örüyor, arada bir başını kaldırıp ufka bakıyordu.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
+        'Sabahın ilk ışıkları limana vurduğunda kayıklar, durgun suyun üstünde hafifçe sallanıyordu. Rıhtım boyunca dizilmiş ağların arasından tuz ve yosun kokusu yükseliyor, martılar balıkçıların başında halkalar çiziyordu. Uzakta, sisin içinden adanın gri silüeti belli belirsiz seçiliyordu. İskelenin ucundaki yaşlı balıkçı, kırışık elleriyle ağlarını sabırla örüyor, arada bir başını kaldırıp ufka bakıyordu.\n\nBu parçanın anlatımında aşağıdakilerden hangisi ağır basmaktadır?',
         {
             'A': 'Öyküleme',
             'B': 'Açıklama',
@@ -1015,7 +1015,7 @@ _PATCHES = {
             'E': 'Söyleşi',
         },
         'D',
-        'Parça limanı renk, koku, ses ve görüntü ayrıntılarıyla göz önünde canlandırıyor; betimleme ağır basıyor.',
+        'Parça, limanı renk, koku ve görüntü ayrıntılarıyla göz önünde canlandırıyor; betimleme ağır basıyor.',
     ),
     # düzey 2
     '0077': patch(
@@ -1045,29 +1045,29 @@ _PATCHES = {
     ),
     # düzey 3
     '0079': patch(
-        'Usta bir çömlekçinin elinde çamur, birkaç dakikada zarif bir vazoya dönüşür. İzleyene bu iş kolay görünür. Oysa o birkaç dakikanın ardında, yüzlerce kez çöken çamurlar ve yılların sabrı vardır. Ustanın parmakları, çamurun ne zaman direneceğini ne zaman teslim olacağını yıllar içinde öğrenmiştir. Kolay görünen her ustalık, görünmeyen uzun bir emeğin ürünüdür.\n\nBu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?',
+        'Usta bir çömlekçinin elinde çamur, birkaç dakikada zarif bir vazoya dönüşür. İzleyene bu iş kolay görünür. Oysa o birkaç dakikanın ardında, yüzlerce kez çöken çamurlar ve yılların sabrı vardır. Ustanın parmakları, çamurun ne zaman direneceğini, ne zaman teslim olacağını yıllar içinde öğrenmiştir. İzleyenin kolaylık sandığı şey, aslında o yılların parmaklarda bıraktığı izdir.\n\nBu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?',
         {
-            'A': 'Çömlekçilik kısa sürede öğrenilebilecek bir zanaattir.',
-            'B': 'Ustalık emekle kazanılır.',
-            'C': 'İzleyiciler ustaların işini çoğu zaman küçümser.',
-            'D': 'Çamurla çalışmak hem sabır hem de güçlü eller gerektiren zorlu bir iştir.',
-            'E': 'El sanatları günümüzde eskisi kadar ilgi görmemektedir.',
+            'A': 'Çamurla çalışmak, öteki el sanatlarından daha zordur.',
+            'B': 'Ustalığın ardında uzun süren bir emek vardır.',
+            'C': 'Zanaatlar ancak genç yaşta öğrenilebilir.',
+            'D': 'İzleyenler, ustaların emeğini bilerek küçümser.',
+            'E': 'Çömleğin değerini, kullanılan çamurun niteliği belirler.',
         },
         'B',
-        'Son cümle ana düşünceyi açıkça veriyor: kolay görünen ustalık uzun bir emeğe dayanır.',
+        'Parçada birkaç dakikada biten işin ardında yılların sabrı ve denemesi bulunduğu, kolaylık sanılan şeyin bu yılların izi olduğu anlatılıyor. İzleyenlerin işi kolay sandığı söylenir ama emeği bilerek küçümsedikleri söylenmez. Öğrenme yaşına, çamurun niteliğine ve öteki el sanatlarına değinilmez.',
     ),
     # düzey 3
     '0080': patch(
         'Bir yapıtı eleştirirken amaç onu küçümsemek değil, okura yapıtın güçlü ve zayıf yanlarını gösterebilmektir. İyi bir eleştirmen kişisel beğenisini gerekçeleriyle ortaya koyar ve okuru kendi yargısına ulaşması için donatır. Gerekçesiz övgü de gerekçesiz yergi de okura bir şey kazandırmaz. Bir eleştirinin değeri, eleştirmenin yapıtı beğenip beğenmemesinden çok, okurun yapıta yeni bir gözle bakmasını sağlayıp sağlamamasıyla ölçülür.\n\nBu parçada asıl vurgulanan düşünce aşağıdakilerden hangisidir?',
         {
-            'A': 'Eleştiri, gerekçelere dayanarak okuru aydınlatmalıdır.',
-            'B': 'Eleştirmenler yapıtların zayıf yanlarını öne çıkarmalıdır.',
-            'C': 'Okurlar eleştirmenlerin beğenilerini benimsemelidir.',
-            'D': 'Övgü, yergiden daha yararlı bir eleştiri biçimidir.',
-            'E': 'Eleştirmen kişisel beğenisini yazısına yansıtmamalıdır.',
+            'A': 'Eleştirinin değeri, okura gerekçeli ve yeni bir bakış kazandırmasına bağlıdır.',
+            'B': 'Gerekçesi gösterilmeyen övgü, okura gerekçesiz yergiden daha çok zarar verir.',
+            'C': 'Eleştirmen, yapıtın zayıf yanlarından çok güçlü yanları üzerinde durmalıdır.',
+            'D': 'Eleştiri, okurun hangi yapıtları okuyacağını belirlemeyi amaçlamalıdır.',
+            'E': 'Eleştirmen, yapıtı değerlendirirken kişisel beğenisini okurdan gizlemelidir.',
         },
         'A',
-        'Parça eleştirinin değerini gerekçeye ve okura kazandırdığına bağlıyor; gerekçesiz övgü ve yergi reddediliyor.',
+        'Parça, eleştirinin değerini beğeniye değil, gerekçeye ve okurun yapıta yeni bir gözle bakmasına bağlıyor. Yapıtın güçlü ve zayıf yanları birlikte anılır; eleştirmenin beğenisini gizlemesi değil, gerekçelendirmesi istenir. Gerekçesiz övgü ile yergi eşit biçimde yararsız sayılır; okura okuyacağı yapıtı seçtirmekten söz edilmez.',
     ),
     # düzey 3
     '0081': patch(
@@ -1102,24 +1102,24 @@ _PATCHES = {
             'A': 'Glikojen kaslarda enerji kaynağı olarak kullanılır.',
             'B': 'Depoların tükenmesi ani bir halsizliğe yol açabilir.',
             'C': 'Sporcular bu halsizliği adlandırmak için özel bir deyim kullanır.',
-            'D': 'Koşucular yarıştan önce karbonhidratı azaltır.',
+            'D': 'Glikojen depoları, yarışın son kilometrelerinde dolmaya başlar.',
             'E': 'Beslenme, yarış performansını etkileyebilir.',
         },
         'D',
-        'Parçaya göre koşucular yarış öncesinde karbonhidrat ağırlıklı beslenir; tüketimi azalttıkları söylenemez.',
+        'Parçaya göre glikojen depoları yarıştan önceki günlerde doldurulur, son kilometrelerde ise tükenir; bu depoların son kilometrelerde dolmaya başladığı söylenemez. Glikojenin enerji kaynağı olduğu, tükenmenin halsizliğe yol açtığı ve buna “duvara çarpmak” dendiği parçada geçer; beslenmenin yarışı etkilediği de bunlardan çıkarılır.',
     ),
     # düzey 3
     '0084': patch(
-        "Çay, Türkiye'ye 20. yüzyılın başlarında Doğu Karadeniz'deki deneme üretimleriyle girdi. Bölgenin bol yağışlı iklimi ve asitli toprağı çay tarımına çok elverişliydi. Kısa sürede yaygınlaşan çay, bugün gündelik hayatın vazgeçilmez içeceği; misafir ağırlamanın ve sohbetin simgesi. Rize başta olmak üzere bölgedeki pek çok ailenin geçimi bugün çay tarımına ve çay fabrikalarına bağlıdır.\n\nBu parçada çayla ilgili aşağıdakilerden hangisine değinilmemiştir?",
+        "Çay tarımı, Türkiye'de Cumhuriyet döneminde Doğu Karadeniz'de yaygınlaştı. Bölgenin bol yağışlı iklimi ve asitli toprağı çay tarımına çok elverişliydi. Zamanla bütün ülkenin benimsediği çay, bugün gündelik hayatın vazgeçilmez içeceği; misafir ağırlamanın ve sohbetin simgesi. Rize başta olmak üzere bölgedeki pek çok ailenin geçimi bugün çay tarımına ve çay fabrikalarına bağlıdır.\n\nBu parçada çayla ilgili aşağıdakilerden hangisine değinilmemiştir?",
         {
-            'A': "Türkiye'ye geliş dönemine",
+            'A': "Türkiye'de tarımının yaygınlaştığı döneme",
             'B': 'Yetiştiği bölgeye',
             'C': 'İhracattaki payına',
             'D': 'Yetişmesi için uygun iklim ve toprak koşullarına',
             'E': 'Toplumsal hayattaki yerine',
         },
         'C',
-        'Parçada çayın geliş dönemi, bölgesi, iklim ve toprak koşulları ile sosyal hayattaki yeri anlatılıyor; ihracattan söz edilmiyor.',
+        'Parçada çay tarımının yaygınlaştığı dönem, yetiştiği bölge, iklim ve toprak koşulları ile çayın gündelik hayattaki yeri anlatılıyor; ihracattan söz edilmiyor.',
     ),
     # düzey 3
     '0085': patch(
@@ -1175,16 +1175,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0089': patch(
-        'Bir ülkenin yollarına, köprülerine ve limanlarına yapılan yatırımlar ilk bakışta yalnızca ulaşımı kolaylaştırır gibi görünür. Oysa iyi bir yol, köydeki üreticinin ürününü kente daha ucuza ulaştırmasını, bir fabrikanın hammaddeye daha hızlı erişmesini sağlar. ----\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?',
+        'Bir ülkenin yollarına, köprülerine ve limanlarına yapılan yatırımlar ilk bakışta yalnızca ulaşımı kolaylaştırır gibi görünür. Oysa iyi bir yol, köydeki üreticinin ürününü kente daha ucuza ulaştırmasını, bir fabrikanın ham maddeye daha hızlı erişmesini sağlar. ----\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?',
         {
-            'A': 'Köprü yapımında kullanılan malzemeler her geçen yıl pahalanmaktadır.',
-            'B': 'Kentlerde trafik sıkışıklığı giderek artmaktadır.',
-            'C': 'Bu yüzden altyapı yatırımları, ekonominin bütününe yayılan bir etki yaratır.',
-            'D': 'Limanlar deniz ticaretinin en eski yapılarındandır.',
-            'E': 'Köylerde üretim yapan kişi sayısı azalmaktadır.',
+            'A': 'Köydeki üreticiler bu nedenle ürünlerini kendi çevrelerinde satmayı yeğler.',
+            'B': 'Köprü ve liman yapımında kullanılan malzemeler ise her geçen yıl pahalanmaktadır.',
+            'C': 'Ulaşımdaki bu kolaylık, böylece ekonominin bütününe yayılan bir kazanca dönüşür.',
+            'D': 'Bu yatırımların etkisi, ulaşımı kolaylaştırmanın ötesine geçmez.',
+            'E': 'Yine de yeni yollar, kentlerdeki trafik sorununu çözmeye yetmemiştir.',
         },
         'C',
-        'Parça yol yatırımlarının etkisinin ulaşımla sınırlı kalmadığını anlatıyor; sona bu düşünceyi bağlayan sonuç cümlesi gelmelidir.',
+        'Parça, yatırımların yalnızca ulaşımı kolaylaştırır gibi göründüğünü, “oysa” üreticiye ve fabrikaya da yarar sağladığını anlatıyor. Sona, bu yararın ekonominin bütününe yayıldığını belirten cümle gelmelidir. Etkinin ulaşımla sınırlı kaldığı yargısı ve ürünlerin köy çevresinde satılması parçayla çelişir; malzeme fiyatı ile kent trafiği konuyu değiştirir.',
     ),
     # düzey 3
     '0090': patch(
@@ -1201,7 +1201,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0091': patch(
-        'Bir sözlük, sözcüklerin anlamlarını sıralayan bir kitaptan ibaret değildir. ---- Örneğin bir sözcüğün eski baskılarda yer alıp yenilerinde çıkarılması, o sözcüğün gündelik hayattan nasıl çekildiğini gösterir.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?',
+        'Bir sözlük, sözcüklerin anlamlarını sıralayan bir kitaptan ibaret değildir. ---- Örneğin bir sözcüğün eski baskılarda yer alıp yenilerinden çıkarılması, o sözcüğün gündelik hayattan nasıl çekildiğini gösterir.\n\nBu parçada boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?',
         {
             'A': 'Sözlükler genellikle alfabetik sıraya göre düzenlenir.',
             'B': 'İyi bir sözlük okullarda ders aracı olarak kullanılmalıdır.',
@@ -1229,14 +1229,14 @@ _PATCHES = {
     '0093': patch(
         '"Bir şiiri yazdıktan sonra çekmeceye koyar, aylar sonra yeniden okurum. O zaman artık şiirin yazarı değil, okuru olurum; fazla sözcükleri ancak o gözle görebilirim."\n\nBu sözleri söyleyen şair için aşağıdakilerden hangisi söylenebilir?',
         {
-            'A': 'Şiirlerini zaman geçtikten sonra eleştirel bir gözle düzeltir.',
-            'B': 'Şiirlerini yazdığı gün yayımlamayı tercih eder.',
-            'C': 'Okurların eleştirilerini önemsemez.',
-            'D': 'Uzun şiirleri kısa şiirlere yeğler.',
-            'E': 'Şiirlerinde sözcük seçimine özen göstermez.',
+            'A': 'Şiirlerini, aradan zaman geçtikten sonra eleştirel bir gözle okur.',
+            'B': 'Şiirlerinin ilk yazımdaki biçimini değiştirmekten kaçınır.',
+            'C': 'Şiirlerinde anlamdan çok ses uyumuna önem verir.',
+            'D': 'Şiirlerini yayımlamadan önce başkalarının görüşünü alır.',
+            'E': 'Şiirlerini yazarken okurun beklentilerini göz önünde tutar.',
         },
         'A',
-        'Şair, şiirini aylar sonra bir okur gözüyle okuyup fazla sözcükleri ayıkladığını söylüyor.',
+        'Şair, şiirini aylar sonra yazarı değil okuru gibi okuyup fazla sözcükleri gördüğünü söylüyor; yani kendi şiirine zaman geçtikten sonra eleştirel bakıyor. “Okuru olurum” sözü başka okurların beklentisini ya da görüşünü anlatmaz. Fazla sözcükleri araması, ilk biçimi değiştirmekten kaçınmadığını gösterir; ses uyumundan söz edilmez.',
     ),
     # düzey 3
     '0094': patch(
@@ -1253,7 +1253,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0095': patch(
-        "(I) Kapadokya'daki peri bacaları, volkanik tüflerin rüzgâr ve yağmurla aşınmasıyla oluşmuştur. (II) Bölgede kayalara oyulmuş çok sayıda kilise ve yerleşim yeri bulunur. (III) Gün doğumunda gökyüzünü dolduran balonlar, insanın içini ısıtan eşsiz bir manzara oluşturur. (IV) Göreme ve çevresi, 1985 yılında UNESCO Dünya Mirası Listesi'ne alınmıştır. (V) Yaz aylarında bölgeyi ziyaret eden turist sayısı artar.\n\nBu parçadaki numaralanmış cümlelerden hangisinde öznel bir yargı vardır?",
+        "(I) Selimiye Camisi, 16. yüzyılda Mimar Sinan tarafından Edirne'de yapılmıştır. (II) Yapının büyük kubbesini sekiz ayak taşır. (III) Caminin avlusundan içeri adım atan kişi, kentin bütün gürültüsünü unutur. (IV) Selimiye Camisi ve Külliyesi, 2011 yılında UNESCO Dünya Mirası Listesi'ne alınmıştır. (V) Kaynaklarda, Mimar Sinan'ın bu yapıyı ustalık eseri saydığı aktarılır.\n\nBu parçadaki numaralanmış cümlelerden hangisinde öznel bir yargı vardır?",
         {
             'A': 'I',
             'B': 'II',
@@ -1262,7 +1262,7 @@ _PATCHES = {
             'E': 'V',
         },
         'C',
-        "'İnsanın içini ısıtan eşsiz bir manzara' ifadesi kişisel duygu ve değerlendirme içerir; III. cümle özneldir. Diğerleri doğrulanabilir bilgilerdir.",
+        'İçeri giren kişinin kentin bütün gürültüsünü unuttuğu yargısı, herkes için geçerli olduğu kanıtlanamayacak kişisel bir izlenimdir; III. cümle özneldir. V. cümlede bir değerlendirme aktarılsa da bunun kaynaklarda yer aldığı denetlenebilir. Öteki cümleler yapım dönemi, kubbe ve UNESCO listesi hakkında bilgi verir.',
     ),
     # düzey 3
     '0096': patch(

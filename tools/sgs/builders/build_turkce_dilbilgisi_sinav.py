@@ -37,7 +37,7 @@ def patch(stem, options, answer, solution, ref='Türkçe - dil bilgisi'):
 _PATCHES = {
     # düzey 3
     '0001': patch(
-        '“Akşam olunca kuşlar dallardan aşağı süzüldü.”\n\nBu cümlede “aşağı” sözcüğü hangi türdeyse aşağıdaki cümlelerin hangisinde de aynı türde bir sözcük kullanılmıştır?',
+        '“Akşam olunca kuşlar dallardan aşağı süzüldü.”\n\nBu cümlede “aşağı” sözcüğü yer-yön zarfı olarak kullanılmıştır. Aşağıdaki cümlelerin hangisinde de bir yer-yön zarfı vardır?',
         {
             'A': 'Sınav günü sabahleyin erkenden kalkıp kahvaltımızı aceleyle yaptık.',
             'B': 'Zil çalar çalmaz çocuklar koşarak merdivenlerden yukarı çıktı.',
@@ -46,7 +46,7 @@ _PATCHES = {
             'E': 'Kütüphanede yukarıdaki rafta duran dosyayı bana uzatır mısın?',
         },
         'B',
-        "Ek almadan fiili yön bakımından niteleyen 'yukarı' yer-yön zarfıdır. 'Yukarıdaki' sıfat, 'aşağıya' ek aldığı için addır (dolaylı tümleç); 'sabahleyin, erkenden' zaman, 'çok' miktar zarfıdır.",
+        '“Yukarı çıktı” sözünde “yukarı”, ek almadan eylemin yönünü bildirdiği için yer-yön zarfıdır. “Aşağıya” yönelme eki aldığından ad görevindedir ve dolaylı tümleçtir; “yukarıdaki” ise “raf” adını niteleyen sıfattır. Öteki iki cümledeki zarflar zaman, durum ve miktar bildirir.',
     ),
     # düzey 2
     '0002': patch(
@@ -102,16 +102,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0006': patch(
-        '“Kar o kadar çok yağmıştı ki köy yolu günlerce açılamadı.”\n\nAşağıdaki cümlelerin hangisinde “ki” yukarıdaki cümledeki göreviyle kullanılmıştır?',
+        '“Bizim bahçemiz küçük, komşununki ise oldukça geniş.”\n\nBu cümledeki “-ki” eki, aşağıdaki cümlelerin hangisinde aynı görevde kullanılmıştır?',
         {
-            'A': 'Yarınki proje toplantısına bizim bölümden kimler katılacak?',
-            'B': 'Senin bisikletin güzelmiş ama benimki biraz daha yeni.',
-            'C': 'Masadaki kitap senin mi, yoksa kütüphaneden mi aldın?',
-            'D': 'Sabahki otobüsü kaçırınca işe yarım saat geç kaldım.',
-            'E': 'Gece boyunca öyle yorulmuştu ki eve gelir gelmez uyudu.',
+            'A': 'Masadaki dosyaları akşama kadar arşive kaldırmamız gerekiyor.',
+            'B': 'Bu yılki bütçe, önceki yıllara göre oldukça sınırlı tutuldu.',
+            'C': 'Karşı kıyıdaki ışıklar, sisin içinde güçlükle seçiliyordu.',
+            'D': 'Dünkü toplantıya bölüm müdürlerinin hiçbiri katılmadı.',
+            'E': "Senin önerin de güzel ama Elif'inki bana daha uygulanabilir geldi.",
         },
         'E',
-        "'Öyle ... ki' yapısındaki 'ki' iki cümleyi sonuç ilişkisiyle bağlayan bağlaçtır ve ayrı yazılır. Diğerlerinde '-ki' ilgi ekidir.",
+        "“Komşununki” sözünde “-ki”, “bahçe” adının yerini tutar; ilgi zamiridir. “Elif'inki” sözünde de “öneri” adının yerine geçmiştir. “Dünkü, masadaki, yılki, kıyıdaki” sözlerinde ise ek, ardından gelen adı niteleyen sıfatlar türetmiştir.",
     ),
     # düzey 2
     '0007': patch(
@@ -182,14 +182,14 @@ _PATCHES = {
     '0012': patch(
         'Aşağıdaki dizelerin hangisinde ünlü daralmasına uğramış bir sözcük vardır?',
         {
-            'A': 'Gönlüm hep seni arar',
-            'B': 'Sabah olunca güneş doğar',
-            'C': 'Yine bir rüzgâr esiyor dağlardan',
-            'D': 'Kuşlar uçar mavi göklerde',
-            'E': 'Gözlerim yolunu bekliyor her gün',
+            'A': 'Yürüyor bulutlar denize doğru',
+            'B': 'Esiyor dağlardan serin bir rüzgâr',
+            'C': 'Büyüyor içimde eski bir özlem',
+            'D': 'Susuyor kuşlar, kararıyor gök',
+            'E': 'Bekliyor kıyıda yorgun bir gemi',
         },
         'E',
-        "'Bekle-' fiiline '-yor' eki gelince sondaki 'e' ünlüsü daralır: bekliyor. 'Es-' ünsüzle bittiği için 'esiyor'da daralma yoktur.",
+        '“Bekle-” eylemine “-yor” eki gelince sondaki “e” ünlüsü daralıp “i” olur: bekliyor. “Yürü-” ve “büyü-” eylemleri dar ünlüyle bittiğinden, “es-, sus-, karar-” eylemleri ise ünsüzle bittiğinden bunlarda daralma yoktur.',
     ),
     # düzey 2
     '0013': patch(
@@ -314,12 +314,12 @@ _PATCHES = {
         {
             'A': 'Çocuklar okuldan sonra bahçede saklambaç oynadı.',
             'B': 'Seyirciler, maç bitince sevinçle sahaya koşuştu.',
-            'C': 'Kapı, sert esen rüzgârın etkisiyle birden açıldı.',
+            'C': 'Toplantı salonunun kapısı, görevli tarafından erkenden açıldı.',
             'D': 'Annem, düğüne gitmeden önce saçlarını özenle taradı.',
             'E': 'Öğretmen, ödevleri sınıf başkanına kontrol ettirdi.',
         },
         'B',
-        "'Koşuşmak' eylemin birlikte, topluca yapıldığını bildirir; işteş çatıdır. Diğerleri etken, edilgen ve ettirgen çatılıdır.",
+        '“Koşuşmak” eylemi, işin birden çok kişi tarafından topluca yapıldığını bildirir; işteş çatılıdır. “Oynadı” ve “taradı” etken, “görevli tarafından açıldı” edilgen, “kontrol ettirdi” ettirgen çatılıdır.',
     ),
     # düzey 2
     '0023': patch(
@@ -362,16 +362,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0026': patch(
-        'Bu hafta sonu kardeşimle sinemaya gideceğiz.\n\nAşağıdaki cümlelerden hangisi öge dizilişi bakımından yukarıdaki cümleyle özdeştir?',
+        'Ertesi sabah büyük bir heyecanla okula koştuk.\n\nAşağıdaki cümlelerden hangisi öge dizilişi bakımından yukarıdaki cümleyle özdeştir?',
         {
-            'A': 'Akşam olunca herkes evine döndü.',
-            'B': 'Sinemaya bu hafta sonu kardeşimle gideceğiz.',
-            'C': 'Yarın annemle pazara gideceğim.',
-            'D': 'Annem her gün pazara gider.',
-            'E': 'Geçen yıl biz de oraya gitmiştik.',
+            'A': 'Yolcular, gece yarısı sessizce gemiden indi.',
+            'B': 'Okula bu sabah her zamankinden daha erken geldim.',
+            'C': 'Toplantının ardından hızlı adımlarla bahçedeki konuklara yöneldi.',
+            'D': 'Geçen yaz dedem bana eski bir cep saati verdi.',
+            'E': 'Akşamları bütün aile dedemin geniş salonunda toplanırdı.',
         },
         'C',
-        "Verilen cümlede zarf tümleci (bu hafta sonu) - zarf tümleci (kardeşimle) - dolaylı tümleç (sinemaya) - yüklem sıralanmıştır; özne gizlidir. 'Yarın - annemle - pazara - gideceğim' aynı dizilişe sahiptir.",
+        'Verilen cümle zarf tümleci (ertesi sabah) - zarf tümleci (büyük bir heyecanla) - dolaylı tümleç (okula) - yüklem biçiminde dizilmiştir; özne gizlidir. “Toplantının ardından - hızlı adımlarla - bahçedeki konuklara - yöneldi” cümlesi de aynı dizilişte ve gizli öznelidir. “Bütün aile”, “dedem” ve “yolcular” açık öznedir; “Okula” ile başlayan cümlede ise dolaylı tümleç başa gelmiştir.',
     ),
     # düzey 3
     '0027': patch(
@@ -403,14 +403,14 @@ _PATCHES = {
     '0029': patch(
         'Aşağıdaki cümlelerden hangisi yalnızca özne ve yüklemden oluşmuştur?',
         {
-            'A': 'Kuşlar sabah erkenden uçuştu.',
-            'B': 'Çocuklar bahçede oynuyor.',
-            'C': 'Bütün kuşlar uçuştu.',
-            'D': 'Yolcular yavaşça indi.',
-            'E': 'Annem bize kek yaptı.',
+            'A': 'Haftalardır beklenen yağmur, dün gece yarısı başladı.',
+            'B': 'Kasabaya yeni atanan genç öğretmen, öğrencilerini çok sevdi.',
+            'C': 'Köyün en yaşlı çınarının altındaki taş çeşme kurudu.',
+            'D': 'Bahçedeki yaşlı kiraz ağacı, bu yıl erkenden çiçek açtı.',
+            'E': 'Fırtınada hasar gören balıkçı tekneleri limana çekildi.',
         },
         'C',
-        "'Bütün kuşlar' sıfatla genişlemiş tek bir öznedir; cümlede başka öge yoktur. Diğer cümlelerde zarf tümleci, dolaylı tümleç ya da nesne bulunur.",
+        '“Köyün en yaşlı çınarının altındaki taş çeşme” söz öbeği tek bir ögedir, öznedir; “kurudu” yüklemdir. Öteki cümlelerde özne ve yüklemin yanında nesne (öğrencilerini), dolaylı tümleç (limana) ya da zarf tümleci (dün gece yarısı, bu yıl, erkenden) bulunur.',
     ),
     # düzey 3
     '0030': patch(
@@ -444,12 +444,12 @@ _PATCHES = {
         {
             'A': 'Senin için elimden gelen her şeyi yaparım, merak etme.',
             'B': 'Gece boyunca yağan yağmurdan dolayı maç ertelendi.',
-            'C': 'Bu konuyu yarın sabah sınıfta arkadaşlarınla konuşursun.',
+            'C': 'Bu konuyu yarın sabah sınıfta arkadaşlarına ayrıntılı biçimde anlatırsın.',
             'D': 'Akşama kadar onu durakta sabırla bekledik.',
             'E': 'Sen de tıpkı kardeşim gibi konuşuyorsun.',
         },
         'C',
-        "'İçin, kadar, gibi, dolayı' edattır. 'Bu konuyu yarın sabah sınıfta arkadaşlarınla konuşursun.' cümlesinde edat yoktur; '-la' bir ektir.",
+        '“Senin için”, “yağmurdan dolayı”, “akşama kadar” ve “kardeşim gibi” sözlerinde “için, dolayı, kadar, gibi” edattır. Konunun arkadaşlara anlatılacağını bildiren cümlede ise edat yoktur; “arkadaşlarına” sözcüğü yönelme eki almış bir addır.',
     ),
     # düzey 3
     '0033': patch(
@@ -625,13 +625,13 @@ _PATCHES = {
         '“Bir akşam eski dostum ansızın kapımı çaldı.”\n\nAşağıdaki cümlelerin hangisinde “bir” sözcüğü yukarıdaki cümledeki göreviyle kullanılmıştır?',
         {
             'A': 'Bir gün mutlaka bu kasabaya yeniden döneceğim.',
-            'B': 'Bu konuda hepimiz aynı fikirde biriz, tartışmaya gerek yok.',
+            'B': 'Bu konuda hepimiz biriz, uzun uzun tartışmaya gerek yok.',
             'C': 'Final maçını sadece bir puan farkla kaybettik.',
             'D': 'Sepette bir elma ile iki armut kalmıştı.',
-            'E': 'Konserin sonunda bütün salon bir ağızdan şarkı söyledi.',
+            'E': 'Olup biteni bir sen anladın, ötekiler bana hak vermedi.',
         },
         'A',
-        "'Bir gün' sözünde 'bir' sayı bildirmez, günü belirsiz olarak niteler; belgisiz sıfattır. 'Bir elma', 'bir puan' sayı sıfatıdır; diğerlerinde sıfat görevi yoktur.",
+        '“Bir akşam” ve “bir gün” sözlerinde “bir”, sayı bildirmeden adı belirsiz biçimde belirtir; belgisiz sıfattır. “Bir puan” ve “bir elma” sözlerinde sayı sıfatıdır. “Hepimiz biriz” sözünde yüklemdir ve “aynı görüşte” anlamına gelir; “bir sen anladın” sözünde ise “yalnız” anlamında zarftır.',
     ),
     # düzey 3
     '0047': patch(
@@ -804,16 +804,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0060': patch(
-        '“Bu yarışmada **kazananlar** ödüllerini cuma günü alacak.”\n\nBu cümlede kalın yazılmış sözcük hangi türdeyse aşağıdaki cümlelerin hangisinde de kalın yazılmış sözcük aynı türdedir?',
+        '“Bu yarışmada **kazananlar** ödüllerini cuma günü alacak.”\n\nBu cümledeki kalın yazılmış sözcük, adlaşmış bir sıfat-fiildir. Aşağıdaki cümlelerin hangisinde kalın yazılmış sözcük aynı özelliktedir?',
         {
-            'A': '**Okuyan** bir adım öndedir.',
-            'B': 'Kitapları **okuyarak** öğrendi.',
-            'C': '**Okumak** ona büyük keyif verir.',
-            'D': 'Bütün kitabı bir günde **okudu**.',
-            'E': '**Okuyan** öğrenciler sınavı kazandı.',
+            'A': 'Düzenli **çalışan**, bu tür sınavlarda bir adım öne geçer.',
+            'B': 'Sınavdan önceki bütün hafta kütüphanede **çalıştı**.',
+            'C': 'Düzenli **çalışmak**, insanı başarıya biraz daha yaklaştırır.',
+            'D': 'Düzenli **çalışan** adaylar, sınavda bir adım öne geçer.',
+            'E': 'Sınava aylar boyunca düzenli **çalışarak** hazırlandı.',
         },
         'A',
-        "'Okuyan bir adım öndedir' cümlesinde 'okuyan', 'okuyan kişi' anlamında adın yerini tutar; adlaşmış sıfat-fiildir. 'Okuyan öğrenciler'de sıfat-fiil, 'okuyarak' zarf-fiil, 'okumak' isim-fiil, 'okudu' çekimli fiildir.",
+        '“Kazananlar” sözü “kazanan kişiler” anlamında adın yerini tutar. “Düzenli çalışan … öne geçer” cümlesinde de “çalışan”, “çalışan kişi” yerine kullanılmış ve özne olmuştur. “Çalışan adaylar” sözünde sıfat-fiil bir adı niteler; “çalışmak” isim-fiil, “çalışarak” zarf-fiil, “çalıştı” çekimli eylemdir.',
     ),
 }
 

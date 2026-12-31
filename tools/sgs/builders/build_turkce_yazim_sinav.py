@@ -133,7 +133,7 @@ _PATCHES = {
             'A': 'Seni o kadar özledim ki her gün fotoğraflarına bakıp duruyorum...',
             'B': 'Ali... Ali... Neredesin, bütün bahçeyi aradım seni!',
             'C': 'Bir gün sana... Neyse, bunu şimdi konuşmanın zamanı değil.',
-            'D': '“...Ne mutlu Türküm diyene!” sözünü her törende yeniden hatırlarım.',
+            'D': "“...Ne mutlu Türk'üm diyene!” sözünü her törende yeniden hatırlarım.",
             'E': 'Pazardan domates, biber, patlıcan... ne bulduysak aldık.',
         },
         'E',
@@ -215,7 +215,7 @@ _PATCHES = {
             'E': 'Geçen yaz ailecek Karadeniz bölgesini baştan sona gezdik.',
         },
         'E',
-        'Coğrafi bölge adlarında her sözcük büyük harfle başlar: Karadeniz Bölgesi. Diğer cümlelerde unvan, bayram, eser ve cadde adları kurala uygun yazılmıştır.',
+        'Coğrafi bölge adlarında her sözcük büyük harfle başlar: Karadeniz Bölgesi. Diğer cümlelerde ünvan, bayram, eser ve cadde adları kurala uygun yazılmıştır.',
     ),
     # düzey 2
     '0015': patch(
@@ -225,10 +225,10 @@ _PATCHES = {
             'B': 'Yüklem tekil yapılarak',
             'C': "'bu' sözcüğü 'şu' yapılarak",
             'D': "'yerinde' sözcüğü atılarak",
-            'E': "'Herkes' sözcüğü çıkarılarak",
+            'E': "'kararı' sözcüğünün eki atılarak",
         },
         'B',
-        "'Herkes' tekil bir belgisiz zamirdir; yüklem 'buldu' biçiminde tekil olmalıdır.",
+        "'Herkes' tekil bir belgisiz zamirdir; yüklem de tekil olmalıdır: “Herkes bu kararı yerinde buldu.” Cümlenin öznesi vardır; “bu”, “yerinde” ve “kararı” sözcüklerinde ise bozukluk yoktur.",
     ),
     # düzey 3
     '0016': patch(
@@ -362,16 +362,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0026': patch(
-        'Aşağıdaki cümlelerin hangisinde unvanın yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde kişi adıyla birlikte kullanılan sözün yazımı yanlıştır?',
         {
-            'A': "Bu konuyu bir de muhasebeden Ahmet bey'e danışalım.",
-            'B': "Fatih Sultan Mehmet, İstanbul'u 1453 yılında fethetti.",
-            'C': 'Ayşe Hanım, rahatsızlığı nedeniyle toplantıya katılmadı.',
-            'D': 'Acil serviste Dr. Selim Kaya hastayı hemen muayene etti.',
-            'E': 'Konferansta Prof. Dr. Elif Arslan iklim değişikliği üzerine konuştu.',
+            'A': "Yaz tatilinde Bursa'daki Zehra Halamın evinde birkaç gün kaldık.",
+            'B': 'Acil servise getirilen hastayı önce Dr. Elif Arslan muayene etti.',
+            'C': 'Toplantının açılış konuşmasını Vali Ahmet Demir yaptı.',
+            'D': "Hazırlanan raporu imzalaması için Genel Müdür Selim Kaya'ya gönderdik.",
+            'E': "Nene Hatun'un adını taşıyan okul, bu yıl yeni binasına taşındı.",
         },
         'A',
-        "Özel adlardan sonra gelen saygı sözleri büyük harfle başlar: Ahmet Bey'e. Diğer unvanlar kurala uygun yazılmıştır.",
+        'Kişi adından sonra akrabalık bildirmek için kullanılan sözcükler küçük harfle başlar: Zehra halamın. Kişi adıyla kullanılan “Genel Müdür, Vali, Dr.” gibi ünvanlar büyük harfle yazılır. “Nene Hatun” adında ise “Nene” akrabalık bildirmez, lakabın parçasıdır; bu nedenle büyük harfle başlar.',
     ),
     # düzey 3
     '0027': patch(
@@ -440,16 +440,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0032': patch(
-        'Dünkü toplantıda üç karar alındı ( ) bütçe onaylandı ( ) yeni personel alınması kabul edildi ( ) şube açılışı ertelendi ( )\n\nBu parçada ayraçlarla ( ) belirtilen yerlere aşağıdaki noktalama işaretlerinden hangileri sırasıyla getirilmelidir?',
+        'Dünkü toplantıda üç konu ele alındı ( ) bütçe ( ) yeni personel alımı ve şube açılışı ( ) Bütçe kabul edildi ( ) öteki iki konu gelecek haftaya bırakıldı ( )\n\nBu parçada ayraçlarla ( ) belirtilen yerlere aşağıdaki noktalama işaretlerinden hangileri sırasıyla getirilmelidir?',
         {
-            'A': '(:) (;) (,) (.)',
-            'B': '(:) (,) (,) (.)',
-            'C': '(:) (,) (,) (...)',
-            'D': '(;) (,) (,) (.)',
-            'E': '(.) (,) (,) (.)',
+            'A': '(:) (;) (.) (,) (.)',
+            'B': '(:) (,) (.) (,) (.)',
+            'C': '(:) (,) (...) (,) (?)',
+            'D': '(;) (,) (.) (,) (.)',
+            'E': '(:) (,) (:) (,) (.)',
         },
         'B',
-        'Açıklama niteliğindeki sıralamadan önce iki nokta, sıralanan cümleler arasında virgül, cümle sonunda nokta kullanılır. Ayraçtan sonraki sözcük küçük harfle başladığı için ilk ayraca nokta gelemez.',
+        'Ele alınan konular açıklanacağı için ilk yere iki nokta, sıralanan konular arasına virgül, tamamlanan cümlenin sonuna nokta gelir. “Bütçe kabul edildi” ile “öteki iki konu gelecek haftaya bırakıldı” sıralı cümlelerdir; aralarına virgül, sona nokta konur.',
     ),
     # düzey 2
     '0033': patch(
@@ -559,14 +559,14 @@ _PATCHES = {
     '0041': patch(
         '“Sınavı kazanmak için yaklaşık iki yıla yakın çalıştı.” cümlesindeki anlatım bozukluğunun benzeri aşağıdakilerin hangisinde vardır?',
         {
-            'A': 'Proje hazırlandı ve kurula sundu.',
-            'B': 'Kesinlikle yarın gelebilirim.',
-            'C': 'Tahminen yüz kişi kadar geldi.',
-            'D': 'Sen ve ben bu işi başaracaksınız.',
-            'E': 'Kitabı sevdi ve sık sık bahsetti.',
+            'A': 'Yarınki toplantıya kesinlikle ben de katılabilirim.',
+            'B': 'Çocukluk arkadaşını çok severdi ama hiç güvenmezdi.',
+            'C': 'Selden sonra köyde tahminen elli hane kadar kalmıştı.',
+            'D': 'Hazırlanan proje geçen hafta bitirildi ve kurula sundu.',
+            'E': 'Dün akşam toplantıya hiç kimse gelmedi, evde kaldı.',
         },
         'C',
-        "Verilen cümlede 'yaklaşık' ile 'yakın' aynı anlamı karşılar (gereksiz sözcük). Benzer bozukluk 'tahminen' ile 'kadar' sözlerinin birlikte kullanıldığı cümlededir.",
+        'Verilen cümlede “yaklaşık” ile “yakın” aynı anlamı karşılar; biri gereksizdir. “Tahminen elli hane kadar” sözünde de “tahminen” ile “kadar” aynı anlamı yineler. Öteki cümlelerdeki bozukluklar; yüklemler arasındaki çatı uyumsuzluğu, “kesinlikle” ile “katılabilirim” arasındaki çelişki, “ona” tümlecinin ve “herkes” öznesinin eksikliğidir.',
     ),
     # düzey 2
     '0042': patch(
@@ -611,14 +611,14 @@ _PATCHES = {
     '0045': patch(
         'Aşağıdaki cümlelerin hangisinde kalın yazılmış sözün yazımında büyük harflerle ilgili bir yanlışlık yapılmıştır?',
         {
-            'A': '**Ayşe Hanım** rahatsızlığı nedeniyle bugün işe gelmedi.',
-            'B': '**Türk Dil Kurumu** güncellenmiş sözlüğünü geçen ay yayımladı.',
-            'C': 'Bu yaz **Ege Denizi** kıyısındaki küçük bir kasabada tatil yaptık.',
-            'D': '**Van Gölü** çevresinde arkadaşlarımızla iki gün kamp kurduk.',
-            'E': '**Ramazan bayramı** yaklaşırken çarşılar alışveriş yapanlarla doldu.',
+            'A': '**Türk Dil Kurumu** güncellenen sözlüğünü yayımladı.',
+            'B': 'Bu yaz **Ege Denizi** kıyısında küçük bir kasabada kaldık.',
+            'C': 'Ay tutulmasında **Dünya**, Güneş ile Ay arasına girer.',
+            'D': '**Ramazan Bayramı** yaklaşırken çarşılar kalabalıklaştı.',
+            'E': 'Perdeyi açar açmaz **Güneş** odanın her köşesine doldu.',
         },
         'E',
-        "Bayram adlarındaki her sözcük büyük harfle başlar: Ramazan Bayramı. Kurum, göl, deniz adları ve özel ada eklenen 'Hanım' unvanı doğru yazılmıştır.",
+        '“Güneş, dünya, ay” sözcükleri gök bilimi terimi olarak kullanıldığında büyük harfle başlar, bunun dışında küçük harfle yazılır. Odaya dolan güneş ışığından söz edildiği için “güneş” yazılmalıdır. Ay tutulmasının anlatıldığı cümlede sözcükler terimdir; bayram, kurum ve deniz adları da kurala uygundur.',
     ),
     # düzey 3
     '0046': patch(
@@ -813,7 +813,7 @@ _PATCHES = {
             'E': "Uzun yolculuğun ardından Ankara'ya akşam saatlerinde vardık.",
         },
         'B',
-        'Kurum, kuruluş ve kuruluş adlarına gelen ekler kesmeyle ayrılmaz: Türk Dil Kurumunun. Kısaltmalara, sayılara, kişi ve yer adlarına gelen ekler ise kesmeyle ayrılır.',
+        'Kurum, kuruluş ve kurul adlarına gelen ekler kesmeyle ayrılmaz: Türk Dil Kurumunun. Kısaltmalara, sayılara, kişi ve yer adlarına gelen ekler ise kesmeyle ayrılır.',
     ),
 }
 

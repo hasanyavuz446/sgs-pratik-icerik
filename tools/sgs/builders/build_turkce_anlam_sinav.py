@@ -63,16 +63,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0003': patch(
-        '"Onun **soğuk** tavırları herkesi rahatsız ediyordu." cümlesindeki "soğuk" sözcüğüyle aşağıdakilerden hangisinde "soğuk" aynı anlamda kullanılmıştır?',
+        '“Onun **soğuk** tavırları herkesi rahatsız ediyordu.”\n\nBu cümledeki “soğuk” sözcüğü, aşağıdaki cümlelerin hangisinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Bu kış o kadar **soğuk** günler yaşadık ki göl kıyısından ortasına kadar dondu.',
-            'B': 'Yıllar sonra karşılaştığımız eski komşumuz, bize nedense oldukça **soğuk** davrandı.',
-            'C': 'Uzun koşunun ardından buzdolabındaki **soğuk** ayranı bir dikişte içti.',
-            'D': 'Kuzeyden esen **soğuk** rüzgâr yüzünden o gün çocukları dışarı çıkarmadık.',
-            'E': 'Sabahları uykusunu açmak için yüzünü **soğuk** suyla yıkamayı alışkanlık edinmişti.',
+            'A': 'Uzun koşunun ardından buzdolabındaki **soğuk** ayranı bir dikişte bitirdi.',
+            'B': 'Yıllar sonra karşılaştığımız komşumuz, hâl hatır sorarken bile bize **soğuk** davrandı.',
+            'C': 'Kuzeyden esen **soğuk** rüzgâr yüzünden o gün çocukları dışarı çıkarmadık.',
+            'D': 'Ressam, son tablosunda mavi ve yeşil gibi **soğuk** renklere ağırlık vermiş.',
+            'E': 'Sunucunun **soğuk** esprileri, salondaki konukların hiçbirini güldürmeye yetmedi.',
         },
         'B',
-        'Örnek cümlede "soğuk", sevgisiz-ilgisiz, mesafeli tutum anlamıyla (mecaz) kullanılmıştır. Aynı anlam eski komşunun "soğuk davrandığı" cümlede vardır. Diğerlerinde sözcük ısı azlığı (gerçek anlam) bildirir.',
+        'Verilen cümlede “soğuk”, sevgi ve yakınlık göstermeyen, mesafeli anlamındadır; komşunun davranışını anlatan cümlede de bu anlam vardır. “Soğuk espri” güldürmeyen, tatsız espridir; “soğuk renk” mavi ve yeşil gibi renkleri adlandırır. Ayran ve rüzgâr için kullanıldığında sözcük, ısının düşük olduğunu bildirir.',
     ),
     # düzey 2
     '0004': patch(
@@ -128,29 +128,29 @@ _PATCHES = {
     ),
     # düzey 3
     '0008': patch(
-        '"Toplantıda herkes düşüncesini **açık** bir dille anlattı." cümlesindeki "açık" sözcüğüyle aşağıdakilerden hangisinde "açık" aynı anlamda kullanılmıştır?',
+        '“Öğretmen, karmaşık konuyu **açık** bir dille anlattı.”\n\nBu cümledeki “açık” sözcüğü, aşağıdaki cümlelerin hangisinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Sabah yağmur yağmasına rağmen öğleden sonra hava **açık** ve güneşli oldu.',
-            'B': 'Düğüne gitmek için üstüne **açık** renk bir gömlek ile lacivert bir ceket giymişti.',
-            'C': 'Odayı havalandırmak için açtığın kapıyı akşam **açık** bırakma, üşürüz.',
-            'D': 'İki şirket, yanlış anlaşılmaları önlemek için anlaşmayı **açık** sözlerle yazdı.',
-            'E': 'Mahalledeki fırın, bayram günlerinde de sabahın erken saatlerinde **açık** olur.',
+            'A': 'Eleştirilere **açık** bir yönetici olduğundan ekibi düşüncesini çekinmeden söylüyor.',
+            'B': 'Mahalledeki fırın, bayram günlerinde de sabahın erken saatlerinde **açık** olur.',
+            'C': 'Lacivert ceketinin altına **açık** renk bir gömlek giymiş, kravat takmamıştı.',
+            'D': 'Kılavuz o kadar **açık** yazılmıştı ki cihazı kimseden yardım almadan kurabildik.',
+            'E': 'Kurumdaki **açık** kadrolar için başvurular bu ayın sonuna kadar sürecek.',
         },
         'D',
-        'Örnek cümlede "açık", anlaşılır-net anlamındadır. Aynı anlam "açık, anlaşılır sözler" kullanımında vardır. Diğerlerinde sözcük kapalı olmayan, bulutsuz, faal ya da koyu olmayan renk anlamlarıyla geçmiştir.',
+        'Verilen cümlede “açık”, kolay anlaşılır anlamındadır; yardım almadan kullanılabilen kılavuz için de aynı anlam geçerlidir. Yönetici için “hoşgörüyle karşılayan”, gömlek için “koyu olmayan”, fırın için “çalışır durumda”, kadro için “boş, görevlisi olmayan” anlamı söz konusudur.',
     ),
     # düzey 2
     '0009': patch(
-        'Aşağıdaki cümlelerin hangisinde "göz" sözcüğü bir organ anlamı dışında kullanılmıştır?',
+        'Aşağıdaki cümlelerin hangisinde “göz” sözcüğü “görme organı” anlamında kullanılmıştır?',
         {
-            'A': 'Rüzgârlı havada yürürken **gözüne** bir toz kaçınca bir süre kenarda durdu.',
-            'B': 'Uykusuz geçen gecenin ardından yorgunluktan **gözleri** kıpkırmızı olmuştu.',
-            'C': 'Nöbetçi asker, sabaha kadar **gözlerini** bir an olsun kapatmadan bekledi.',
-            'D': 'Güneş tam karşıdan vurunca **gözlerini** kısarak uzaktaki tekneye baktı.',
-            'E': 'Kışlık giysileri yerleştirdikten sonra dolabın alt **gözüne** kitaplarını koydu.',
+            'A': 'İki **göz** odadan oluşan bu küçük evde dört çocuk büyütmüşler.',
+            'B': 'Köprünün orta **gözü**, geçen yılki selde büyük ölçüde zarar görmüştü.',
+            'C': 'Yamaçtaki **gözden** çıkan su, köyün bütün bahçelerini sulamaya yetiyor.',
+            'D': 'Kışlıkları kaldırdıktan sonra dolabın alt **gözüne** kitaplarını yerleştirdi.',
+            'E': 'Karanlığa alışamayan **gözü**, koridorda bir süre hiçbir şey seçemedi.',
         },
         'E',
-        'Diğer cümlelerde "göz" görme organını anlatır. "Dolabın gözü" ise bölme-çekmece anlamındadır; organ anlamı taşımadığından bu kullanım diğerlerinden ayrılır.',
+        'Karanlıkta bir şey seçemeyen “göz”, görme organıdır. Öteki cümlelerde sözcük; dolabın bölmesini, köprünün ayakları arasındaki açıklığı, suyun kaynağını ve evin odalarını anlatır.',
     ),
     # düzey 2
     '0010': patch(
@@ -219,55 +219,55 @@ _PATCHES = {
     ),
     # düzey 2
     '0015': patch(
-        '"O, konuşmasıyla değil, yaptıklarıyla saygı gördü." cümlesinden aşağıdakilerden hangisi çıkarılabilir?',
+        '“Kitap fuarı bu yıl da ilgi gördü ancak satışlar geçen yılki düzeyine ulaşamadı.”\n\nBu cümleden aşağıdakilerden hangisi kesin olarak çıkarılabilir?',
         {
-            'A': 'Kişi konuşmayı sevmez, her ortamda susmayı yeğlerdi.',
-            'B': 'Kişi, çevresindeki insanlarla ve olup bitenlerle ilgilenmezdi.',
-            'C': 'Kişi, çevresinden gerçek bir saygı görmemiştir.',
-            'D': 'Kişi, sözleriyle değil davranışlarıyla değer kazanmıştır.',
-            'E': 'Kişi, güzel ve etkili konuşmasıyla herkesçe tanınır.',
+            'A': 'Kitap fiyatları geçen yıla göre artmıştır.',
+            'B': 'Fuarın gelecek yıl yapılıp yapılmayacağı belli değildir.',
+            'C': 'Satışların düşmesi, ziyaretçi sayısının azalmasına bağlıdır.',
+            'D': 'Fuar, daha önceki yıllarda da ilgi görmüştür.',
+            'E': 'Fuara geçen yıl daha çok yayınevi katılmıştır.',
         },
         'D',
-        'Cümlede saygının kaynağı olarak konuşma değil, yapılan işler gösterilir. Doğru çıkarım, kişinin davranışlarıyla değer kazandığını belirten seçenektir; diğerleri cümleyle çelişir.',
+        '“Bu yıl da” sözü, fuarın daha önce de ilgi gördüğünü bildirir. Cümlede satışların geçen yılki düzeye ulaşamadığı söylenir; ancak bunun nedeni, kitap fiyatları, yayınevi sayısı ya da gelecek yılki fuar hakkında bilgi verilmez.',
     ),
     # düzey 3
     '0016': patch(
-        '"Bu filmi izlemek için sinemaya değil, **adeta bir yarışa gider gibi koştu**." cümlesinde altı çizili bölümle anlatılmak istenen aşağıdakilerden hangisidir?',
+        '“Genç yazar, ilk romanında **kendi sesini bulmak** yerine ustaların gölgesinde kalmış.”\n\nBu cümledeki altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir?',
         {
-            'A': 'Sinemanın çok uzak olduğu',
-            'B': 'Spor yapmayı çok sevdiği',
-            'C': 'Filmi izlemeyi aslında istemediği, gönülsüz davrandığı',
-            'D': 'Filme büyük bir heves ve acelesi olduğu',
-            'E': 'Filmin çoktan başladığı',
+            'A': 'Yapıtını sesli okuyarak yeniden düzenlemek',
+            'B': 'Düşüncelerini çekinmeden dile getirmek',
+            'C': 'Okurların beğenisini kısa sürede kazanmak',
+            'D': 'Kendine özgü bir anlatım oluşturmak',
+            'E': 'Yaşadıklarını romanına konu edinmek',
         },
         'D',
-        '"Yarışa gider gibi koşmak" benzetmesi, kişinin filme karşı büyük bir istek ve acele içinde olduğunu anlatır. Doğru seçenek, bu hevesi ve aceleyi belirten ifadedir.',
+        '“Ustaların gölgesinde kalmak” başkalarının etkisinden kurtulamamaktır. Bunun karşısına konan “kendi sesini bulmak” da yazarın kendine özgü bir anlatım, bir üslup oluşturması demektir. Öteki açıklamaların cümledeki karşıtlıkla ilgisi yoktur.',
     ),
     # düzey 2
     '0017': patch(
         'Bir durumu, olayı ya da özelliği olduğundan çok daha büyük veya etkili göstererek anlatıma güç katmaya abartma denir.\n\nAşağıdaki cümlelerin hangisinde abartma söz konusudur?',
         {
-            'A': 'Sınav haftası olduğu için bugün kütüphanede iki saat aralıksız çalıştım.',
-            'B': 'Sabah servisi kalabalık olduğundan otobüs durakta beş dakika fazla bekledi.',
-            'C': 'Kapıdan girer girmez o içten gülüşü bütün odayı aydınlatıyordu.',
-            'D': 'Kış yaklaştığı için çarşıya inip kendine kalın bir ceket satın aldı.',
-            'E': 'Ertelenen toplantı, yöneticilerin isteğiyle öğleden sonra yapıldı.',
+            'A': 'Eski evin pencereleri, sokaktan geçenleri sessizce izliyordu.',
+            'B': 'Sonbahar, parkın ağaçlarına sarı bir elbise giydirmişti.',
+            'C': 'Yolda öyle acıkmıştım ki bir fırın ekmeği tek başıma bitirebilirdim.',
+            'D': 'Gölün yüzeyi, sabahın ilk saatlerinde ayna gibi parlıyordu.',
+            'E': 'Bu kararı vermeden önce haftalarca ince eleyip sık dokudu.',
         },
         'C',
-        '"Gülüşün bütün odayı aydınlatması", gerçekte olamayacak bir durumu güçlü bir etki için söylemektir; bu abartmadır. Diğer cümleler olağan, gerçekçi bilgiler içerir.',
+        'Bir kişinin bir fırın ekmeği bitirebileceğini söylemesi, açlığı olduğundan çok büyük gösterir; bu abartmadır. Pencerelerin izlemesi ve sonbaharın elbise giydirmesi kişileştirme, gölün aynaya benzetilmesi benzetmedir. “İnce eleyip sık dokumak” ise titiz davranmayı anlatan bir deyimdir.',
     ),
     # düzey 2
     '0018': patch(
-        'Aşağıdaki cümlelerin hangisi hem neden hem sonuç bildiren bir yapıdadır?',
+        'Aşağıdaki cümlelerin hangisinde neden-sonuç ilişkisi vardır?',
         {
-            'A': 'Yarın sabah güneş doğmadan kalkıp köye doğru yola çıkacağız.',
-            'B': 'Küçük kardeşim, odasını her gün özenle toplar ve kitaplarını rafa dizerdi.',
-            'C': 'Denizin suyu, sabahki serin havaya rağmen bugün oldukça ılıktı.',
-            'D': 'Sınavdan önceki haftalarda düzenli çalıştığı için yüksek bir puan aldı.',
-            'E': 'Bu kitabı geçen yaz tatilinde, sahildeki küçük bir kafede okumuştum.',
+            'A': 'Haftalarca düzenli çalıştığı hâlde sınavdan beklediği puanı alamadı.',
+            'B': 'Her gün düzenli çalışırsan bu sınavdan yüksek bir puan alırsın.',
+            'C': 'Sınavdan yüksek bir puan almak için haftalarca düzenli çalıştı.',
+            'D': 'Haftalarca düzenli çalıştığı için sınavdan yüksek bir puan aldı.',
+            'E': 'Sınav bitince arkadaşlarıyla okulun arka bahçesinde buluştu.',
         },
         'D',
-        'Cümlede "düzenli çalışmak" neden, "yüksek puan almak" sonuçtur; "...için" bağlacı neden-sonuç ilişkisi kurar. Diğer cümlelerde böyle bir neden-sonuç bağı bulunmaz.',
+        '“Çalıştığı için” sözü, yüksek puanın nedenini bildirir. “Almak için” yapısında “için” edatı amaç bildirir. “Çalıştığı hâlde” karşıtlık, “çalışırsan” koşul, “bitince” ise zaman ilişkisi kurar.',
     ),
     # düzey 3
     '0019': patch(
@@ -297,7 +297,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0021': patch(
-        "I. Bu yıl domatesler çok **tuttu**.\nII. Çocuk annesinin elini sıkıca **tuttu**.\nIII. Ankara'dan Konya'ya yolculuk üç saat **tuttu**.\nIV. Kar yağdı ama yere **tutmadı**.\nV. Yaşlı adamın kolunu **tutup** karşıya geçirdi.\n\nNumaralanmış cümlelerde kalın yazılmış sözcük kaç farklı anlamda kullanılmıştır?",
+        "I. Yönetmenin son filmi, izleyiciler arasında çok **tuttu**.\nII. Çocuk, annesinin elini sıkıca **tuttu**.\nIII. Ankara'dan Konya'ya yolculuk üç saat **tuttu**.\nIV. Dün gece yağan kar **tutmadı**, sabaha eriyip gitti.\nV. Yaşlı adamın kolunu **tutup** karşıya geçirdi.\n\nNumaralanmış cümlelerde kalın yazılmış sözcük kaç farklı anlamda kullanılmıştır?",
         {
             'A': 'İki',
             'B': 'Dört',
@@ -306,33 +306,33 @@ _PATCHES = {
             'E': 'Beş',
         },
         'B',
-        "I'de 'verim vermek, iyi sonuç vermek', II ve V'te 'elle kavramak', III'te 'sürmek, zaman almak', IV'te 'yere yerleşmek, birikmek' anlamındadır. II ile V aynı anlamda olduğundan dört farklı anlam vardır.",
+        'I. cümlede “beğenilmek, ilgi görmek”; II ve V. cümlelerde “elle kavramak”; III. cümlede “sürmek, zaman almak”; IV. cümlede “erimeden yerde kalmak” anlamı vardır. II ile V aynı anlamda olduğundan sözcük dört farklı anlamda kullanılmıştır.',
     ),
     # düzey 3
     '0022': patch(
-        '"Uzun yıllar sonra memleketine dönünce **köklü** bir değişimle karşılaştı." cümlesindeki "köklü" sözcüğünün anlamı aşağıdakilerden hangisidir?',
+        '“Yıllar sonra döndüğü kasabada **köklü** bir değişimle karşılaştı.”\n\nBu cümledeki “köklü” sözcüğünün anlamı aşağıdakilerden hangisidir?',
         {
-            'A': 'Beklenmedik biçimde gelişen',
-            'B': 'Geçici ve yüzeysel olan',
-            'C': 'Temelden ve esaslı biçimde',
-            'D': 'Başkalarınca yönlendirilen',
-            'E': 'Yavaş yavaş ilerleyen',
+            'A': 'Herkesçe benimsenen',
+            'B': 'Eskiye dayanan, geçmişi olan',
+            'C': 'Temele inen, esaslı',
+            'D': 'Birdenbire ortaya çıkan',
+            'E': 'Yavaş yavaş gerçekleşen',
         },
         'C',
-        '"Köklü değişim", yüzeyde kalmayan, temele inen, esaslı bir değişimi anlatır. "Geçici ve yüzeysel" seçeneği tam karşıt anlamı verdiğinden yanlıştır; diğerleri de sözcüğün anlamını karşılamaz.',
+        '“Köklü değişim”, yüzeyde kalmayan, temele inen, esaslı değişimdir. “Köklü” sözcüğü “köklü bir aile” örneğinde “eskiye dayanan, geçmişi olan” anlamına gelir; ancak bu cümlede değişimin niteliğini anlatır.',
     ),
     # düzey 2
     '0023': patch(
-        '"Yeni müdür, işleri kısa sürede **yoluna koydu**." cümlesindeki altı çizili deyimin anlamı aşağıdakilerden hangisidir?',
+        '“Yeni müdür, işleri kısa sürede **yoluna koydu**.”\n\nAşağıdaki cümlelerin hangisinde altı çizili deyim, bu cümledeki deyime anlamca en yakındır?',
         {
-            'A': 'Bir işi sürekli ertelemek',
-            'B': 'Yolculuğa hazırlık yapmak',
-            'C': 'Karışıklığı düzene sokmak',
-            'D': 'Bir işi başkasına devretmek',
-            'E': 'Herkesle tartışmaya girmek',
+            'A': 'Gecikmenin büyüdüğünü görünce kurul, sonunda duruma **el koydu**.',
+            'B': 'Sorumluluk almaktan çekindiği için bu işte de **yan çizdi**.',
+            'C': 'Yıllardır karmakarışık duran arşivi iki haftada **hâle yola koydu**.',
+            'D': 'Kimsenin üstlenmediği o güç işin tek başına **altından kalktı**.',
+            'E': 'Raporu zamanında yetiştirmek için bütün ekip **kolları sıvadı**.',
         },
         'C',
-        '"Yoluna koymak" deyimi, aksayan ya da karışık bir işi düzene sokmak, yolunda gitmesini sağlamak demektir. Bu nedenle doğru karşılık "karışık bir durumu düzene sokmak"tır.',
+        '“Yoluna koymak” ve “hâle yola koymak” deyimleri, karışık ya da aksayan bir işi düzene sokmayı anlatır. “El koymak” bir işi yetkisi altına almak, “kolları sıvamak” işe girişmek, “altından kalkmak” güç bir işi başarmak, “yan çizmek” ise işten kaçınmaktır.',
     ),
     # düzey 3
     '0024': patch(
@@ -349,68 +349,68 @@ _PATCHES = {
     ),
     # düzey 2
     '0025': patch(
-        '"Sütten ağzı yanan yoğurdu üfleyerek yer." atasözünün anlamı aşağıdakilerden hangisidir?',
+        '“Sütten ağzı yanan yoğurdu üfleyerek yer.” atasözüyle anlatılmak istenen aşağıdakilerden hangisidir?',
         {
-            'A': 'Herkes kendi çıkarını düşünür.',
-            'B': 'Küçük sorunlar zamanla büyür.',
-            'C': 'Zarar gören kişi daha temkinli olur.',
-            'D': 'Tecrübeli kişi her işin üstesinden gelir.',
-            'E': 'Emek verilmeyen işten sonuç alınmaz.',
+            'A': 'Deneyimli kişi, karşılaştığı güçlüklerin üstesinden kolayca gelir.',
+            'B': 'Zarar gören kişi, uğradığı zararı başkalarına da yaşatmak ister.',
+            'C': 'Zarar gören kişi, benzer durumlarda gereğinden çok temkinli davranır.',
+            'D': 'Acele eden kişi, yaptığı işten beklediği sonucu alamaz.',
+            'E': 'Tedbirsiz davranan kişi, er geç büyük bir zararla karşılaşır.',
         },
         'C',
-        'Bu atasözü, bir olaydan zarar gören kişinin benzer durumlarda aşırı dikkatli, temkinli davrandığını anlatır. Doğru yorum, geçmiş zararın kişiyi temkinli kıldığını belirten seçenektir.',
+        'Atasözünde, sütten ağzı yanan kişinin sıcak olmayan yoğurdu bile üflediği söylenir; bir kez zarar görenin benzer durumlarda aşırı temkinli davrandığı anlatılır. Öteki yargılar tedbirsizlik, deneyim, acelecilik ve zararı başkasına yaşatma üzerinedir; atasözünün konusu bunlar değildir.',
     ),
     # düzey 2
     '0026': patch(
         'Bir yargının, dayandığı neden ya da kanıtla birlikte bildirilmesine gerekçeli anlatım denir.\n\nAşağıdaki cümlelerin hangisinde yargı gerekçesiyle birlikte verilmiştir?',
         {
-            'A': 'Yol, belediye ekiplerinin karı temizlemesinin ardından ulaşıma açıldı.',
-            'B': 'Fırtınanın ardından yolun yeniden kapanıp kapanmayacağını kimse bilmiyor.',
-            'C': 'Kış aylarında bu dağ yolundan geçmek isteyen sürücü sayısı oldukça azdır.',
-            'D': 'Bu dağ yolu kış aylarında genellikle kapanır, çünkü bölgeye çok kar yağar.',
-            'E': 'Belediye, kapanan yolu yarın sabah iş makineleriyle yeniden açmayı planlıyor.',
+            'A': 'Belediye, kapanan dağ yolunu yarın sabah iş makineleriyle açmayı planlıyor.',
+            'B': 'Kar yağışı bu hızla sürerse belediye, dağ yolunu akşam saatlerinde yeniden kapatacak.',
+            'C': 'Fırtınanın ardından dağ yolunun yeniden kapanıp kapanmayacağını kimse bilmiyor.',
+            'D': 'Bu dağ yolu kışın sık sık kapanır; bölgeye düşen kar, kimi günler iki metreyi bulur.',
+            'E': 'Dağ yolunun yarına kadar açılması için ekipler gece boyunca çalışmayı sürdürdü.',
         },
         'D',
-        "Gerekçeli yargıda bir yargı nedeniyle birlikte verilir. Yolun kapanması yargısının gerekçesi 'çünkü çok kar yağar' sözüyle belirtilmiştir.",
+        'Yolun kışın sık sık kapandığı yargısı, noktalı virgülden sonra gelen “kar iki metreyi bulur” bilgisiyle gerekçelendirilmiştir. Öteki cümlelerde koşul, amaç, belirsizlik ve plan bildirilir; bir yargının gerekçesi verilmez.',
     ),
     # düzey 2
     '0027': patch(
-        '"Ağır" sözcüğü aşağıdaki cümlelerin hangisinde "ölçülü, ağırbaşlı" anlamında kullanılmıştır?',
+        '“Ağır” sözcüğü aşağıdaki cümlelerin hangisinde “ölçülü, ağırbaşlı” anlamında kullanılmıştır?',
         {
-            'A': 'Toplantıda söylediği o **ağır** sözler, genç arkadaşımızı derinden kırdı.',
-            'B': 'Dedem geçen yıl **ağır** bir hastalık geçirdi ama şimdi oldukça iyi.',
-            'C': 'Tatil dönüşü valiz o kadar **ağırdı** ki merdivenlerden zor taşıdım.',
+            'A': 'Toplantıda söylediği **ağır** sözler, genç arkadaşımızı derinden kırdı.',
+            'B': 'Ustamız **ağır** bir adamdı; bir saatlik işi ancak akşama bitirirdi.',
+            'C': 'Dedem geçen yıl **ağır** bir hastalık geçirdi ama şimdi oldukça iyi.',
             'D': 'Gece yediğimiz **ağır** yemekler yüzünden sabaha kadar uyuyamadım.',
-            'E': 'Komşumuz Ahmet Bey, az konuşan, **ağır** ve oturaklı bir insandır.',
+            'E': 'Genç yaşına karşın **ağır** bir insandı; gereksiz yere tek söz etmezdi.',
         },
         'E',
-        '"Ağır, oturaklı insan" tamlamasında sözcük, davranışları ölçülü, ağırbaşlı anlamındadır. Diğerlerinde "ağır", tartıca fazla, ciddi/şiddetli ya da kırıcı anlamlarıyla geçmiştir.',
+        'Gereksiz yere konuşmayan kişi için kullanılan “ağır”, ölçülü ve ağırbaşlı demektir. Usta için “yavaş”, sözler için “kırıcı”, yemekler için “sindirimi güç”, hastalık için “tehlikeli, ciddi” anlamı söz konusudur.',
     ),
     # düzey 3
     '0028': patch(
         'Bir varlığı ya da kavramı, kendi adını kullanmadan onu tanıtan birkaç sözcükle anlatmaya dolaylama denir.\n\nAşağıdaki cümlelerin hangisinde bu anlatım biçimine başvurulmuştur?',
         {
-            'A': 'Altın fiyatları bu hafta yeniden yükselişe geçti.',
-            'B': 'Bölgenin ekonomisi büyük ölçüde pamuk üretimine dayanıyor.',
-            'C': 'Bölgenin ekonomisi büyük ölçüde beyaz altına dayanıyor.',
-            'D': 'Tarlada çalışanların sayısı her yıl biraz daha azalıyor.',
-            'E': 'Beyaz eşya üretimi geçen yıl belirgin biçimde arttı.',
+            'A': 'Toprak, bu ovada yaşayanlara her zaman cömert davrandı.',
+            'B': 'Meydandaki çınarlar, yüzyılların tanığı gibi duruyor.',
+            'C': 'Ovadaki köyler, geçimini yıllardır beyaz altından sağlıyor.',
+            'D': 'Altın fiyatları, faiz kararının ardından yükselişe geçti.',
+            'E': 'Beyaz eşya üretimi, geçen yıl belirgin biçimde arttı.',
         },
         'C',
-        "Dolaylama, bir kavramı onu çağrıştıran birden çok sözcükle anlatmaktır. 'Beyaz altın' pamuğu dolaylı yoldan anlatır. 'Beyaz eşya' ve 'altın fiyatları' kendi anlamlarıyla kullanılmıştır.",
+        '“Beyaz altın” sözüyle pamuk, adı söylenmeden anlatılmıştır; bu dolaylamadır. “Beyaz eşya” bir ürün grubunun kendi adıdır, “altın” gerçek anlamındadır. Toprağın cömert davranması kişileştirme, çınarların tanığa benzetilmesi ise benzetmedir.',
     ),
     # düzey 3
     '0029': patch(
-        '"Onun için para, mutluluğun tek **anahtarı**ydı." cümlesindeki "anahtar" sözcüğünün kullanımı aşağıdakilerden hangisiyle özdeştir?',
+        '“Onun için para, mutluluğun tek **anahtarı**ydı.”\n\nBu cümledeki “anahtar” sözcüğü, aşağıdaki cümlelerin hangisinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Tatile çıkmadan önce evin yedek **anahtarını** alt kattaki komşuya bıraktık.',
-            'B': 'Öğretmenimize göre her alanda başarının **anahtarı** sabırlı ve düzenli çalışmaktır.',
-            'C': 'Kontaktaki **anahtarı** çevirince eski arabanın motoru öksürerek çalıştı.',
-            'D': 'Babasının anahtarlığında farklı kapılara ait birçok **anahtar** vardı.',
-            'E': 'Okuldan dönünce evin **anahtarını** çantasında unuttuğunu fark etti.',
+            'A': 'Odanın ışık **anahtarı**, kapının hemen sağındaki duvardaydı.',
+            'B': 'Ona göre kalıcı başarının **anahtarı**, sabırla ve düzenli çalışmaktı.',
+            'C': 'Tesisatçı, paslanmış somunu İngiliz **anahtarıyla** güçlükle gevşetti.',
+            'D': 'Sınavın cevap **anahtarı**, kurumun internet sitesinde yayımlandı.',
+            'E': 'Evin yedek **anahtarını** her ihtimale karşı komşuya bıraktık.',
         },
         'B',
-        'Örnek cümlede "anahtar", bir sonuca ulaştıran yol-araç anlamında mecaz olarak kullanılmıştır. Aynı mecaz "başarının anahtarı" kullanımında vardır. Diğerlerinde sözcük gerçek anlamıyla (kilit açan araç) geçmiştir.',
+        'Verilen cümlede “anahtar”, istenen sonuca ulaştıran yol, araç anlamındadır; “başarının anahtarı” sözünde de bu anlam vardır. “Cevap anahtarı” doğru yanıtların listesidir. Öteki cümlelerde sözcük; somun sıkmaya, elektriği açıp kapamaya ve kilidi açmaya yarayan araçları gösterir.',
     ),
     # düzey 2
     '0030': patch(
@@ -455,14 +455,14 @@ _PATCHES = {
     '0033': patch(
         'Bir yargının hiçbir kuşkuya ve tahmine yer bırakmadan, her durumda geçerli olacak biçimde bildirilmesi cümleye kesinlik anlamı katar.\n\nAşağıdaki cümlelerin hangisinde bu anlam vardır?',
         {
-            'A': 'Herkesin korktuğu bu sınav, sanıldığı kadar zor olmayabilir.',
-            'B': 'İşlerimiz yetişirse belki hafta sonu size de uğrayabiliriz.',
-            'C': 'Akşam altıda işten çıktığına göre bu saatte evde olmalı.',
-            'D': 'Deniz seviyesinde saf su, yüz santigrat derecede kaynar.',
-            'E': 'Gökyüzündeki bulutlara bakılırsa galiba yarın yağmur yağacak.',
+            'A': 'Gökyüzündeki bulutlara bakılırsa galiba yarın yağmur yağacak.',
+            'B': 'Herkesin korktuğu bu sınav, sanıldığı kadar zor olmayabilir.',
+            'C': 'İşlerimiz yetişirse belki hafta sonu size de uğrayabiliriz.',
+            'D': 'Eksik belgeler tamamlanmadan başvurunuz hiçbir koşulda işleme alınmaz.',
+            'E': 'Akşam altıda işten çıktığına göre bu saatte evde olmalı.',
         },
         'D',
-        "Suyun kaynama sıcaklığı kesin bir bilgidir. Diğer cümlelerde 'galiba, olmalı, belki, -abilir' sözleriyle olasılık ya da tahmin anlatılır.",
+        '“Hiçbir koşulda işleme alınmaz” sözü, tahmine ve kuşkuya yer bırakmaz; cümle kesinlik bildirir. Öteki cümlelerde “olmayabilir”, “belki”, “olmalı” ve “galiba” sözleri olasılık ya da tahmin anlamı katar.',
     ),
     # düzey 2
     '0034': patch(
@@ -481,14 +481,14 @@ _PATCHES = {
     '0035': patch(
         'Gerçekleşmemiş bir durumun, üzerinde düşünmek amacıyla gerçekleşmiş gibi kabul edilmesine varsayım denir.\n\nAşağıdaki cümlelerin hangisinde varsayım yoktur?',
         {
-            'A': 'Tut ki bu iş planladığın gibi gitmedi, o zaman ne yapacaksın?',
-            'B': 'Yarın sabah erkenden yola çıkacağız, akşama doğru köye varmış oluruz.',
-            'C': 'Farz edelim ki sınavdaki bütün sorulara doğru cevap verdin.',
-            'D': 'Diyelim ki son trene de yetişemedik, geceyi nerede geçireceğiz?',
-            'E': 'Varsayalım ki önümüzdeki ay bütün fiyatlar yarı yarıya düştü.',
+            'A': 'Diyelim son trene de yetişemedik, geceyi nerede geçireceğiz?',
+            'B': 'Yarın erkenden yola çıkacağız, herhâlde akşama köye varırız.',
+            'C': 'Tut ki bu iş planladığın gibi gitmedi, o zaman ne yapacaksın?',
+            'D': 'Bir an için bütün yolların kapandığını düşünelim, ilaçlar nasıl ulaşacak?',
+            'E': 'Sınavı kazandığını varsay, önce hangi bölümü seçerdin?',
         },
         'B',
-        "'Diyelim ki, farz edelim ki, tut ki, varsayalım ki' ifadeleri bir durumu gerçekleşmiş gibi kabul ederek varsayım bildirir. Yola çıkma planını bildiren cümlede varsayım yoktur.",
+        '“Tut ki”, “varsay”, “diyelim” ve “bir an için … düşünelim” sözleri, gerçekleşmemiş bir durumu gerçekleşmiş gibi kabul ettirir. Yola çıkma planını bildiren cümlede ise yalnız “herhâlde” sözüyle bir tahmin vardır; varsayım yoktur.',
     ),
     # düzey 2
     '0036': patch(
@@ -544,29 +544,29 @@ _PATCHES = {
     ),
     # düzey 2
     '0040': patch(
-        '"Bu başarıyı yalnız ona borçluyuz." cümlesinden kesin olarak çıkarılabilecek yargı aşağıdakilerden hangisidir?',
+        '“Proje boyunca ekipten yalnızca Selin, çalışma programının dışına çıkmadı.”\n\nBu cümleden aşağıdakilerden hangisi kesin olarak çıkarılabilir?',
         {
-            'A': 'Başarı beklenenden küçüktür.',
-            'B': 'Başarıya birçok kişi katkı sunmuştur.',
-            'C': 'Başarı ekibin ortak emeğidir.',
-            'D': 'Başarıda tek pay sahibi o kişidir.',
-            'E': 'O kişi başarıya engel olmuştur.',
+            'A': 'Selin, ekibin en deneyimli üyesidir.',
+            'B': 'Çalışma programını Selin hazırlamıştır.',
+            'C': 'Proje, planlanan tarihten sonra bitmiştir.',
+            'D': 'Ekipte programa uymayanlar olmuştur.',
+            'E': 'Program, gerçekçi bir takvime dayanmamaktadır.',
         },
         'D',
-        '"Yalnız ona borçluyuz" ifadesi, başarının tek nedeni-pay sahibi olarak o kişiyi gösterir. Doğru çıkarım, başarıda tek pay sahibinin o kişi olduğunu belirten seçenektir; diğerleri cümleyle çelişir.',
+        "“Yalnızca Selin” sözü, ekipteki öteki kişilerin programın dışına çıktığını gösterir. Selin'in deneyimi, projenin bitiş tarihi, programı kimin hazırladığı ve takvimin gerçekçiliği konusunda cümlede bilgi yoktur.",
     ),
     # düzey 3
     '0041': patch(
-        '"Dağın eteğinde kurulmuş küçük bir köydü burası." cümlesindeki "etek" sözcüğüyle aşağıdakilerden hangisinde "etek" aynı anlamda kullanılmıştır?',
+        '“Dağın **eteğinde** kurulmuş küçük bir köydü burası.”\n\nBu cümledeki “etek” sözcüğü, aşağıdaki cümlelerin hangisinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Annesinin doğum gününde aldığı yeni **etek** ona çok yakışmıştı.',
-            'B': 'Uzun masa örtüsünün **etekleri** neredeyse yere değiyordu.',
-            'C': 'Yağmur başlayınca **eteklerini** toplayıp evin yolunu tuttu.',
-            'D': 'Sabah erkenden yola çıkıp tepenin **eteğine** kadar yürüdük.',
-            'E': 'Annem ütü yaparken dalgınlıkla en sevdiği **eteğini** biraz yaktı.',
+            'A': 'Uzun masa örtüsünün **etekleri** neredeyse yere değiyordu.',
+            'B': 'Çadırın **eteğini** taşlarla bastırıp rüzgârın içeri girmesini önledik.',
+            'C': 'Çocuk, kalabalıkta kaybolmamak için annesinin **eteğine** tutundu.',
+            'D': 'Höyüğün **eteğinde** yapılan kazılarda eski bir su kanalı bulundu.',
+            'E': 'Annesinin doğum gününde aldığı yeni **etek** ona çok yakışmıştı.',
         },
         'D',
-        'Örnek cümlede "etek", bir yükseltinin alt bölümü anlamındadır. Aynı anlam "tepenin eteği" kullanımında vardır. Diğerlerinde sözcük giysi ya da bir şeyin alt-sarkan kısmı anlamıyla geçmektedir.',
+        'Verilen cümlede “etek”, bir yükseltinin alt bölümüdür. Höyük de toprağın yığılmasıyla oluşmuş bir tepe olduğundan aynı anlam oradadır. Çadır ve örtüde sözcük kumaşın alt kenarını, öteki iki cümlede ise giysiyi anlatır.',
     ),
     # düzey 2
     '0042': patch(
@@ -585,14 +585,14 @@ _PATCHES = {
     '0043': patch(
         'Aşağıdaki deyimlerden hangisinin açıklaması yanlış verilmiştir?',
         {
-            'A': 'Burun kıvırmak: küçümsemek, beğenmemek',
-            'B': 'Ağzı kulaklarına varmak: çok üzülmek',
-            'C': 'Göz yummak: bir kusuru görmezden gelmek',
-            'D': 'Etekleri zil çalmak: çok sevinmek',
-            'E': 'Kulak kabartmak: gizlice dinlemeye çalışmak',
+            'A': 'Göz yummak: bir kusuru görmezden gelmek',
+            'B': 'Kulak asmamak: duyduğunu kimseye söylememek',
+            'C': 'Etekleri zil çalmak: çok sevinmek',
+            'D': 'Kulak kabartmak: belli etmeden dinlemeye çalışmak',
+            'E': 'Burun kıvırmak: küçümsemek, beğenmemek',
         },
         'B',
-        '"Ağzı kulaklarına varmak" deyimi çok sevinmek, sevinçten yüzü gülmek anlamındadır; "çok üzülmek" açıklaması yanlıştır. Diğer seçeneklerdeki deyim-açıklama eşleştirmeleri doğrudur.',
+        '“Kulak asmamak”, söylenenlere önem vermemek, aldırmamak demektir; duyduğunu saklamakla ilgisi yoktur. Öteki deyimlerin açıklamaları doğrudur.',
     ),
     # düzey 2
     '0044': patch(
@@ -635,16 +635,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0047': patch(
-        'Aşağıdaki cümlelerin hangisinde yakın anlamlı iki sözcük bir arada kullanılmıştır?',
+        'Aşağıdaki cümlelerin hangisinde karşıt anlamlı sözcüklerle kurulmuş bir ikileme vardır?',
         {
-            'A': 'Ne kadar saklamaya çalışsalar da er geç gerçek ortaya çıkacak.',
-            'B': 'Kimseye haber vermeden, sessiz sedasız şehirden ayrılıp gitti.',
-            'C': 'Misafirler gelmeden önce içeri girip dışarı çıktı, yerinde duramadı.',
-            'D': 'Zor zamanlarda iyi günde kötü günde hep yanımda olan tek dosttu.',
-            'E': 'Bilgisayar konusunda az çok bilgim var, istersen yardımcı olurum.',
+            'A': 'Eski püskü eşyaların hepsini hafta sonu bodrum katına taşıdık.',
+            'B': 'Bu konuda az çok bilgim var, istersen raporu yazarken yardımcı olurum.',
+            'C': 'Uzun yolculuktan yorgun argın dönünce yemek bile yemeden uyudu.',
+            'D': 'Yaşlı adam, merdivenleri ağır ağır çıkarken iki kez durup dinlendi.',
+            'E': 'Kimseye haber vermeden, bir sabah sessiz sedasız şehirden ayrılmış.',
         },
         'B',
-        '"Sessiz" ile "sedasız" yakın (eş) anlamlı sözcüklerdir ve pekiştirme için bir arada kullanılmıştır. Diğer seçeneklerdeki ikililer (iyi-kötü, az-çok, içeri-dışarı, er-geç) karşıt anlamlıdır.',
+        '“Az çok” ikilemesi karşıt anlamlı iki sözcükten kurulmuştur. “Sessiz sedasız” ve “yorgun argın” yakın anlamlı sözcüklerle, “ağır ağır” aynı sözcüğün yinelenmesiyle, “eski püskü” ise biri tek başına anlam taşımayan sözcüklerle oluşmuştur.',
     ),
     # düzey 2
     '0048': patch(
@@ -661,16 +661,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0049': patch(
-        '**sürmek:** Bir süre devam etmek.\n\nYukarıda anlamı verilen sözcük aşağıdaki cümlelerin hangisinde bu anlamıyla kullanılmıştır?',
+        '“Görüşmeler geç saatlere kadar **sürdü**.”\n\nBu cümledeki “sürmek” sözcüğü, aşağıdaki cümlelerin hangisinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Şirket, uzun süredir üzerinde çalıştığı yeni ürünlerini piyasaya sürdü.',
-            'B': 'Köylüler, yağmurdan sonra tarlayı sabah erkenden traktörle sürdüler.',
-            'C': 'Yağmurlu havada arabayı virajlarda son derece dikkatli sürüyordu.',
-            'D': 'Kahvaltıda kızarmış ekmeğine bolca tereyağı ve bal sürdü.',
-            'E': 'Bütçe görüşmeleri beklenenden çok uzun sürdü, öğle arası bile verilemedi.',
+            'A': 'Şirket, uzun süredir üzerinde çalıştığı ürünü piyasaya **sürdü**.',
+            'B': 'Kaptan, yaklaşan fırtınaya karşın gemiyi limana doğru **sürdü**.',
+            'C': 'Kahvaltıda kızarmış ekmeğine bolca tereyağı ve bal **sürdü**.',
+            'D': 'Köylüler, yağmurun ardından tarlayı sabah erkenden **sürdü**.',
+            'E': 'İki komşunun küslüğü, biri mahalleden taşınana dek **sürdü**.',
         },
         'E',
-        "Toplantının uzun sürmesi, belli bir zaman devam etmesidir. Diğer cümlelerde 'sürmek' toprağı işlemek, yaymak, satışa çıkarmak ve araç kullanmak anlamlarındadır.",
+        'Görüşmelerin de küslüğün de “sürmesi”, belli bir zaman devam etmesidir. Öteki cümlelerde sözcük; satışa çıkarmak, bir taşıtı yönetmek, toprağı işlemek ve bir şeyi yüzeye yaymak anlamlarında kullanılmıştır.',
     ),
     # düzey 2
     '0050': patch(
@@ -765,16 +765,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0057': patch(
-        '"Onu görür görmez tanıdım." cümlesinde "görür görmez" ifadesiyle anlatılmak istenen aşağıdakilerden hangisidir?',
+        'Aşağıdaki cümlelerin hangisinde iki eylemden birinin ötekinin hemen ardından gerçekleştiği anlatılmaktadır?',
         {
-            'A': 'Tanıma işinin gerçekleşmediği',
-            'B': 'Görmenin çok güç olduğu',
-            'C': 'İki eylemin arasından uzun zaman geçtiği',
-            'D': 'Görme eyleminin gerçekleşmediği',
-            'E': 'Bir eylemin hemen ardından ötekinin olduğu',
+            'A': 'Haberi aldığında öteki yolcular çoktan yola çıkmıştı.',
+            'B': 'Haberi almadan önce valizini kapının yanına koymuştu.',
+            'C': 'Haberi almasına karşın yola çıkmakta acele etmedi.',
+            'D': 'Yeni haberler aldıkça biraz daha kaygılanıyordu.',
+            'E': 'Haberi alır almaz valizini toplayıp istasyona koştu.',
         },
         'E',
-        '"Görür görmez" kalıbı, görme eyleminin hemen ardından tanıma eyleminin gerçekleştiğini, iki eylemin art arda olduğunu anlatır. Doğru seçenek bu "hemen ardından olma" anlamını verir.',
+        '“Alır almaz” yapısı, haberi alma ile valizi toplama arasında zaman geçmediğini bildirir. “Aldığında” sözünden sonra gelen eylem daha önce bitmiştir; “almadan önce” öncelik, “almasına karşın” karşıtlık, “aldıkça” yinelenme ve artma anlamı katar.',
     ),
     # düzey 2
     '0058': patch(
@@ -793,14 +793,14 @@ _PATCHES = {
     '0059': patch(
         'Aşağıdaki cümlelerin hangisinde atasözü, anlamına uygun bir durumu anlatmak için kullanılmamıştır?',
         {
-            'A': 'Çocuğuna kitap okuma alışkanlığını küçük yaşta kazandırdı; ağaç yaşken eğilir.',
-            'B': 'Önemsemediği küçük borç sonunda başını yaktı; ummadığın taş baş yarar.',
-            'C': 'Bir kez dolandırılınca her teklife şüpheyle bakar oldu; sütten ağzı yanan yoğurdu üfleyerek yer.',
-            'D': 'Her gün biraz biriktirerek sonunda ev sahibi oldu; damlaya damlaya göl olur.',
-            'E': 'Herkes ona yardım edince işi bir günde bitirdi; ağaç yaşken eğilir.',
+            'A': 'Önemsemediği küçük borç sonunda başını yaktı; ummadığın taş baş yarar.',
+            'B': 'Bir kez dolandırılınca her teklife şüpheyle baktı; sütten ağzı yanan yoğurdu üfleyerek yer.',
+            'C': 'Çocuğuna okuma alışkanlığını küçük yaşta kazandırdı; ağaç yaşken eğilir.',
+            'D': 'Her ay az da olsa biriktirip sonunda evini aldı; damlaya damlaya göl olur.',
+            'E': 'İşi tek başına yapmakta diretince günlerce uğraştı; üzüm üzüme baka baka kararır.',
         },
         'E',
-        "'Ağaç yaşken eğilir' eğitimin küçük yaşta verilmesi gerektiğini anlatır; yardımlaşmayla işin çabuk bitmesi bu atasözüyle anlatılamaz. Diğer cümlelerde atasözleri anlamlarına uygun durumlar için kullanılmıştır.",
+        '“Üzüm üzüme baka baka kararır” atasözü, bir arada olan kişilerin birbirinden etkilendiğini anlatır; tek başına çalışmanın güçlüğüyle ilgisi yoktur. Öteki cümlelerde erken eğitim, küçümsenen şeyin verdiği zarar, yaşanan zarardan sonra temkinli olma ve azar azar birikme, atasözlerinin anlamına uygundur.',
     ),
     # düzey 2
     '0060': patch(
