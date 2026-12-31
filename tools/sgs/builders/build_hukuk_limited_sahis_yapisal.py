@@ -48,11 +48,11 @@ STYLE_REF = "SGS Hukuk (gercek sinav yapisina kalibre: olay + kural uygulamasi)"
 ONEK = "ltd-gen-"
 
 
-def patch(stem, options, answer, solution):
+def patch(stem, options, answer, solution, ref='6102 sayili Turk Ticaret Kanunu'):
     return {
         "stem": stem, "options": options, "answer": answer, "solution": solution,
         "source": {"kind": "generated", "styleRef": STYLE_REF,
-                   "legislationRef": '6102 sayili Turk Ticaret Kanunu'},
+                   "legislationRef": ref},
         "validYear": 2026, "mockExamId": None,
     }
 
@@ -60,16 +60,17 @@ def patch(stem, options, answer, solution):
 _PATCHES = {
     # düzey 3
     '0001': patch(
-        'Bir limited şirket, tek kurucu ortakla kurulmuş; kuruluş sırasında bir ortak sermaye olarak şirkete vereceği pazarlama hizmetini, bir diğeri ise üzerinde rehin bulunmayan bir taşınmazını koymak istemiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'İki ortakla kurulacak bir limited şirkette ortaklardan biri sermaye olarak şirkete vereceği pazarlama hizmetini, diğeri ise üzerinde sınırlı ayni hak, haciz veya tedbir bulunmayan bir taşınmazını koymak istemektedir. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Üzerinde sınırlı ayni hak bulunmayan taşınmaz ayni sermaye olarak konulabilir',
-            'B': 'Ortak sayısı sonradan bire düşerse bu durum yönetici tarafından tescil ettirilir',
-            'C': 'Limited şirket tek ortakla kurulabilir ve bu durum tescil ile ilan edilir',
+            'A': 'Üzerinde sınırlı ayni hak, haciz veya tedbir bulunmayan taşınmaz ayni sermaye olarak konulabilir',
+            'B': 'Ortak sayısı sonradan bire düşerse müdürler bu durumu tescil ve ilan ettirir',
+            'C': 'Limited şirket tek ortakla da kurulabilir',
             'D': 'Kişisel emek ve ticari itibar limited şirkete sermaye olarak konulabilir',
             'E': 'Ayni sermayeye biçilen değer, mahkemece atanan bilirkişi raporuyla belirlenir',
         },
         'D',
-        'TTK md. 573 ve 581 uyarınca limited şirket tek ortakla kurulabilir; ancak hizmet edimi, kişisel emek ve ticari itibar sermaye olarak konulamaz. Bu yasak sermaye şirketlerinin malvarlığının alacaklılara karşı güvence oluşturmasından kaynaklanır.',
+        'TTK md. 581: HİZMET EDİMLERİ, KİŞİSEL EMEK ve TİCARİ İTİBAR limited şirkete sermaye olarak konulamaz; üzerinde sınırlı ayni hak, haciz veya tedbir bulunmayan taşınmaz konulabilir. Şirket bir veya daha çok kişiyle kurulabilir (md. 573). Ortak sayısı bire düşerse müdürler durumu tescil ve ilan ettirir (md. 574/2). Ayni sermayeye mahkemece atanan bilirkişiler değer biçer (md. 343, 578).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 343, 573, 574, 578, 581',
     ),
     # düzey 2
     '0002': patch(
@@ -112,16 +113,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0005': patch(
-        'Bir limited şirkette ortaklardan biri, taahhüt ettiği esas sermaye payının kalan bölümünü çağrıya rağmen ödememiştir. Şirket, temerrüde düşen ortağa karşı hangi yola başvurabileceğini araştırmaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir limited şirkette ortak, sermaye koyma borcunu süresinde yerine getirmemiştir. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Temerrüde düşen ortak, hiçbir işleme gerek olmaksızın ortaklıktan çıkmış sayılır',
-            'B': 'Şirket, temerrüt faizi isteme hakkını ortağa karşı kullanabilir',
-            'C': 'Şirket, ortağı esas sermaye payı bakımından ıskat edebileceği gibi tazminat da isteyebilir',
-            'D': 'Ortak, şirket sözleşmesinde öngörülmüşse sözleşme cezası ödemekle yükümlü olur',
-            'E': 'Iskat edilen ortağın yaptığı ödemeler kural olarak şirkete kalır ve iade edilmez',
+            'A': 'Temerrüt faizi, ancak ortağa ihtar çekildikten sonra istenebilir',
+            'B': 'Şirket, uğradığı zararın tazminini de isteyebilir',
+            'C': 'Sözleşme cezası, şirket sözleşmesinde öngörülmüşse istenebilir',
+            'D': 'Ortak, ihtara rağmen ödemezse payından yoksun bırakılabilir',
+            'E': 'Iskat ihtarında ortağa ödeme için bir aylık süre verilir',
         },
         'A',
-        'TTK md. 482-483 hükümleri limited şirkete de uygulanır; temerrüt kendiliğinden çıkma sonucu doğurmaz, şirketin ıskat kararı alması gerekir.',
+        'TTK md. 585: sermaye borcunu ifa etmemenin sonuçlarında anonim şirket hükümleri limited şirkete kıyasen uygulanır. Süresinde ödemeyen ortak İHTARA GEREK OLMAKSIZIN temerrüt faizi öder (md. 482/1). Iskat ve sözleşme cezası içinse bir ay süre veren ihtar gerekir (md. 483/1); şirketin tazminat hakkı saklıdır (md. 482/4).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 482, 483, 585',
     ),
     # düzey 2
     '0006': patch(
@@ -129,12 +131,13 @@ _PATCHES = {
         {
             'A': 'Şirket, sözleşmenin imzalandığı anda tüzel kişilik kazanmış sayılır',
             'B': 'Limited şirket ticaret siciline tescille tüzel kişilik kazanır',
-            'C': 'Tescilden sonra üç ay içinde şirketçe kabul edilen işlemler şirketi bağlar',
+            'C': 'Tescilden önce şirket adına işlem yapanlar birden çoksa müteselsilen sorumlu olur',
             'D': 'Tescilden önce şirket adına işlem yapanlar bu işlemlerden kişisel olarak sorumlu olur',
-            'E': 'İşlemin şirketçe kabul edilmesiyle işlemi yapanların sorumluluğu sona erer',
+            'E': 'Kurulacak şirket adına yapıldığı açıkça bildirilen işlem süresinde kabul edilirse yalnız şirket sorumlu olur',
         },
         'A',
-        'TTK md. 588 uyarınca tüzel kişilik tescille kazanılır; md. 355 uyarınca tescilden önce şirket adına işlem yapanlar kişisel ve müteselsilen sorumlu olur.',
+        'TTK md. 588: limited şirket TİCARET SİCİLİNE TESCİL ile tüzel kişilik kazanır. Tescilden önce şirket adına işlem yapanlar şahsen ve müteselsilen sorumludur (md. 588/3). İşlemin kurulacak şirket adına yapıldığı açıkça bildirilmiş ve şirket tescili izleyen ÜÇ AY içinde kabul etmişse yalnız şirket sorumlu olur (md. 588/4).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 588',
     ),
     # düzey 3
     '0007': patch(
@@ -177,16 +180,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0010': patch(
-        'Bir limited şirketin kuruluşunda esas sermaye payını taahhüt eden ortak, bedelin bir kısmını ödemeden payını devretmiş; devralan pay defterine kaydedilmiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir limited şirketin kurucu ortağı, bedeli tamamen ödenmemiş esas sermaye payını usulüne uygun biçimde devretmiş ve devralan pay defterine kaydedilmiştir. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Devrin tescili ile devredenin ödenmemiş bedele ilişkin sorumluluğu her durumda tümüyle sona erer',
-            'B': 'Devralan, pay defterine kaydedilmekle ödenmemiş bedelden şirkete karşı sorumlu olur',
-            'C': 'Ödenmemiş sermaye borcu bulunması payın devrine kanunen engel oluşturmaz',
-            'D': 'Kuruluştan itibaren iki yıl içinde şirket iflas eder ve devralan haklarından yoksun bırakılırsa devredene başvurulabilir',
-            'E': 'Bedeli tamamen ödenmemiş payların devrinde anonim şirket hükümleri kıyasen uygulanır',
+            'A': 'Devreden, şirket sonradan iflas etse de ödenmemiş bedelden sorumlu tutulamaz',
+            'B': 'Bu konuda anonim şirkete ilişkin hükümler kıyasen uygulanır',
+            'C': 'Devralan, kalan pay bedelini şirkete ödemekle yükümlü olur',
+            'D': 'Devralan, kalan bedeli ödemezse paydan doğan haklarından yoksun bırakılabilir',
+            'E': 'Bedelin tamamen ödenmemiş olması, payın devrine tek başına engel değildir',
         },
         'A',
-        'TTK md. 585 uyarınca bedelleri tamamen ödenmemiş payların devrinde anonim şirket hükümleri kıyasen uygulanır. md. 501 uyarınca devralan, pay defterine kaydedilmekle kalan bedeli ödemekle yükümlü olur; kuruluşta taahhütte bulunan devreden ise kuruluştan itibaren iki yıl içinde şirket iflas eder ve devralan paydan doğan haklarından yoksun bırakılırsa ödenmemiş bedelden sorumlu tutulabilir. Bu nedenle sorumluluğun her durumda sona erdiği söylenemez.',
+        'TTK md. 585: bedeli tamamen ödenmemiş payların devrinde anonim şirket hükümleri kıyasen uygulanır. Pay defterine kaydedilen DEVRALAN kalan bedeli ödemekle yükümlüdür (md. 501/1). Kuruluşta taahhütte bulunan DEVREDENDEN ise, kuruluştan itibaren İKİ YIL içinde şirket iflas etmiş VE devralan haklarından yoksun bırakılmışsa ödenmemiş bedel istenebilir (md. 501/2).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 482, 501, 585',
     ),
     # düzey 2
     '0011': patch(
@@ -232,13 +236,14 @@ _PATCHES = {
         'Bir limited şirkette müdür aynı zamanda ortaktır. Genel kurul gündeminde müdürlerin ibrası ile şirketin bir üçüncü kişiye karşı açacağı davanın görüşülmesi bulunmaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Müdür sıfatı taşıyan ortak, kendi ibrası oylamasında oyunu serbestçe kullanabilir',
-            'B': 'Ortakların oy hakkı esas sermaye paylarının itibarî değerine göre hesaplanır',
-            'C': 'İbra kararı, bilinen olgular bakımından şirketin dava hakkını sona erdirir',
-            'D': 'Müdür, ibrası dışındaki gündem maddelerinde ortak sıfatıyla oy kullanabilir',
+            'B': 'Ortakların oy hakkı kural olarak esas sermaye paylarının itibarî değerine göre hesaplanır',
+            'C': 'Bir ortağın rekabet yasağına aykırı faaliyetini onaylayan kararda ilgili ortak oy kullanamaz',
+            'D': 'Müdür, şirketin üçüncü kişiye açacağı davanın görüşüldüğü maddede ortak sıfatıyla oy kullanabilir',
             'E': 'Şirket yönetiminde görevli ortaklar müdürlerin ibrası oylamasında oy kullanamaz',
         },
         'A',
-        'TTK md. 619 uyarınca şirket yönetiminde görevli ortaklar müdürlerin ibrasına ilişkin kararlarda oy kullanamaz; yasak yalnızca ibra oylamasıyla sınırlıdır.',
+        'TTK md. 619/1: herhangi bir şekilde şirket yönetimine katılmış bulunanlar, müdürlerin İBRASINA ilişkin kararlarda oy kullanamaz. Ortak ayrıca kendi payının şirketçe iktisabında ve bağlılık yükümüne ya da rekabet yasağına aykırı faaliyetinin onaylanmasında oy kullanamaz (md. 619/2-3); üçüncü kişiye dava açılması bu hâllerden değildir. Oy hakkı kural olarak payların itibarî değerine göre hesaplanır (md. 618).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 618, 619',
     ),
     # düzey 2
     '0015': patch(
@@ -255,16 +260,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0016': patch(
-        'Bir limited şirkette müdürlük görevi şirket dışından atanan iki kişiye verilmiş, ortaklardan hiçbirine yönetim hakkı ve temsil yetkisi tanınmamıştır. Müdürlerden biri tüzel kişidir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        '6102 sayılı Türk Ticaret Kanunu’na göre, limited şirkette müdürlerle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Müdürler, ortakların onayı olmadıkça şirketle rekabet eden işlem yapamaz',
-            'B': 'Ortakların tamamının yönetimden dışlanması kanunen serbest bırakılmıştır',
-            'C': 'Ortaklardan en az birinin yönetim hakkı ve temsil yetkisi bulunması gerekir',
-            'D': 'Tüzel kişi müdür olarak atanabilir ve adına bir gerçek kişi belirlenerek tescil edilir',
-            'E': 'Şirket dışından üçüncü kişiler müdür olarak atanabilir',
+            'A': 'Ortak, haklı sebeple müdürün yetkisinin kaldırılmasını mahkemeden isteyebilir',
+            'B': 'Müdürlerin tümü üçüncü kişilerden atanıp ortaklar yönetimin dışında bırakılabilir',
+            'C': 'Diğer ortakların tümü yazılı izin verirse müdür, şirketle rekabet edebilir',
+            'D': 'Ortak olmayan bir kişiye müdürlük görevi verilebilir',
+            'E': 'Tüzel kişi müdür, görevi yerine getirecek bir gerçek kişiyi belirler',
         },
         'B',
-        'TTK md. 623 uyarınca müdürlerin dışarıdan atanması mümkündür; ancak en azından bir ortağın yönetim hakkının ve temsil yetkisinin bulunması gerekir.',
+        'TTK md. 623/1: yönetim ve temsil üçüncü kişilere verilebilir; ancak EN AZINDAN BİR ORTAĞIN şirketi yönetim hakkının ve temsil yetkisinin bulunması GEREKİR. Müdür tüzel kişiyse görevi yerine getirecek gerçek kişiyi belirler (md. 623/2). Müdürün rekabeti, sözleşmede aksi yoksa diğer tüm ortakların yazılı iznine bağlıdır (md. 626/2). Her ortak haklı sebeple yetkinin kaldırılmasını mahkemeden isteyebilir (md. 630/2).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 623, 626, 630',
     ),
     # düzey 2
     '0017': patch(
@@ -294,16 +300,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0019': patch(
-        'Bir limited şirkette müdürler, şirketin borca batık olduğundan kuşkulanmakta ancak ara bilanço düzenlemeyi ertelemektedir. Ortaklardan biri müdürlerin bu konuda bir yükümlülüğü bulunmadığını ileri sürmektedir. Buna göre aşağıdakilerden hangisi doğrudur?',
+        '6102 sayılı Türk Ticaret Kanunu’na göre, borca batık bir limited şirkette durumun mahkemeye bildirilmesiyle ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Borca batıklık bildirimi yalnızca anonim şirket yönetim kurulunun görevleri arasındadır',
-            'B': 'Müdürler ara bilanço düzenleyip borca batıklık hâlinde durumu mahkemeye bildirir',
-            'C': 'Ara bilanço düzenlenmesi yalnızca bağımsız denetime tabi şirketlerde gerekli görülmüştür',
-            'D': 'Borca batıklık hâlinde bildirim yükümlülüğü genel kurula ait olup müdürler sorumlu tutulamaz',
-            'E': 'Müdürlerin bildirim yükümlülüğü ancak alacaklıların yazılı talebiyle doğar',
+            'A': 'Bildirim, ancak bir alacaklının istemi üzerine yapılır',
+            'B': 'Bildirim, müdürlerin devredemeyeceği görevlerdendir',
+            'C': 'Bildirim, şirketi denetleyen denetçinin görevidir',
+            'D': 'Bildirim, sermayenin onda birine sahip ortaklarca yapılır',
+            'E': 'Bildirim yetkisi, yalnız genel kurula tanınmıştır',
         },
         'B',
-        'TTK md. 633 yollamasıyla md. 376 uyarınca sermaye kaybı ve borca batıklık hükümleri limited şirkete de uygulanır; müdürler ara bilanço düzenleyerek durumu mahkemeye bildirir.',
+        'TTK md. 625/1-h: şirketin borca batık olması hâlinde durumun mahkemeye bildirilmesi, MÜDÜRLERİN devredemeyeceği ve vazgeçemeyeceği görevlerdendir. md. 633: esas sermayenin kaybı ve borca batıklıkta anonim şirket hükümleri kıyasen uygulanır; bu nedenle md. 376/3’teki ara bilanço ve bildirim yükümü müdürlere düşer. Alacaklı istemi aranmaz.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 376, 625, 633',
     ),
     # düzey 2
     '0020': patch(
@@ -325,37 +332,40 @@ _PATCHES = {
             'A': 'Bilgi alma hakkı yalnızca sermayenin onda birini temsil eden ortaklara tanınmıştır',
             'B': 'Bilgi alma talebi haksız yere reddedilirse ortak genel kurula, oradan mahkemeye başvurabilir',
             'C': 'Ortağın pay oranı bilgi alma ve inceleme hakkının kullanılmasını etkilemez',
-            'D': 'Talep şirket sırlarını tehlikeye düşürecek nitelikteyse gerekçeyle reddedilebilir',
+            'D': 'Bilgilerin şirketin zararına kullanılması tehlikesi varsa müdürler incelemeyi gerekli ölçüde engelleyebilir',
             'E': 'Her ortak, şirketin işleri ve hesapları hakkında bilgi verilmesini isteyebilir',
         },
         'A',
-        'TTK md. 614 uyarınca bilgi alma ve inceleme hakkı her ortağa tanınmıştır; pay oranına bağlı bir eşik öngörülmemiştir.',
+        'TTK md. 614: bilgi alma ve inceleme hakkı HER ORTAĞA tanınmıştır; sermaye payına bağlı bir eşik öngörülmemiştir. Müdürler, bilgilerin ŞİRKETİN ZARARINA kullanılması tehlikesi varsa bilgi alınmasını ve incelemeyi gerekli ölçüde engelleyebilir; ortağın başvurusu üzerine genel kurul karar verir, genel kurul haksız yere engellerse ortak mahkemeye başvurabilir.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 614',
     ),
     # düzey 3
     '0022': patch(
-        'Bir limited şirkette ortaklar arasındaki güven ilişkisi ağır biçimde zedelenmiş, bir ortak şirkette kalmasının kendisinden beklenemeyeceğini ileri sürerek şirketten ayrılmak istemiştir. Şirket sözleşmesinde çıkma hakkı düzenlenmemiştir. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir limited şirketin sözleşmesinde çıkma hakkı düzenlenmemiştir. 6102 sayılı Türk Ticaret Kanunu’na göre, şirketten ayrılmak isteyen ortakla ilgili aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Şirket sözleşmesinde düzenlenmemişse ortağın çıkma hakkı bulunmadığı kabul edilir',
-            'B': 'Ortak, haklı sebeplerin varlığında mahkemeden çıkmasına karar verilmesini isteyebilir',
-            'C': 'Haklı sebep bulunsa dahi ortak, ancak şirketin feshini dava edebilir, çıkmayı isteyemez',
-            'D': 'Ortak yalnızca payını devrederek ayrılabilir, çıkma davası açma yolu kapalıdır',
-            'E': 'Çıkma hakkı ancak genel kurulun bu yönde alacağı bir kararla kullanılabilir hâle gelir',
+            'A': 'Çıkma davası açabilmek için önce genel kurulun onayını almalıdır',
+            'B': 'Haklı sebep varsa mahkemeden çıkmasına karar verilmesini isteyebilir',
+            'C': 'Sözleşmede hüküm bulunmadığından ancak payını devrederek ayrılabilir',
+            'D': 'Çıkma davası açabilmek için sermayenin onda birine sahip olmalıdır',
+            'E': 'Haklı sebep bulunsa bile çıkmayı değil, yalnız şirketin feshini isteyebilir',
         },
         'B',
-        'TTK md. 638/2 uyarınca her ortak haklı sebeplerin varlığında şirketten çıkmasına karar verilmesi için mahkemeye başvurabilir.',
+        'TTK md. 638/2: HER ORTAK, haklı sebeplerin varlığında şirketten çıkmasına karar verilmesi için dava açabilir. Bunun için sözleşmede hüküm, belirli bir sermaye oranı veya genel kurul onayı ARANMAZ. Sözleşme ayrıca çıkma hakkı tanıyabilir ve bunu şartlara bağlayabilir (md. 638/1). Haklı sebeple fesih davası ise ayrı bir yoldur (md. 636/3).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 636, 638',
     ),
     # düzey 2
     '0023': patch(
-        'Bir limited şirket genel kurulu, şirket sözleşmesinde öngörülen bir sebebe dayanarak bir ortağın şirketten çıkarılmasına karar vermiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Beş ortaklı bir limited şirketin genel kurulu, bir ortağın şirketten çıkarılmasına karar vermiştir. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Çıkarılan ortağa esas sermaye payının gerçek değerine denk gelen ayrılma akçesi ödenir',
-            'B': 'Genel kurulun çıkarma kararı kesin olup yargısal denetime bağlı tutulamaz',
-            'C': 'Çıkarılan ortak karara karşı üç ay içinde iptal davası açabilir',
-            'D': 'Şirket ayrıca haklı sebeple ortağın çıkarılmasını mahkemeden de isteyebilir',
-            'E': 'Çıkarma sebebinin şirket sözleşmesinde öngörülmüş olması gerekir',
+            'A': 'Çıkarılan ortağın ayrılma akçesi isteme hakkı vardır',
+            'B': 'Dava açma süresi, genel kurul kararının tarihinden başlar',
+            'C': 'Çıkarma sebebi, şirket sözleşmesinde öngörülmüş olmalıdır',
+            'D': 'Çıkarılan ortak, kararın iptali için üç ay içinde dava açabilir',
+            'E': 'Karar, önemli kararlar için aranan ağırlaştırılmış nisapla alınır',
         },
         'B',
-        'TTK md. 640 uyarınca genel kurulun çıkarma kararına karşı üç ay içinde iptal davası açılabilir; karar yargısal denetim dışında tutulmuş değildir.',
+        'TTK md. 640: genel kurul ancak şirket sözleşmesinde ÖNGÖRÜLEN sebeplerle ortağı çıkarabilir; ortak, kararın NOTER ARACILIĞIYLA KENDİSİNE BİLDİRİLMESİNDEN itibaren üç ay içinde iptal davası açabilir. Karar, md. 621/1-h’deki nisapla (temsil edilen oyların en az üçte ikisi ve oy hakkı bulunan esas sermayenin tamamının salt çoğunluğu) alınır. Ayrılan ortak ayrılma akçesi isteyebilir (md. 641).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 621, 640, 641',
     ),
     # düzey 3
     '0024': patch(
@@ -411,16 +421,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0028': patch(
-        'Bir limited şirketin son yıllık bilançosuna göre sermaye ile kanuni yedek akçeler toplamının yarısının karşılıksız kaldığı saptanmıştır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir limited şirketin son yıllık bilançosunda, sermaye ile kanuni yedek akçeler toplamının yarısının zarar sebebiyle karşılıksız kaldığı anlaşılmıştır. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Borca batıklık kuşkusu varsa müdürler ara bilanço düzenler',
-            'B': 'Müdürler genel kurulu hemen toplantıya çağırır',
-            'C': 'Müdürler genel kurula iyileştirici önlemleri sunar',
-            'D': 'Borca batıklığın saptanması hâlinde durum mahkemeye bildirilir',
-            'E': 'Sermaye kaybı hükümleri limited şirkete uygulanmadığından müdürlerin yükümlülüğü doğmaz',
+            'A': 'Müdürler, uygun gördükleri iyileştirici önlemleri genel kurula sunar',
+            'B': 'Borca batıklık şüphesi de varsa müdürler ara bilanço çıkartır',
+            'C': 'Müdürler, genel kurulu hemen toplantıya çağırır',
+            'D': 'Bu durumda anonim şirketlere ilişkin hükümler kıyasen uygulanır',
+            'E': 'Genel kurul, sermayenin tamamlanmasına karar vermezse şirket sona erer',
         },
         'E',
-        'TTK md. 633 yollamasıyla md. 376 uyarınca sermaye kaybı ve borca batıklık hükümleri limited şirkette de uygulanır ve yükümlülük müdürlere aittir.',
+        'TTK md. 633 uyarınca sermaye kaybında md. 376 kıyasen uygulanır. YARI kayıpta müdürler genel kurulu hemen toplantıya çağırır ve iyileştirici önlemleri sunar (md. 376/1). Sermayenin üçte biriyle yetinme veya tamamlama kararı alınmazsa şirketin sona ermesi, ÜÇTE İKİ kayıp için öngörülmüştür (md. 376/2). Borca batıklık şüphesinde ara bilanço çıkartılır (md. 376/3).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 376, 633',
     ),
     # düzey 3
     '0029': patch(
@@ -437,42 +448,45 @@ _PATCHES = {
     ),
     # düzey 3
     '0030': patch(
-        'Bir kollektif şirketin alacaklısı, alacağını doğrudan ortaklardan birinin kişisel malvarlığından tahsil etmek üzere takip başlatmış; şirket tüzel kişiliğine karşı hiçbir takip yapılmamıştır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir kollektif şirketin alacaklısı, alacağını doğrudan ortaklardan birinin kişisel malvarlığından tahsil etmek üzere takip başlatmıştır. Şirket sona ermemiş ve şirkete karşı hiçbir takip yapılmamıştır. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Ortakların sorumluluğu birbirlerine karşı müteselsil niteliktedir',
+            'A': 'Ortaklar, şirketin borçlarından dolayı alacaklılara karşı müteselsilen sorumludur',
             'B': 'Ortakların sorumluluğu sınırsız olduğundan alacaklı doğrudan ortağa başvurabilir',
-            'C': 'Ortağa başvurulabilmesi için borcun şirketten tahsil edilememiş olması gerekir',
+            'C': 'Ortakların sorumluluğunu sınırlayan sözleşme şartları üçüncü kişiler hakkında geçerli olmaz',
             'D': 'Şirket hakkında aciz vesikası alınması hâlinde ortağa doğrudan başvurulabilir',
             'E': 'Kollektif şirket ortaklarının sorumluluğu sınırsızdır',
         },
         'B',
-        'TTK md. 236-237 uyarınca ortakların sorumluluğu sınırsız ve müteselsil olmakla birlikte ikinci derecededir; şirkete başvurulmadan ortak takip edilemez.',
+        'TTK md. 236-237: ortaklar şirket borçlarından MÜTESELSİLEN ve bütün malvarlığıyla sorumludur; sorumluluğu sınırlayan sözleşme şartları üçüncü kişilere karşı geçersizdir. Ancak birinci derecede ŞİRKET sorumludur: şirkete karşı takip SEMERESİZ kalmadıkça veya şirket SONA ERMEDİKÇE, tek başına ya da şirketle birlikte ORTAK takip edilemez. Aciz vesikası, takibin semeresiz kaldığını gösterir.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 236, 237',
     ),
     # düzey 2
     '0031': patch(
-        'Bir kollektif şirket ortağı, diğer ortaklardan izin almaksızın şirketin işletme konusuna giren bir işi kendi hesabına yapmış, ayrıca aynı türden iş yapan başka bir kollektif şirkete ortak olmuştur. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir kollektif şirket ortağı, diğer ortaklardan izin almaksızın şirketin yaptığı işler türünden bir işi kendi hesabına yapmış, ayrıca aynı türden iş yapan başka bir kollektif şirkete ortak olmuştur. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Ortağın şirkete girerken sürdürdüğü iş diğer ortaklarca biliniyorsa yasak uygulanmaz',
+            'A': 'Ortağın önceki bir şirketteki sınırsız sorumlu ortaklığını bilip ayrılmasını kararlaştırmayan ortaklar, bu durumu kabul etmiş sayılır',
             'B': 'Şirket, ortağın kendi adına yaptığı işlemleri şirket hesabına yapılmış sayabilir',
             'C': 'Şirket, rekabet yasağını ihlal eden ortaktan doğan zararın giderilmesini isteyebilir',
             'D': 'Ortak, diğer ortakların izni aranmaksızın kendi hesabına aynı türden iş yapabilir',
-            'E': 'Rekabet yasağının ihlali, ortağın şirketten çıkarılmasını istemek için haklı sebep sayılır',
+            'E': 'Ortaklar, tazminat ya da işlemi üstlenme haklarına ek olarak şirketin feshini de isteyebilir',
         },
         'D',
-        'TTK md. 230 ve 231 uyarınca ortak, diğer ortakların izni olmaksızın şirketin işletme konusuna giren işleri kendi veya başkası hesabına yapamaz; şirketin seçimlik hakları doğar.',
+        'TTK md. 230: ortak, diğer ortakların İZNİ olmaksızın şirketin yaptığı ticari işler türünden bir işi kendi veya başkası hesabına yapamaz, aynı tür işle uğraşan bir şirkete sorumluluğu sınırlandırılmamış ortak olarak giremez. Aykırılıkta şirket tazminat isteyebilir veya ortağın kendi adına yaptığı işleri şirket adına yapılmış sayabilir; ortakların FESİH isteme hakkı da saklıdır (md. 231).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 230, 231',
     ),
     # düzey 2
     '0032': patch(
-        'Bir kollektif şirketin şirket sözleşmesinde yönetime ilişkin hiçbir düzenleme bulunmamaktadır. Ortaklardan biri yönetim yetkisinin yalnızca kendisine ait olduğunu ileri sürmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        '6102 sayılı Türk Ticaret Kanunu’na göre, kollektif şirketin yönetimiyle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Yönetim yetkisi verilen ortağın yetkisi haklı sebeple mahkemece kaldırılabilir',
-            'B': 'Sözleşmede düzenleme yoksa ortakların her biri ayrı ayrı yönetim hakkını haizdir',
-            'C': 'Yönetim hakkı, sermaye payı en yüksek olan ortağa kanunen tanınmıştır',
-            'D': 'Yönetim yetkisi ortakların çoğunluğunun kararıyla da belirlenebilir',
-            'E': 'Yönetim işleri şirket sözleşmesiyle belirli ortaklara bırakılabilir',
+            'A': 'Yönetim, ortakların çoğunluğunun kararıyla bir ortağa verilebilir',
+            'B': 'Aksi öngörülmemişse her ortağın tek başına yönetim hakkı vardır',
+            'C': 'Sözleşmeyle atanan yönetici ortak, diğer ortaklarca görevden alınabilir',
+            'D': 'Yönetimde ağır ihmal, yönetim hakkının geri alınması için haklı sebeptir',
+            'E': 'Haklı sebep varsa mahkeme, ortağın yönetim hakkını geri alabilir',
         },
         'C',
-        'TTK md. 218 uyarınca sözleşmeyle veya ortakların çoğunluğunun kararıyla yönetim belirli ortaklara bırakılmamışsa her ortak ayrı ayrı yönetim hakkını haizdir.',
+        'TTK md. 219/1: yönetim ŞİRKET SÖZLEŞMESİYLE bir ortağa verilmişse diğer ortaklar onun yetkisini sınırlayamaz ve onu görevden ALAMAZ; haklı sebep varsa bir ortağın istemiyle MAHKEME yönetim hakkını sınırlayabilir veya geri alabilir. Basiretsizlik, ağır ihmal ve iktidarsızlık haklı sebeptir. Kural olarak her ortak ayrı ayrı yönetim hakkına sahiptir; yönetim çoğunluk kararıyla da bırakılabilir (md. 218/1).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 218, 219',
     ),
     # düzey 3
     '0033': patch(
@@ -489,16 +503,17 @@ _PATCHES = {
     ),
     # düzey 2
     '0034': patch(
-        'İki kişi kollektif şirket kurmak üzere sözleşmeyi yazılı olarak düzenlemiş, ancak ticaret siciline tescil ettirmemiştir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'İki kişi kollektif şirket kurmak üzere sözleşmeyi yazılı olarak düzenlemiş, ancak imzaları onaylatmamış ve şirketi ticaret siciline tescil ettirmemiştir. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Tescil edilmemiş kollektif şirket sözleşmesi ortaklar arasında da geçersiz sayılır',
-            'B': 'Sözleşmenin yazılı yapılması ve imzaların onaylanması kuruluşun şekil koşuludur',
-            'C': 'Tescil edilmeyen şirketin ortakları da yaptıkları işlemlerden kişisel olarak sorumlu olur',
-            'D': 'Tescilden önceki ilişki ortaklar arasında adi şirket hükümlerine tabidir',
+            'A': 'Bu ilişki hükümsüz sayılır, ortaklar arasında da hiçbir hak ve borç doğurmaz',
+            'B': 'İmzaların noterce onaylanması veya sözleşmenin sicil müdürü ya da yardımcısı huzurunda imzalanması gerekir',
+            'C': 'Tescilden önce şirket adına işlere başlanmışsa ortaklar üçüncü kişilere karşı müteselsilen sorumludur',
+            'D': 'Bu ilişkiye Türk Borçlar Kanunu’nun adi şirkete ilişkin hükümleri uygulanır',
             'E': 'Kollektif şirket ticaret siciline tescille tüzel kişilik kazanır',
         },
         'A',
-        'TTK md. 212 uyarınca tescil edilmemiş kollektif şirket ortaklar arasında adi şirket olarak varlığını sürdürür; sözleşme taraflar arasında geçersiz sayılmaz.',
+        'TTK md. 214: sözleşmesi kanuni şekilde yapılmamış kollektif şirket ADİ ŞİRKET hükmündedir; ilişki hükümsüz sayılmaz, Türk Borçlar Kanunu’nun adi şirket hükümleri uygulanır. Şekil şartı md. 212’dedir. Tescil yapılmadan işlere başlanmışsa ortaklar üçüncü kişilere karşı MÜTESELSİLEN sorumludur (md. 216). Şirket tescille tüzel kişilik kazanır (md. 232).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 212, 214, 216, 232',
     ),
     # düzey 3
     '0035': patch(
@@ -515,29 +530,31 @@ _PATCHES = {
     ),
     # düzey 2
     '0036': patch(
-        'Bir kollektif şirkette ortaklardan birinin iflasına karar verilmiştir. Şirket sözleşmesinde konuya ilişkin hüküm bulunmamaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        '6102 sayılı Türk Ticaret Kanunu’na göre, kollektif şirkette iflasın sonuçlarıyla ilgili aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Ortağın ölümü de kural olarak sona erme sebepleri arasında sayılmıştır',
-            'B': 'Ortağın kişisel iflası şirket tüzel kişiliğini etkilemeyen kişisel bir olgudur',
-            'C': 'İflas eden ortağın payı tasfiye edilerek iflas masasına ödenir',
-            'D': 'Ortaklardan birinin iflası şirket için sona erme sebebi oluşturur',
-            'E': 'Diğer ortaklar şirketin devamını kararlaştırabilir',
+            'A': 'Ortaklardan birinin iflası, şirket için sona erme sebebidir',
+            'B': 'Şirketin iflası, ortakların da iflasını gerektirir',
+            'C': 'Müflis ortak çıkarılarak şirketin devam etmesi sağlanabilir',
+            'D': 'Ortaklar, koydukları sermaye için şirketin iflas masasına giremez',
+            'E': 'Çıkarılan müflis ortağın payı, iflas masasına ödenir',
         },
         'B',
-        'TTK md. 243 uyarınca ortaklardan birinin iflası kollektif şirket için sona erme sebeplerindendir; diğer ortaklar şirketin devamını kararlaştırabilir.',
+        'TTK md. 240/1: şirketin iflası ortakların iflasını GEREKTİRMEZ; depo kararına uyulmazsa ortakların iflası ayrıca istenebilir. Ortaklardan birinin iflası sona erme sebebidir (md. 243/1-e); ancak müflis ortak çıkarılarak şirket diğer ortaklar arasında devam edebilir ve müflisin payı masaya ödenir (md. 254). Ortaklar koydukları sermaye için şirketin masasına giremez (md. 241).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 240, 241, 243, 254',
     ),
     # düzey 3
     '0037': patch(
-        'Bir kollektif şirkette ortaklar arasında sürekli anlaşmazlık çıkmakta, şirketin faaliyeti fiilen durmuş bulunmaktadır. Bir ortak sözleşmede öngörülen sürenin dolmasını beklemeden şirketin sona ermesini istemektedir. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Süreli kurulmuş bir kollektif şirkette ortaklardan biri, şirketin hesaplarında şirkete ihanet etmiştir. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi doğrudur?',
         {
-            'A': 'Ortağın tek yolu payını devretmek olup fesih davası açma hakkı bulunmamaktadır',
-            'B': 'Haklı sebeplerin varlığında ortak, şirketin feshini mahkemeden isteyebilir',
-            'C': 'Haklı sebep bulunsa dahi mahkeme yalnızca ortağın şirketten çıkarılmasına karar verebilir',
-            'D': 'Fesih ancak ortakların tamamının bu yönde karar almasıyla gerçekleşebilir',
-            'E': 'Belirli süreli kurulan şirket ancak sürenin dolmasıyla sona erebileceğinden dava dinlenmez',
+            'A': 'Süre dolmadan, haklı sebebe dayanılarak şirketin feshi istenemez',
+            'B': 'İhanet eden ortak, bu sebebe dayanarak şirketin feshini dava edemez',
+            'C': 'Fesih davasını, ancak ortakların çoğunluğu birlikte açabilir',
+            'D': 'Şirket, ihanetin öğrenildiği tarihte kendiliğinden sona erer',
+            'E': 'İhanet eden ortak, şirketten çıkarılamaz; yalnız fesih istenebilir',
         },
         'B',
-        'TTK md. 245 uyarınca haklı sebeplerin varlığında mahkeme, ortaklardan birinin talebiyle şirketin feshine karar verebilir; md. 255 uyarınca çıkarma da istenebilir.',
+        'TTK md. 245/1-a: bir ortağın şirketin yönetiminde veya hesaplarının çıkarılmasında şirkete İHANET etmesi haklı sebeptir. Kendisinde fesih sebebi doğan ortağın DAVA HAKKI YOKTUR (md. 245/2). Haklı sebeple fesih her zaman mahkemeden istenebilir; süre dolması veya çoğunluk aranmaz (md. 243; TBK md. 639/1-7). Diğer ortaklar o ortağın çıkarılmasına da karar verebilir (md. 255).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 243, 245, 255; 6098 sayılı Türk Borçlar Kanunu md. 639',
     ),
     # düzey 2
     '0038': patch(
@@ -545,12 +562,13 @@ _PATCHES = {
         {
             'A': 'Kişisel emeğini sermaye olarak koyan ortak da kâr payına hak kazanır',
             'B': 'Kollektif şirkete kişisel emek sermaye olarak konulabilir',
-            'C': 'Ticari itibar da şahıs şirketlerinde sermaye olarak kabul edilir',
+            'C': 'Ticari itibar da kollektif şirkete sermaye olarak konulabilir',
             'D': 'Kişisel emek ve ticari itibar hiçbir şirket türüne sermaye olarak konulamaz',
             'E': 'Sermaye şirketlerine kişisel emek ve ticari itibar sermaye olarak konulamaz',
         },
         'D',
-        'TTK md. 127 uyarınca kişisel emek ve ticari itibar şirkete sermaye olarak konulabilir; yasak yalnızca sermaye şirketleri bakımından geçerlidir.',
+        'TTK md. 127: kişisel emek ve ticari itibar, kanunda aksine hüküm olmadıkça ticaret şirketlerine sermaye olarak konulabilir; KOLLEKTİF şirkette bu yönde bir yasak yoktur. Yasak SERMAYE ŞİRKETLERİ (anonim md. 342, limited md. 581, sermayesi paylara bölünmüş komandit md. 569) ile komandit şirketin KOMANDİTER ortağı (md. 307/2) için geçerlidir. Emeğini koyan ortak da kârdan pay isteyebilir (md. 228).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 124, 127, 228, 307, 342, 569, 581',
     ),
     # düzey 2
     '0039': patch(
@@ -580,16 +598,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0041': patch(
-        'Bir adi komandit şirkette komanditer ortak, sermaye koyduğu gerekçesiyle şirketin günlük işlerini yürütmek ve üçüncü kişilerle sözleşme imzalamak istemektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Sözleşmesinde özel hüküm bulunmayan bir komandit şirkette komanditer ortakla ilgili, 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Komanditer ortak yıl sonunda bilanço ve gelir tablosunu inceleyebilir',
-            'B': 'Haklı sebeplerin varlığında mahkeme defterlerin incelenmesine izin verebilir',
-            'C': 'Şirketin yönetimi ve temsili komandite ortaklara aittir',
-            'D': 'Komanditer ortak sermaye koyduğundan yönetim ve temsil yetkisini kullanabilir',
-            'E': 'Komanditer ortak şirketin işleri hakkında bilgi alabilir',
+            'A': 'İş yılı sonunda bilançoyu bir uzmana inceletebilir',
+            'B': 'Şirkete ticari mümessil olarak atanabilir',
+            'C': 'Yöneticilerin yetkileri içindeki işlemlerine itiraz edemez',
+            'D': 'Şirket sözleşmesinin değiştirilmesinde oy hakkı yoktur',
+            'E': 'Ortak sıfatıyla şirketi temsil edemez',
         },
         'D',
-        'TTK md. 309 ve 310 uyarınca komanditer ortak yönetim işlerini göremez ve şirketi temsil edemez; denetim ve bilgi alma hakları saklıdır.',
+        'TTK md. 309: her ortağın bir oy hakkı vardır; komanditer yönetime katılamaz ve yöneticilerin yetkileri içindeki işlere itiraz edemez, ancak ŞİRKET SÖZLEŞMESİNİN DEĞİŞTİRİLMESİ, birleşme ve ortak alınması gibi temel işlemlerde OY HAKKINA SAHİPTİR. İş yılı sonu incelemesini uzmana yaptırabilir (md. 310/2). Ortak sıfatıyla temsil yetkisi yoktur; sözleşmede aksi yoksa ticari mümessil atanabilir (md. 318/2).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 309, 310, 318',
     ),
     # düzey 3
     '0042': patch(
@@ -619,42 +638,45 @@ _PATCHES = {
     ),
     # düzey 2
     '0044': patch(
-        'Sermayesi paylara bölünmüş bir komandit şirketin yöneticileri, şirkete uygulanacak hükümleri araştırmaktadır. Şirkette hem komandite hem komanditer ortaklar bulunmaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Sermayesi paylara bölünmüş bir komandit şirkette hem komandite hem komanditer ortaklar bulunmaktadır. 6102 sayılı Türk Ticaret Kanunu’na göre, bu şirketle ilgili aşağıdakilerden hangisi yanlıştır?',
         {
             'A': 'Şirketin sermayesi paylara bölünmüş olup pay senedi çıkarılabilir',
             'B': 'Şirkete kural olarak limited şirkete ilişkin hükümler uygulanır',
             'C': 'Komandite ortakların sorumluluğu sınırsız, komanditerlerinki sermaye payıyla sınırlıdır',
             'D': 'Şirkete kural olarak anonim şirkete ilişkin hükümler uygulanır',
-            'E': 'Komandite ortakların durumu bakımından kollektif şirket hükümleri saklıdır',
+            'E': 'Komanditelerin yönetim ve temsil yetkilerine komandit şirket hükümleri uygulanır',
         },
         'B',
-        'TTK md. 565 uyarınca sermayesi paylara bölünmüş komandit şirkete, komandite ortakların durumuna ilişkin kollektif şirket hükümleri saklı kalmak üzere anonim şirket hükümleri uygulanır.',
+        'TTK md. 564-565: komanditelerin birbirleriyle, komanditerlerle ve üçüncü kişilerle ilişkileri, özellikle yönetim ve temsil yetkileri KOMANDİT ŞİRKET hükümlerine tabidir. Bunun dışında, aksine hüküm bulunmadıkça ANONİM ŞİRKET hükümleri uygulanır; limited şirket hükümleri uygulanmaz. Komanditeler kollektif şirket ortağı, diğerleri anonim şirket pay sahibi gibi sorumludur.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 564, 565',
     ),
     # düzey 3
     '0045': patch(
-        'Bir adi komandit şirkette komanditer ortak, taahhüt ettiği sermayeyi henüz tamamen ödememiştir. Şirket alacaklıları, borcun şirketten tahsil edilemediğini belirterek bu ortağa başvurmuştur. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir komandit şirkette komanditer ortak (K), 400.000 TL sermaye taahhüt etmiş ve 250.000 TL’sini ödemiştir. Şirket aleyhine 500.000 TL için yapılan icra takibi semeresiz kalmıştır. 6102 sayılı Türk Ticaret Kanunu’na göre, alacaklı (K)’den en çok kaç TL isteyebilir?',
         {
-            'A': 'Komanditer ortağın sorumluluğu ödediği sermaye tutarı kadar olup kalan taahhüt dikkate alınmaz',
-            'B': 'Komanditer ortağın sorumluluğu ancak şirketin iflasına karar verilmesiyle doğabilir',
-            'C': 'Komanditer ortağın sorumluluğu taahhüt ettiği sermaye ile sınırlı olup ödenmemiş kısım oranında sürmektedir',
-            'D': 'Komanditer ortağa başvurulamaz; şirket borçlarından yalnızca komandite ortaklar sorumludur',
-            'E': 'Komanditer ortak da şirket alacaklılarına karşı, sermayesini ödemiş olup olmadığına bakılmaksızın borçların tamamından sorumludur',
+            'A': '50.000',
+            'B': '100.000',
+            'C': '150.000',
+            'D': '250.000',
+            'E': '400.000',
         },
         'C',
-        'TTK md. 319 ve 322 uyarınca komanditer ortağın sorumluluğu koymayı taahhüt ettiği sermaye ile sınırlıdır; ödenmemiş kısım oranında alacaklılara karşı sorumluluğu sürer.',
+        'TTK md. 322/1: komanditer, taahhüt ettiği sermaye borcunun HENÜZ ÖDEMEDİĞİ TUTARINA KADAR şirket alacaklılarına karşı sorumludur: 400.000 − 250.000 = 150.000 TL. Alacaklılar, şirket sona ermedikçe veya şirkete karşı yapılan takip SEMERESİZ kalmadıkça komanditere başvuramaz; olayda bu koşul gerçekleşmiştir.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 319, 322',
     ),
     # düzey 2
     '0046': patch(
-        'Bir adi komandit şirkette komandite ortaklardan biri ölmüş, şirket sözleşmesinde şirketin devamına ilişkin hüküm bulunmamaktadır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Sözleşmesinde özel hüküm bulunmayan bir komandit şirketle ilgili, 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Komandite ortağın ölümü şirketin işleyişini etkilemeyen kişisel bir olgudur',
-            'B': 'Kalan ortaklar mirasçılarla birlikte şirketin devamını kararlaştırabilir',
-            'C': 'Komanditer ortağın ölümü kural olarak şirketi sona erdirmez',
-            'D': 'Komandite ortağın ölümü şirket için sona erme sebebi oluşturur',
-            'E': 'Sona erme hâlinde şirket tasfiye sürecine girer ve unvanına ilgili ibare eklenir',
+            'A': 'Komanditer ortağın ölümü, şirketi sona erdirir',
+            'B': 'Komandite ortakların gerçek kişi olması gerekir',
+            'C': 'Komandite ortağın iflası, sona erme sebebidir',
+            'D': 'Komanditer ortağın kısıtlanması, şirketi sona erdirmez',
+            'E': 'Komandite ortağın ölümünde mirasçılarla devam kararı alınabilir',
         },
         'A',
-        'TTK md. 328 yollamasıyla md. 243 uyarınca komandite ortağın ölümü sona erme sebebidir; komanditer ortağın ölümü ise şirketi kural olarak sona erdirmez.',
+        'TTK md. 328: sözleşmede aksine hüküm yoksa KOMANDİTERİN ölümü veya kısıtlanması şirketi SONA ERDİRMEZ. Diğer hâllerde kollektif şirket hükümleri uygulanır: komandite ortağın iflası sona erme sebebidir (md. 243/1-e); ölümünde mirasçılar ile diğer ortaklar oybirliğiyle devam kararı alabilir (md. 253/1). Komandite ortaklar gerçek kişi olmalıdır (md. 304/3).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 243, 253, 304, 328',
     ),
     # düzey 2
     '0047': patch(
@@ -684,16 +706,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0049': patch(
-        'İki kişi belirli bir inşaat işini birlikte yürütmek üzere yazılı sözleşme yapmış, kazanç ve zararı paylaşmayı kararlaştırmış; ticaret siciline hiçbir başvuru yapmamıştır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Ortaklık sözleşmesinde özel hüküm bulunmayan bir adi ortaklıkla ilgili, 6098 sayılı Türk Borçlar Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Adi şirketin tüzel kişiliği bulunmamaktadır',
-            'B': 'Adi şirket sözleşmesi kural olarak herhangi bir şekle bağlı değildir',
-            'C': 'Ortaklar üçüncü kişilere karşı müteselsilen sorumlu olur',
-            'D': 'Şirkete ait haklar ortaklara elbirliğiyle mülkiyet esasına göre aittir',
-            'E': 'Adi şirket, sözleşmenin yazılı yapılmasıyla tüzel kişilik kazanmış olur',
+            'A': 'Ortaklık malları, elbirliği hâlinde bütün ortaklara aittir',
+            'B': 'Ortaklık kararları, bütün ortakların oybirliğiyle alınır',
+            'C': 'Yönetim yetkisi olmayan ortak da defterleri inceleyebilir',
+            'D': 'Bütün ortaklar, ortaklığı yönetme hakkına sahiptir',
+            'E': 'Kazanç payları, katılım paylarının değeriyle orantılıdır',
         },
         'E',
-        'TBK md. 620 vd. uyarınca adi şirketin tüzel kişiliği yoktur; sözleşme şekle bağlı olmayıp yazılı yapılması tüzel kişilik doğurmaz.',
+        'TBK md. 623: aksi kararlaştırılmamışsa her ortağın kazanç ve zarardaki payı, katılım payının değerine ve niteliğine BAKILMAKSIZIN EŞİTTİR. Kararlar oybirliğiyle alınır (md. 624); yönetim başkasına bırakılmadıkça bütün ortaklar yönetme hakkına sahiptir (md. 625). Her ortak defter ve kayıtları inceleyebilir (md. 631). Ortaklık malları elbirliği hâlinde bütün ortaklara aittir (md. 638).',
+        ref='6098 sayılı Türk Borçlar Kanunu md. 623, 624, 625, 631, 638',
     ),
     # düzey 3
     '0050': patch(
@@ -801,7 +824,7 @@ _PATCHES = {
     ),
     # düzey 2
     '0058': patch(
-        'Şahıs şirketlerinde sermaye olarak konulabilecek değerlere ilişkin olarak aşağıdaki ifadeler ileri sürülmüştür: I. Kollektif şirkete kişisel emek sermaye olarak konulabilir. II. Komanditer ortak kişisel emeğini sermaye olarak koyabilir. III. Limited şirkete ticari itibar sermaye olarak konulamaz. Buna göre bu ifadelerden hangileri doğrudur?',
+        'Ticaret şirketlerine sermaye konulmasıyla ilgili aşağıdaki ifadeler verilmiştir.\n\nI. Kollektif şirkete kişisel emek sermaye olarak konulabilir.\nII. Komanditer ortak, ticari itibarını sermaye olarak koyabilir.\nIII. Limited şirkete vadesi gelmemiş alacak sermaye olarak konulamaz.\n\n6102 sayılı Türk Ticaret Kanunu’na göre, bu ifadelerden hangileri doğrudur?',
         {
             'A': 'Yalnız II',
             'B': 'I, II ve III',
@@ -810,20 +833,22 @@ _PATCHES = {
             'E': 'II ve III',
         },
         'C',
-        'TTK md. 127, 307 ve 581 uyarınca kollektif şirkete kişisel emek konulabilir ve limited şirkete ticari itibar konulamaz; komanditer ortak ise kişisel emeğini sermaye olarak koyamayacağından II yanlıştır.',
+        'I doğrudur: kanunda aksine hüküm olmadıkça ticaret şirketlerine kişisel emek konulabilir (TTK md. 127/1-e) ve kollektif şirket için bir yasak yoktur. II YANLIŞTIR: komanditer, kişisel emeğini ve TİCARİ İTİBARINI sermaye olarak KOYAMAZ (md. 307/2). III doğrudur: limited şirkete hizmet edimi, kişisel emek, ticari itibar ve vadesi gelmemiş alacak konulamaz (md. 581/1).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 127, 307, 581',
     ),
     # düzey 2
     '0059': patch(
         'Bir limited şirket, genel kurul kararıyla tür değiştirerek anonim şirkete dönüşmek istemektedir. Ortaklardan biri işlemin sonuçlarını değerlendirmektedir. Buna göre aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Tür değiştirmede şirketin hak ve borçları yeni türe geçer',
+            'A': 'Şirketin hak ve borçları, yeni türdeki şirkette aynen devam eder',
             'B': 'Tür değiştirmede şirketin tüzel kişiliği devam eder',
             'C': 'Limited şirketin anonim şirkete dönüşmesi kanunen mümkündür',
-            'D': 'Tür değiştiren şirket tasfiye edilir ve yerine yeni bir tüzel kişilik kurulur',
+            'D': 'Tür değiştiren şirket tasfiye edilir ve yerine yeni bir şirket kurulur',
             'E': 'Ortakların şirketteki payları ve hakları tür değiştirmede korunur',
         },
         'D',
-        'TTK md. 180-181 uyarınca tür değiştirmede tüzel kişilik devam eder, tasfiye yapılmaz ve ortakların payları korunur.',
+        'TTK md. 180: yeni türe dönüştürülen şirket ESKİSİNİN DEVAMIDIR; tüzel kişilik sürer, tasfiye yapılmaz, hak ve borçlar aynı şirkette devam eder. Sermaye şirketi başka türde bir sermaye şirketine dönüşebilir (md. 181). Tür değiştirmede ortakların şirket payları ve hakları korunur (md. 183).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 180, 181, 183',
     ),
     # düzey 3
     '0060': patch(

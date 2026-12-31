@@ -57,11 +57,11 @@ STYLE_REF = "SGS Hukuk (gercek sinav yapisina kalibre: olay + kural uygulamasi)"
 ONEK = "hakrek-gen-"
 
 
-def patch(stem, options, answer, solution):
+def patch(stem, options, answer, solution, ref='6102 sayili Turk Ticaret Kanunu'):
     return {
         "stem": stem, "options": options, "answer": answer, "solution": solution,
         "source": {"kind": "generated", "styleRef": STYLE_REF,
-                   "legislationRef": '6102 sayili Turk Ticaret Kanunu'},
+                   "legislationRef": ref},
         "validYear": 2026, "mockExamId": None,
     }
 
@@ -182,7 +182,8 @@ _PATCHES = {
             'E': 'Haksız rekabetin doğması için rakibin tedarik zincirinin tümüyle durmuş olması gerekir',
         },
         'D',
-        'TTK md. 55/1-b uyarınca müşterilerle kendisinin sözleşme yapabilmesi için onları başkalarıyla yapmış oldukları sözleşmelere aykırı davranmaya yöneltmek haksız rekabet hâlidir.',
+        'TTK md. 55/1-b: SÖZLEŞMEYİ İHLALE VEYA SONA ERDİRMEYE YÖNELTMEK haksız rekabettir. Bentte sayılan hâller örnektir; rakibin tedarikçilerini çıkar önererek sözleşmelerini sona erdirmeye yöneltmek de bu kapsamdadır. Rakibin tedarikinin tümüyle durması aranmaz.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 55',
     ),
     # düzey 3
     '0010': patch(
@@ -234,7 +235,8 @@ _PATCHES = {
             'E': 'Bu davranış yalnızca ilgili mevzuattaki idari yaptırımı gerektirir, özel hukuk sonucu doğurmaz',
         },
         'D',
-        'TTK md. 55/1-e uyarınca kanun veya sözleşmeyle rakiplere de yüklenmiş olan ya da mesleki teamüle aykırı iş şartlarına uymamak haksız rekabet hâlidir.',
+        'TTK md. 55/1-e: kanun veya sözleşmeyle RAKİPLERE DE YÜKLENMİŞ olan ya da bir meslek dalında veya çevrede OLAĞAN OLAN iş şartlarına uymamak haksız rekabettir. Düşük fiyatın nedeni bu şartlara uyulmamasıysa fiyat serbestisi davranışı hukuka uygun hâle getirmez.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 55',
     ),
     # düzey 2
     '0014': patch(
@@ -251,16 +253,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0015': patch(
-        'Bir işletme, rakibinin üretim planlarını teknik bir çoğaltma yöntemiyle kopyalayarak devralmış ve kendi üretiminde doğrudan kullanmıştır. Planlar rakibin uzun süreli çalışmasının ürünüdür. Buna göre aşağıdakilerden hangisi doğrudur?',
+        'Bir işletme, rakibinin uzun süreli çalışmasının ürünü olan ve pazarlanmaya hazır hâle getirilmiş yazılımını, kendisi uygun bir katkıda bulunmadan teknik bir çoğaltma yöntemiyle kopyalayarak devralmış ve kendi işinde kullanmıştır. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi doğrudur?',
         {
             'A': 'Fikri mülkiyet tescili bulunmayan iş ürünleri serbestçe çoğaltılıp kullanılabilir',
             'B': 'Teknik çoğaltma yöntemiyle elde edilen bilgilerin kullanılması yalnızca ceza hükümlerine tabidir',
             'C': 'İş ürünlerinin devralınması ancak rakibin pazar payını yitirmesiyle haksız rekabet oluşturur',
-            'D': 'Bu davranış ancak kopyalanan planların ticari sır olarak nitelendirilmesi hâlinde haksız sayılır',
-            'E': 'İş ürünlerini teknik çoğaltma yöntemiyle devralıp yararlanmak haksız rekabet hâlidir',
+            'D': 'Bu davranış ancak kopyalanan ürünün ticari sır olarak nitelendirilmesi hâlinde haksız sayılır',
+            'E': 'Pazarlanmaya hazır ürünü teknik çoğaltmayla bu şekilde devralıp yararlanmak haksız rekabettir',
         },
         'E',
-        'TTK md. 55/1-c-3 uyarınca başkasının iş ürünlerini teknik çoğaltma yöntemleriyle devralıp onlardan yararlanmak haksız rekabet hâlidir.',
+        'TTK md. 55/1-c-3: kendisinin UYGUN BİR KATKISI OLMAKSIZIN başkasına ait PAZARLANMAYA HAZIR çalışma ürünlerini teknik çoğaltma yöntemleriyle devralıp onlardan yararlanmak haksız rekabettir. Tescil, ticari sır niteliği veya rakibin pazar payı kaybı aranmaz.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 55',
     ),
     # düzey 3
     '0016': patch(
@@ -539,14 +542,15 @@ _PATCHES = {
     '0037': patch(
         "Bir gazetede, yazarın izni olmaksızın ve içeriği değiştirilerek yayımlanan bir yazı haksız rekabet oluşturmaktadır.\n\nTTK'ya göre bu durumla ilgili aşağıdakilerden hangisi yanlıştır?",
         {
-            'A': 'Dava yayın sahibine karşı da açılabilir',
-            'B': 'Dava yayımlayana karşı da yöneltilebilir',
-            'C': 'Kural içeriği değiştirilerek yayımlanan yazılara da uygulanır',
-            'D': 'Yayın kuruluşuna dava ancak yazı sahibi belirlenemezse açılır',
+            'A': 'Yayın sorumluları gösterilemiyorsa dava işletme sahibine karşı açılabilir',
+            'B': 'Dava yazı işleri müdürüne karşı açılabilir',
+            'C': 'Kural, sahibinin onayına aykırı olarak yayımlanan yazılara da uygulanır',
+            'D': 'Yayın sorumlularına karşı dava, ancak yazının sahibi belirlenemezse açılabilir',
             'E': 'Yayın kuruluşları bu davaların dışında tutulmamıştır',
         },
         'D',
-        'TTK md. 58/1-a uyarınca yazı, sahibinin haberi olmaksızın ya da onayına aykırı olarak yayımlanmışsa davalar yazı işleri müdürü, genel yayın yönetmeni, ilan servisi şefi gibi yayın sorumlularına, bunlar gösterilemiyorsa işletme sahibine karşı açılabilir. Bu imkân yalnızca yazı sahibinin belirlenememesi (md. 58/1-c) hâline bağlı değildir.',
+        'TTK md. 58/1-a: yazı, sahibinin HABERİ OLMAKSIZIN ya da ONAYINA AYKIRI olarak yayımlanmışsa davalar yazı işleri müdürü, genel yayın yönetmeni ve ilan servisi şefi gibi sorumlulara; bunlar GÖSTERİLEMİYORSA işletme sahibine karşı açılabilir. Bu imkân yalnız yazı sahibinin belirlenememesi hâline bağlı değildir.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 58',
     ),
     # düzey 3
     '0038': patch(
@@ -555,11 +559,12 @@ _PATCHES = {
             'A': 'Doğru ve objektif verilere dayanan karşılaştırma da haksız rekabettir',
             'B': 'Gerçek dışı karşılaştırma haksız rekabettir',
             'C': 'Yanıltıcı karşılaştırma haksız rekabettir',
-            'D': 'Gereksiz yere incitici karşılaştırma haksız rekabettir',
-            'E': 'Rakibin tanınmışlığından yararlanan karşılaştırma haksız rekabettir',
+            'D': 'Rakibi gereksiz yere kötüleyen karşılaştırma haksız rekabettir',
+            'E': 'Rakibin tanınmışlığından gereksiz yere yararlanan karşılaştırma haksız rekabettir',
         },
         'A',
-        'TTK md. 55/1-a-5: kendisini, mallarını, iş ürünlerini, faaliyetlerini, fiyatlarını gerçeğe aykırı, yanıltıcı, gereksiz yere incitici veya rakibin tanınmışlığından yararlanan bir şekilde karşılaştırmak haksız rekabettir. Doğru ve objektif verilere dayanan karşılaştırma bu kapsamda değildir.',
+        'TTK md. 55/1-a-5: karşılaştırmanın GERÇEĞE AYKIRI, YANILTICI, rakibi GEREKSİZ YERE KÖTÜLEYİCİ veya gereksiz yere onun TANINMIŞLIĞINDAN YARARLANACAK şekilde yapılması haksız rekabettir. Doğru ve objektif verilere dayanan karşılaştırma bu hâllere girmediği sürece haksız rekabet değildir.',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 55',
     ),
     # düzey 2
     '0039': patch(
@@ -750,11 +755,12 @@ _PATCHES = {
             'A': 'Dava açma hakkına sahip olan kişi ihtiyati tedbir isteyebilir',
             'B': 'Mahkeme, mevcut durumun korunması amacıyla tedbire karar verebilir',
             'C': 'İhtiyati tedbir istemi ancak esas hakkındaki dava açıldıktan sonra ileri sürülebilir',
-            'D': 'Tedbir kararı, esas hakkındaki hükümden bağımsız olarak uygulanabilir',
+            'D': 'Mahkeme, yanıltıcı beyanların düzeltilmesine de tedbir yoluyla karar verebilir',
             'E': 'Tedbirle haksız rekabet oluşturan davranışın durdurulması ve mevcut durumun korunması birlikte sağlanabilir',
         },
         'C',
-        'TTK md. 61 ve usul hükümleri uyarınca ihtiyati tedbir, dava açılmadan önce de istenebilir.',
+        'TTK md. 61: dava açma hakkı bulunan kimsenin talebiyle mahkeme mevcut durumun korunmasına, haksız rekabetin önlenmesine ve yanıltıcı beyanların düzeltilmesine ihtiyati tedbir hükümlerine göre karar verebilir. İhtiyati tedbir DAVA AÇILMADAN ÖNCE de istenebilir (HMK md. 390); bu hâlde esas dava, kararın uygulanmasının istendiği tarihten itibaren iki hafta içinde açılmalıdır (HMK md. 397).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 61; 6100 sayılı Hukuk Muhakemeleri Kanunu md. 390, 397',
     ),
     # düzey 3
     '0054': patch(
@@ -810,16 +816,17 @@ _PATCHES = {
     ),
     # düzey 3
     '0058': patch(
-        'Bir işletme, rakibinin tanınmışlığından yararlanmak amacıyla reklamlarında rakibin markasına gereksiz yere gönderme yapmış ve karşılaştırmayı incitici biçimde kurgulamıştır. Buna göre aşağıdakilerden hangisi yanlıştır?',
+        'Bir işletme, rakibinin tanınmışlığından yararlanmak amacıyla reklamlarında rakibin markasına gereksiz yere gönderme yapmış ve karşılaştırmayı gereksiz yere kötüleyici biçimde kurgulamıştır. 6102 sayılı Türk Ticaret Kanunu’na göre, aşağıdakilerden hangisi yanlıştır?',
         {
-            'A': 'Rakibin tanınmışlığından yararlanan karşılaştırma haksız rekabet sayılır',
+            'A': 'Rakibin tanınmışlığından gereksiz yere yararlanan karşılaştırma haksız rekabet sayılır',
             'B': 'Karşılaştırmalı reklamlarda rakip markaya gönderme yapılması her durumda hukuka uygundur',
             'C': 'Doğru ve objektif verilere dayanan karşılaştırma kural olarak haksız rekabet değildir',
             'D': 'Zarar gören işletme reklamın durdurulmasını kusur aranmaksızın isteyebilir',
-            'E': 'Gereksiz yere incitici karşılaştırmalar da haksız rekabet oluşturur',
+            'E': 'Gereksiz yere kötüleyici karşılaştırmalar da haksız rekabet oluşturur',
         },
         'B',
-        'TTK md. 55/1-a-5 uyarınca gereksiz yere incitici veya rakibin tanınmışlığından yararlanan karşılaştırmalar haksız rekabet hâlidir.',
+        'TTK md. 55/1-a-5: karşılaştırmanın rakibi GEREKSİZ YERE KÖTÜLEYİCİ veya gereksiz yere onun TANINMIŞLIĞINDAN YARARLANACAK şekilde yapılması haksız rekabettir; bu nedenle rakip markaya gönderme her durumda hukuka uygun değildir. Tespit, men ve eski hâle getirme davaları için kusur aranmaz (md. 56).',
+        ref='6102 sayılı Türk Ticaret Kanunu md. 55, 56',
     ),
     # düzey 2
     '0059': patch(
