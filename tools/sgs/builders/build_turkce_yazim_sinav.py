@@ -76,16 +76,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0004': patch(
-        'Aşağıdaki cümlelerin hangisinde sayı adının yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde sayının yazımıyla ilgili bir yanlışlık yapılmıştır?',
         {
-            'A': 'Mağazadaki bütün kışlık ürünlerde bu hafta sonuna kadar yüzde elli indirim var.',
-            'B': 'Yaşlı adam, istasyonda kırk yıllık dostuyla karşılaşınca gözyaşlarını tutamadı.',
-            'C': 'Bu yıl sınıfımızda otuz iki öğrenci var ve hepsi aynı mahallede oturuyor.',
-            'D': 'Cumhuriyet, bin dokuz yüz yirmi üç yılında Türkiye Büyük Millet Meclisinde ilan edildi.',
-            'E': 'Mahalle sakinlerinin düzenlediği toplantıya yirmibeş kişi katıldı ve karar alındı.',
+            'A': 'Yarışmaya bu yıl 8’inci kez katılan ekip, ödülü yine kaptırdı.',
+            'B': 'Kalan üç yüz elli lirayı da ay sonunda ödeyeceğini söyledi.',
+            'C': 'Ankete katılanların yüzde 40’ı bu soruyu yanıtsız bırakmış.',
+            'D': 'Öğretmen, sınıftaki öğrencileri beşer kişilik gruplara ayırdı.',
+            'E': 'Kolileri taşıyan işçilere günün sonunda 2’şer şişe su dağıtıldı.',
         },
         'E',
-        'Birden çok sözcükten oluşan sayı adları ayrı yazılır: yirmi beş.',
+        'Üleştirme sayıları rakamla değil yazıyla gösterilir: “ikişer şişe”. “Üç yüz elli” ayrı yazılmış, “8’inci” sıra sayısında ek kesmeyle ayrılmış, “yüzde 40’ı” ve yazıyla gösterilen “beşer” doğru yazılmıştır.',
     ),
     # düzey 2
     '0005': patch(
@@ -115,16 +115,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0007': patch(
-        'Ek fiil olan “-ken” eki, eklendiği sözcüğe bitişik yazılır ve ünlü uyumlarına girmez.\n\nAşağıdaki cümlelerin hangisinde “-ken” ekinin yazımı bu kurala uymamaktadır?',
+        'Aşağıdaki cümlelerin hangisinde birleşik eylemin yazımıyla ilgili bir yanlışlık vardır?',
         {
-            'A': 'Babam, yemek yerken televizyon izlemeyi pek sevmezdi.',
-            'B': 'İşten eve dönerken fırına uğrayıp sıcak ekmek aldı.',
-            'C': 'Çocukken her yaz dedemlerin köyündeki bu parkta oynardık.',
-            'D': 'Sabah okula gider ken eski mahalleden bir arkadaşını gördü.',
-            'E': 'Hava güzelken sahile inip uzun bir yürüyüşe çıkalım.',
+            'A': 'Salondaki gerginliği daha kapıdan girerken hissettim.',
+            'B': 'Kurul, eksik belgeyle yapılan başvuruyu reddetti.',
+            'C': 'Yokluğumuzun fark edilmeyeceğini düşünerek erken çıktık.',
+            'D': 'Yıllar önce terkettiği kasabaya bir gün döneceğini biliyordu.',
+            'E': 'Bunca kusurunu yakından görmesine karşın küçük kardeşini yine affetti.',
         },
         'D',
-        "'-ken' ektir ve bitişik yazılır: giderken.",
+        '“Terk etmek” birleşik eyleminde ses düşmesi ya da türemesi olmadığından sözcükler ayrı yazılır: “terk ettiği”. “Fark edilmek” de bu nedenle ayrıdır. “Affetmek”, “hissetmek” ve “reddetmek” eylemlerinde ünsüz türemesi olduğu için bitişik yazım doğrudur.',
     ),
     # düzey 3
     '0008': patch(
@@ -167,42 +167,42 @@ _PATCHES = {
     ),
     # düzey 2
     '0011': patch(
-        'Aşağıdaki cümlelerin hangisinde tarihin yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yanlışlık vardır?',
         {
-            'A': "Mahallemizdeki eski sinema binası 1950'li yıllarda yapılmış.",
-            'B': "Türkiye Büyük Millet Meclisi 23 Nisan 1920'de Ankara'da açıldı.",
-            'C': 'Veli toplantısı 4 Mayıs Pazartesi günü saat on dörtte okulda yapılacak.',
-            'D': 'Okullar her yıl eylül ayında açılır, haziran ayında kapanır.',
-            'E': "29 ekim 1923'te Cumhuriyet ilan edildi ve bu gün her yıl coşkuyla kutlanır.",
+            'A': 'Yarışma için başvurular 3 Mayıs’ta sona erecek.',
+            'B': 'Bu yaylaya ilk kar genellikle aralık sonunda düşer.',
+            'C': 'Yönetim, gündemi yetiştiremeyince toplantıyı önümüzdeki salı gününe erteledi.',
+            'D': 'Sergi, 14 Mart 2025 Cuma günü ziyarete kapandı.',
+            'E': 'Okullar bu yıl Eylül ayının ikinci haftasında açılacakmış.',
         },
         'E',
-        "Belirli bir tarih bildiren ay adları büyük harfle başlar: 29 Ekim 1923. Belirli tarih bildirmeyen ay adı ('eylül ayında') küçük harfle yazılır.",
+        'Belirli bir tarih bildirmeyen ay ve gün adları küçük harfle başlar: “eylül ayının”. “Önümüzdeki salı” ve “aralık sonunda” bu kurala uyar. “14 Mart 2025 Cuma” ve “3 Mayıs” belirli tarih olduğundan büyük harfle yazılır.',
     ),
     # düzey 2
     '0012': patch(
-        'Aşağıdaki cümlelerin hangisinde yer adının yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yanlışlık vardır?',
         {
-            'A': "Hafta sonu ailecek Ankara Kalesi'ni ziyaret edip çarşıda dolaştık.",
-            'B': "Geçen yaz Marmara Denizi'nde yüzdük, akşamları da sahilde yürüdük.",
-            'C': "Bu yaz arkadaşlarımla birlikte balonla Kapadokya'yı gezdik.",
-            'D': 'Kışın arkadaşlarımla birlikte Uludağa kayak yapmaya gittik.',
-            'E': "Doğu Karadeniz'in yeşil yaylaları özellikle yaz aylarında çok güzeldir.",
+            'A': 'Toroslar’ın kuzeyinde kalan yaylalar yazın kalabalıklaşır.',
+            'B': 'Van Gölü’nün çevresindeki köylerde kış uzun sürer.',
+            'C': 'Güneydoğu Anadolu’da bu yıl çiftçilerin dört gözle beklediği yağış gerçekleşmedi.',
+            'D': 'Ailesi yıllar önce göç edip şehrin Batısındaki bir mahalleye yerleşmiş.',
+            'E': 'Rüzgâr iki gündür güneyden esiyor, hava yine de ısınmadı.',
         },
         'D',
-        "Özel adlara gelen çekim ekleri kesmeyle ayrılır: Uludağ'a. Diğer yer adları kurala uygun yazılmıştır.",
+        'Yön bildiren sözcükler, bir yer adının parçası değilse küçük harfle başlar: “şehrin batısındaki”. “Güneyden” ve “Toroslar’ın kuzeyinde” sözleri de bu nedenle küçük harflidir. “Güneydoğu Anadolu” bölge adı, “Van Gölü” yer adı olduğundan büyük harfle yazılır.',
     ),
     # düzey 2
     '0013': patch(
-        'Aşağıdaki cümlelerin hangisinde ses düşmesiyle ilgili bir yazım yanlışı vardır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözcüğün yazımı yanlıştır?',
         {
-            'A': 'Komşumuzun büyük oğlu bu yıl askere gitti, annesi çok duygulandı.',
-            'B': 'Yaşlı kadın, torununun alnına sevgiyle bir öpücük kondurdu.',
-            'C': 'Soğuk havada üşüyen çocuk, burnunu cebindeki mendille sildi.',
-            'D': 'Uzun yürüyüşün sonunda susuzluktan herkesin ağızı kurumuştu.',
-            'E': 'Merdivenleri çıkarken göğsünde hafif bir ağrı hissetti.',
+            'A': 'Kamyonun **egzozundan** çıkan duman sokağı kapladı.',
+            'B': 'Öğrenciler, deneyi okulun **laboratuvarında** yaptı.',
+            'C': 'Doğum gününde arkadaşlarının **sürpriziyle** karşılaştı.',
+            'D': 'Yazarın **orjinal** el yazmaları bu müzede duruyor.',
+            'E': 'Takım, dünkü **antrenmanı** yağmur altında tamamladı.',
         },
         'D',
-        "'Ağız' sözcüğü ünlüyle başlayan ek alınca ikinci hecedeki ünlü düşer: ağzı. 'Oğlu, burnu, göğsü, alnı' doğru yazılmıştır.",
+        'Sözcüğün doğru yazımı “orijinal”dir. “Laboratuvar”, “sürpriz”, “egzoz” ve “antrenman” sözcükleri doğru yazılmıştır.',
     ),
     # düzey 2
     '0014': patch(
@@ -258,16 +258,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0018': patch(
-        'Aşağıdaki cümlelerin hangisinde noktalama yanlışı yoktur?',
+        'Yazar, okurlarına şunu sordu ( ) “İnsan ( ) çocukluğunda okuduğu kitapları neden unutmaz ( )” Yanıtı yine kendisi verdi ( ) İlk okumanın tadı başkadır ( )\n\nBu parçada ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?',
         {
-            'A': 'Kırtasiyeden kitap, defter, ve kalem alıp eve döndüm.',
-            'B': 'Yarın görüşürüz, dedi, ve kapıyı kapatıp gitti.',
-            'C': 'Eyvah, son otobüsü de kaçırdık!',
-            'D': "Toplantı saat 14.00'te başladı ve akşama kadar sürdü?",
-            'E': 'Bu saatte apar topar nereye gidiyorsun.',
+            'A': '(:) (;) (?) (.) (.)',
+            'B': '(;) (,) (?) (;) (.)',
+            'C': '(:) (,) (?) (:) (.)',
+            'D': '(:) (,) (.) (:) (.)',
+            'E': '(,) (,) (?) (:) (...)',
         },
         'C',
-        "Ünlemden sonra virgül ve duygu cümlesi sonunda ünlem doğru kullanılmıştır. Soru cümlesinin sonuna soru işareti konmalı, 've'den önce virgül konmamalı, bildirme cümlesi soru işaretiyle bitmemelidir.",
+        'Alıntıdan önce iki nokta, yüklemden uzak düşen özneden (“insan”) sonra virgül, soru cümlesinin sonuna soru işareti konur. Verilen yanıt açıklanacağı için “verdi” sözcüğünden sonra iki nokta, tamamlanan cümlenin sonuna da nokta getirilir.',
     ),
     # düzey 3
     '0019': patch(
@@ -284,29 +284,29 @@ _PATCHES = {
     ),
     # düzey 2
     '0020': patch(
-        'Aşağıdaki cümlelerin hangisinde mantık hatasından kaynaklanan bir anlatım bozukluğu vardır?',
+        'Aşağıdaki cümlelerin hangisinde mantık yanlışından kaynaklanan bir anlatım bozukluğu vardır?',
         {
-            'A': 'Sınava on dakika geç kaldığı için görevliler onu içeri almadı.',
-            'B': 'Yağmur şiddetlenince hakem maçı ertelemeye karar verdi.',
-            'C': 'Bütün dönem boyunca tembellik ettiği için sınıfın en başarılısı seçilip ödül aldı.',
-            'D': 'Gün boyu bahçede çalışıp çok yorulduğu için erkenden yattı.',
-            'E': 'Gişede bilet kalmadığı için konsere gidemedik ve eve döndük.',
+            'A': 'Sınavı bu yıl kazanamazsa bir yıl daha hazırlanmayı göze almış.',
+            'B': 'Bu fide, değil dondurucu soğuğa, hafif bir serinliğe bile dayanamaz.',
+            'C': 'Böyle bir ihmal, bırakın ağır yaralanmayı, küçük bir çiziğe bile yol açabilir.',
+            'D': 'Yağmur bastırsa bile yürüyüşü yarıda kesmeyeceğimizi söyledik.',
+            'E': 'Kardeşim, bırakın kitap okumayı, masadaki gazetelerin başlıklarına bile bakmıyor.',
         },
         'C',
-        'Tembellik ödül almanın nedeni olamaz; neden-sonuç ilişkisi mantıksız kurulmuştur.',
+        '“Bırakın … bile” kalıbında önem sırası yanlış kurulmuştur; ağır yaralanma küçük bir çizikten daha önemlidir. Doğrusu “bırakın küçük bir çiziği, ağır yaralanmaya bile yol açabilir” olmalıdır. Kitap–gazete başlığı ve soğuk–serinlik sıralamaları mantıklıdır; öteki iki cümlede de çelişki yoktur.',
     ),
     # düzey 3
     '0021': patch(
-        'Aşağıdaki cümlelerin hangisinde birleşik fiilin yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözün yazımı yanlıştır?',
         {
-            'A': 'Bana yaptığı bu haksızlıktan sonra onu asla af etmeyeceğim.',
-            'B': 'Öğrenci, dönem ödevini zamanında öğretmenine teslim etti.',
-            'C': 'Yolda düşen yaşlı adama hep birlikte yardım ettik.',
-            'D': 'Toplantıya geç kaldığı için herkesten içtenlikle özür diledi.',
-            'E': 'Kalabalık bir şehirde yaşamasına rağmen kendini çok yalnız hissetti.',
+            'A': '**Ard arda** gelen kötü haberler hepimizi sarstı.',
+            'B': 'Müdür, çalışanlarla **yüz yüze** görüşmeyi yeğliyordu.',
+            'C': 'Yangın alarmı çalınca salonu **apar topar** boşalttılar.',
+            'D': 'Güneşli hava **birdenbire** karardı, dolu yağmaya başladı.',
+            'E': 'Hırsızlar, evin bütün odalarını **darmadağın** etmişti.',
         },
         'A',
-        "Birleşik fiilde ses düşmesi ya da türemesi olursa birleşik fiil bitişik yazılır: af + etmek → affetmek. 'Teslim etmek, yardım etmek' ses olayı olmadığı için ayrı; 'hissetmek' (his+etmek) bitişik yazılır.",
+        'Sözün doğru yazımı “art arda”dır. “Apar topar” ve “yüz yüze” ikilemeleri ayrı, “darmadağın” pekiştirmeli sıfatı ve “birdenbire” zarfı bitişik yazılır; bunlarda yanlışlık yoktur.',
     ),
     # düzey 3
     '0022': patch(
@@ -323,42 +323,42 @@ _PATCHES = {
     ),
     # düzey 2
     '0023': patch(
-        'Aşağıdaki cümlelerin hangisinde ünsüz yumuşamasıyla ilgili bir yazım yanlışı vardır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözün yazımı yanlıştır?',
         {
-            'A': 'Sokağın sonunda çocukların oynadığı küçük bir park vardı.',
-            'B': 'Okuduğu kitabı masanın üstünde unutup aceleyle çıkmış.',
-            'C': 'Mutfaktaki dolabın kapağı taşınırken kırılmış.',
-            'D': 'Yorulunca yaşlı ağaçın gölgesinde biraz dinlendik.',
-            'E': 'Annem, yeni aldığımız halının renginden pek hoşlanmadı.',
+            'A': 'Bahçe kapısını saran **hanımeli** bütün sokağı kokutuyordu.',
+            'B': 'Kurulun **göz ardı** ettiği öneri bu yıl yeniden gündemde.',
+            'C': 'Çocuklar, ıslak kumların üzerinde **yalın ayak** koşmayı severdi.',
+            'D': 'Duvarları **açıkyeşile** boyatınca salon daha ferah göründü.',
+            'E': 'Sınıfın en **ağırbaşlı** öğrencisi o gün hiç susmadı.',
         },
         'D',
-        "'Ağaç' sözcüğü ünlüyle başlayan ek alınca sondaki 'ç' yumuşar: ağacın. Diğer sözcüklerde yumuşama doğru yansıtılmıştır.",
+        'Renklerin tonunu belirten “açık, koyu” gibi sözler renk adından ayrı yazılır: “açık yeşil”. “Göz ardı” ve “yalın ayak” sözlerinin ayrı, “hanımeli” ve “ağırbaşlı” sözcüklerinin bitişik yazımı doğrudur.',
     ),
     # düzey 2
     '0024': patch(
         'Aşağıdaki cümlelerin hangisinde yazım yanlışı yoktur?',
         {
-            'A': 'Toplantıya katılan herkes, yönetimin bu kararını doğru buldu.',
-            'B': 'Herkez bu karara itiraz etti ve toplantıyı terk etti.',
-            'C': 'Bu konuda hiç bir fikrim yok, istersen başkasına sor.',
-            'D': 'Yarınki maçı arkadaşlarınla birlikte izleyecekmisin?',
-            'E': 'Toplantı yarın saat üçde başlayacak, geç kalmayalım.',
+            'A': 'Konuklar, “Hoş geldiniz!” sözünü duyunca hep birlikte ayağa kalktı.',
+            'B': 'Kutuyu açınca ipliklerin bir birine dolandığını gördük.',
+            'C': 'Şöför, yolculara molanın yirmi dakika süreceğini duyurdu.',
+            'D': 'Akşam yemeğinden sonra kitap okur yada müzik dinlerdi.',
+            'E': 'Aramızdaki yaş farkı çok az, oysa ki herkes onu benden çok küçük sanıyor.',
         },
         'A',
-        "'Herkez' yerine 'herkes', 'hiç bir' yerine 'hiçbir', 'üçde' yerine 'üçte', 'izleyecekmisin' yerine 'izleyecek misin' yazılmalıdır.",
+        '“Hoş geldiniz” sözü ayrı yazılır; konuklarla ilgili cümlede yanlışlık yoktur. Öteki cümlelerde “oysaki” bitişik, “ya da” ayrı, “birbirine” bitişik yazılmalıdır; “şöför” sözcüğünün doğrusu ise “şoför”dür.',
     ),
     # düzey 2
     '0025': patch(
-        'Aşağıdaki cümlelerin hangisinin sonuna ünlem işareti konmalıdır?',
+        'Aşağıdaki cümlelerin hangisinde kesme işaretinin kullanımıyla ilgili bir yanlışlık vardır?',
         {
-            'A': 'Yönetim kurulu toplantısı yarın saat üçte başlayacak',
-            'B': 'Yarın sabah güneş doğmadan erkenden yola çıkacağız',
-            'C': 'Tahtadaki bu zor soruyu sınıfta kim çözdü',
-            'D': 'Eyvah, koşarak geldik ama otobüsü yine kaçırdık',
-            'E': 'Okuduğum kitabı salondaki masanın üstüne bıraktım',
+            'A': 'Şairin ilk kitabı 1954’te küçük bir yayınevinden çıkmıştı.',
+            'B': 'Sözcüğün doğru yazımını TDK’nin sözlüğünden öğrendik.',
+            'C': 'Kızılırmak’ın iki yakasını birleştiren köprü onarıma alındı.',
+            'D': 'Öykülerinde Anadolu’lu kadınların yaşadıklarını yalın bir dille anlattı.',
+            'E': 'Müzede Atatürk’ün yurt gezilerinde kullandığı eşyaları görme fırsatı bulduk.',
         },
         'D',
-        "'Eyvah' ünlemiyle başlayan, şaşkınlık ve üzüntü bildiren cümlenin sonuna ünlem işareti konur.",
+        'Özel adlara getirilen yapım ekleri kesmeyle ayrılmaz: “Anadolulu”. “1954’te” sayıya, “TDK’nin” kısaltmaya, “Kızılırmak’ın” ve “Atatürk’ün” özel ada gelen çekim ekleridir; bunlar kesmeyle ayrılır.',
     ),
     # düzey 2
     '0026': patch(
@@ -453,16 +453,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0033': patch(
-        'Aşağıdaki cümlelerin hangisinde birleşik sözcüğün yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözün yazımı yanlıştır?',
         {
-            'A': 'Bayram harçlığından herkes kendi payını alıp sevinçle teşekkür etti.',
-            'B': 'Ustalar bu işi birkaç günde bitirip evi bize teslim etti.',
-            'C': 'Tanık, kazanın nasıl olduğunu her şeyiyle polise anlattı.',
-            'D': 'Bu yaz tatilinde bir çok kitap okudum ve not aldım.',
-            'E': 'Akşamüstü yola çıktık ve gece yarısı köye vardık.',
+            'A': 'Bahçedeki badem ağaçları **ilkbahar** gelmeden çiçek açtı.',
+            'B': 'Pazarda **açıkgöz** bir satıcı, tezgâhını gölgeye kurmuştu.',
+            'C': 'Pencerenin önüne **kahverengi** kadife perdeler asmışlardı.',
+            'D': 'Belediye, iki üniversiteyle bir **işbirliği** anlaşması imzaladı.',
+            'E': 'Kuzenlerimle birlikte **hafta sonu** için göl kıyısına küçük bir gezi planladık.',
         },
         'D',
-        "'Birçok' bitişik yazılır. 'Herkes, birkaç, akşamüstü' bitişik; 'her şey' ayrı yazılır.",
+        '“İş birliği” ayrı yazılır. “Hafta sonu” sözünün ayrı, “kahverengi”, “ilkbahar” ve “açıkgöz” sözcüklerinin bitişik yazımı doğrudur.',
     ),
     # düzey 2
     '0034': patch(
@@ -492,16 +492,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0036': patch(
-        'Aşağıdaki cümlelerin hangisinde bir yazım yanlışı vardır?',
+        'Dedem, (I) **bir takım** eski eşyayı atmaya kıyamaz, (II) **her birini** ayrı bir kutuda saklardı. (III) **Hiçbiri** işe yaramasa da (IV) **birkaç** ayda bir hepsini çıkarır, (V) **pek çoğunu** tek tek silerdi.\n\nBu parçada numaralanmış sözlerden hangisinin yazımı yanlıştır?',
         {
-            'A': 'Yaşlı adam, kalabalık şehirde yanlız yaşamaktan hoşlanmazdı.',
-            'B': 'Tatilden birkaç gün içinde döneceğimizi söyledik.',
-            'C': 'Toplantıdaki herkes bu konuda aynı fikirdeydi.',
-            'D': 'Yanlış anlaşılmak istemediği için sözlerini dikkatle seçti.',
-            'E': 'Taşındıktan sonra mahalledeki her şey değişmiş gibiydi.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'A',
-        "Doğru yazım 'yalnız'dır. Diğer cümlelerde yazım yanlışı yoktur.",
+        '“Kimi, bazı” anlamındaki “birtakım” bitişik yazılır. “Her biri” ve “pek çoğu” sözlerinin ayrı, “hiçbiri” ve “birkaç” sözcüklerinin bitişik yazımı doğrudur.',
     ),
     # düzey 3
     '0037': patch(
@@ -531,16 +531,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0039': patch(
-        '“Sevgili öğrenciler, bugün size yeni bir konu anlatacağım.” cümlesinde virgül hangi amaçla kullanılmıştır?',
+        '“Komşumuz, mahallenin en eski terzisi, dükkânını bu ay kapatıyor.”\n\nVirgül, aşağıdaki cümlelerin hangisinde bu cümledeki göreviyle kullanılmıştır?',
         {
-            'A': 'Özneyi belirginleştirmek için',
-            'B': 'Seslenme sözünü ayırmak için',
-            'C': 'Ara sözü ayırmak için',
-            'D': 'Cevap bildiren sözü ayırmak için',
-            'E': 'Sıralı cümleleri ayırmak için',
+            'A': 'Yağmur dindi, bulutlar dağıldı, çocuklar sokağa çıktı.',
+            'B': 'Mardin’e, çocukluğumun geçtiği kente, yıllar sonra geri döndüm.',
+            'C': 'Evet, o gün söylediklerinizin tümüne bugün de katılıyorum.',
+            'D': 'Genç, yaşlı adamın elinden tutup onu karşıya geçirdi.',
+            'E': 'Kitaplarını, defterlerini, kalemlerini aynı çantaya koyardı.',
         },
         'B',
-        "'Sevgili öğrenciler' bir seslenmedir (hitap); hitap sözlerinden sonra virgül konur.",
+        'Verilen cümlede virgüller, “komşumuz” sözünü açıklayan ara sözü ayırır; “çocukluğumun geçtiği kente” de “Mardin’e” sözünü açıklayan ara sözdür. Öteki cümlelerde virgül eş görevli sözcükleri ayırmak, sıralı cümleleri ayırmak, onaylama sözünden sonra kullanılmak ve öznenin sıfat sanılmasını önlemek için konmuştur.',
     ),
     # düzey 2
     '0040': patch(
@@ -570,16 +570,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0042': patch(
-        'Toplantıya katılanlar şunlardı ( ) müdür, iki uzman ve sekreter.\n\nBu cümlede ayraçla gösterilen yere aşağıdaki noktalama işaretlerinden hangisi getirilmelidir?',
+        'Aşağıdaki cümlelerin hangisinde cümle sonunda kullanılan noktalama işareti yanlıştır?',
         {
-            'A': 'Noktalı virgül',
-            'B': 'Virgül',
-            'C': 'Kısa çizgi',
-            'D': 'Üç nokta',
-            'E': 'İki nokta',
+            'A': 'Bu yolun nereye çıktığını bilen var mı aranızda?',
+            'B': 'Bunca işi tek başına bir günde nasıl bitireceksin?',
+            'C': 'Sergiyi hafta içinde hangi gün gezeceğimizi henüz kararlaştırmadık.',
+            'D': 'Ne güzel bir akşamdı, keşke hiç bitmeseydi!',
+            'E': 'Bu saatte kapıyı kimin çaldığını ben de merak ediyorum?',
         },
         'E',
-        "'Şunlardı' ile duyurulan açıklayıcı sıralamadan önce iki nokta konur.",
+        '“Merak ediyorum” yüklemiyle kurulan cümle soru sormaz, bir durumu bildirir; içindeki “kimin” sözcüğü onu soru cümlesi yapmaz. Sonuna nokta konmalıdır. “Hangi gün gezeceğimizi … kararlaştırmadık” cümlesinde bu kurala uyulmuştur. “Nasıl bitireceksin” ve “bilen var mı” gerçek soru, “ne güzel” ise duygu bildirir.',
     ),
     # düzey 2
     '0043': patch(
@@ -596,16 +596,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0044': patch(
-        'Aşağıdaki cümlelerin hangisinde virgülün kullanımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde virgülün kullanımıyla ilgili bir yanlışlık vardır?',
         {
-            'A': 'Manavdan elma, armut ve ayva alıp eve döndük.',
-            'B': 'Evet, yarın akşam işten çıkınca size uğrayacağım.',
-            'C': 'Kardeşim, ve ben yıllardır aynı okula gidiyoruz.',
-            'D': 'Sevgili arkadaşlar, toplantımız birazdan başlıyor.',
-            'E': 'Yaşlı, yorgun adam saatlerdir kapıda bekliyordu.',
+            'A': 'Kırmızı, sarı, mor çiçekler bahçeyi baştan başa süslüyordu.',
+            'B': 'Hayır, bu öneriyi olduğu gibi kabul etmem mümkün değil.',
+            'C': 'Otobüsten inip, hızlı adımlarla okulun kapısına yöneldi.',
+            'D': 'Bugün hava açık, yarın bölgede sağanak bekleniyor.',
+            'E': 'Annem, o yıllarda mahallemizin tek öğretmeniydi.',
         },
         'C',
-        "'Ve' bağlacından önce virgül konmaz. Diğer cümlelerde virgül cevap sözünden sonra, eş görevli sözcükler arasında ve hitaptan sonra doğru kullanılmıştır.",
+        'Metin içinde zarf-fiil ekli sözcüklerden sonra virgül konmaz; “inip” sözcüğünden sonraki virgül yanlıştır. Öteki cümlelerde virgül sıralı cümleleri ayırmak, “hayır” sözünden sonra, eş görevli sözcükleri ayırmak ve yüklemden uzak düşen özneyi belirtmek için doğru kullanılmıştır.',
     ),
     # düzey 2
     '0045': patch(
@@ -661,29 +661,29 @@ _PATCHES = {
     ),
     # düzey 3
     '0049': patch(
-        '“Bu işi gerçekten seviyor ve yıllardır uğraşıyor.”\n\nBu cümledeki anlatım bozukluğunun benzeri aşağıdaki cümlelerin hangisinde vardır?',
+        'Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?',
         {
-            'A': 'Yeni evlerine geçen ay taşındılar ve orayı çok sevdiler.',
-            'B': 'Sınava aylarca iyi hazırlandı ve sonunda başarılı oldu.',
-            'C': 'Öğretmenin anlattığı konuyu dikkatle dinledi ve anladı.',
-            'D': 'Ödevini akşam bitirdi ve sabah öğretmenine verdi.',
-            'E': 'Bu ödülü almayı çok istiyor ve yıllardır hazırlanıyordu.',
+            'A': 'İstanbullular, vapur saatlerinin değişmesine alışamadı.',
+            'B': 'Turgut Uyar’ın şiirlerini lise yıllarında okumaya başladım.',
+            'C': 'Fransızcası iyi olduğu için çeviri işini ona bıraktılar.',
+            'D': 'Sivaslıların bu yemeği özel günlerde yaptığını duymuştum.',
+            'E': 'Kursta Türkçe’yi sonradan öğrenen iki genç bize yardım etti.',
         },
         'E',
-        "'Almayı istiyor' belirtme durumunda tümleç alır; 'hazırlanıyordu' ise yönelme durumunda tümleç ister: '...ve buna yıllardır hazırlanıyordu'.",
+        'Özel adlara gelen yapım ekinden sonraki çekim ekleri kesmeyle ayrılmaz: “Türkçeyi”. “Sivaslıların”, “Fransızcası” ve “İstanbullular” bu kurala uygundur. “Turgut Uyar’ın” sözünde ek doğrudan özel ada geldiği için kesmeyle ayrılmıştır.',
     ),
     # düzey 2
     '0050': patch(
-        'Soru eki “mı, mi, mu, mü” kendinden önceki sözcükten ayrı yazılır; soru ekinden sonra gelen ekler ise soru ekine bitişik yazılır.\n\nAşağıdaki cümlelerin hangisinde soru ekinin yazımı bu kurala uymamaktadır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözün yazımı yanlıştır?',
         {
-            'A': 'Geldi mi hemen bana haber ver, birlikte çıkarız.',
-            'B': 'Güzel mi güzel, bahçeli bir evde oturuyorlardı.',
-            'C': 'Annem soruyor, bu akşam yemeğe bize gelecekmisin?',
-            'D': 'Sana önerdiğim kitabı sonunda okudun mu?',
-            'E': 'Dünkü matematik sınavı sence zor muydu?',
+            'A': '**Ana dilinden** başka iki dili daha rahatça konuşabiliyordu.',
+            'B': '**Bilirkişi**, kazanın nedenini üç sayfalık raporunda açıkladı.',
+            'C': 'Başvuru için **özgeçmişini** ve iki fotoğrafını göndermesi istendi.',
+            'D': 'Dedektif, gözden kaçmış bir **ipucu** bulmak için odayı yeniden gezdi.',
+            'E': 'Anne kedi, **içgüdüsüyle** yavrularını sobanın yanına taşıdı.',
         },
         'C',
-        "Soru eki 'mi' kendinden önceki sözcükten ayrı yazılır: gelecek misin. Diğer cümlelerde ek kurala uygun ayrı yazılmıştır.",
+        '“Öz geçmiş” sözü ayrı yazılır. “Ana dili” sözünün ayrı, “bilirkişi”, “ipucu” ve “içgüdü” sözcüklerinin bitişik yazımı doğrudur.',
     ),
     # düzey 3
     '0051': patch(
@@ -713,16 +713,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0053': patch(
-        'Aşağıdaki cümlelerin hangisinde gereksiz sözcük kullanımından kaynaklanan bir anlatım bozukluğu vardır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözcüğün yazımı yanlıştır?',
         {
-            'A': 'Sabahki toplantı beklenenden uzun sürdü, iki saati geçti.',
-            'B': 'Sınav sonuçları yarın öğleden sonra internetten açıklanacak.',
-            'C': 'Gişenin önünde yaklaşık iki saate yakın bekledik.',
-            'D': 'Bu konuyu daha önce de birkaç kez konuşmuştuk.',
-            'E': 'Kalın romanı bir haftada okuyup bitirdi.',
+            'A': 'Yeni aldığın cihazı kurmadan önce **kullanma kılavuzunu** okumalısın.',
+            'B': 'Mağazanın alt katında yalnız **aksesuar** satılıyordu.',
+            'C': 'Kazandığı ödüllere karşın **mütevazi** tavrından ödün vermedi.',
+            'D': 'Çevresinde **entelektüel** kişiliğiyle tanınan biriydi.',
+            'E': 'Kurumda kimse bu konuda **inisiyatif** almaya yanaşmadı.',
         },
         'C',
-        "'Yaklaşık' ve 'yakın' aynı anlamı karşıladığından biri gereksizdir.",
+        '“Alçak gönüllü” anlamındaki sözcüğün doğru yazımı “mütevazı”dır. “İnisiyatif”, “kılavuz”, “aksesuar” ve “entelektüel” sözcükleri doğru yazılmıştır.',
     ),
     # düzey 2
     '0054': patch(
@@ -791,16 +791,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0059': patch(
-        'Aşağıdaki cümlelerin hangisinde yabancı kökenli bir sözcüğün yazımı yanlıştır?',
+        'Aşağıdaki cümlelerin hangisinde birden çok yazım yanlışı vardır?',
         {
-            'A': 'Evdeki eski **televizyon** sonunda tamamen bozuldu.',
-            'B': "İstanbul'dan gelen **tren** kar yüzünden bir saat gecikti.",
-            'C': 'Belediye, gençler için yeni bir spor **proğramı** açıkladı.',
-            'D': 'Sabah saatlerinde **otobüs** yine tıklım tıklımdı.',
-            'E': 'Yük taşıyan eski **kamyon** dik yokuşta yolda kaldı.',
+            'A': 'Yeni aldığı ceket, lacivert pantolonuna çokda yakışmıştı.',
+            'B': 'Ne söylesek dinlemiyor, illa ki kendi bildiğini yapıyor.',
+            'C': 'Arkadaşlarımın hiç biri itiraz etmedi, o gün herşey yolunda gitti.',
+            'D': 'Toplanan giysileri görevliler Pazartesi günü dağıtacak.',
+            'E': 'Babam, arasıra eski mahallemize uğrayıp komşularla uzun uzun sohbet eder.',
         },
         'C',
-        "Sözcüğün doğru yazımı 'program'dır. Diğer sözcükler doğru yazılmıştır.",
+        'Arkadaşlarla ilgili cümlede iki yanlış vardır: “hiçbiri” bitişik, “her şey” ayrı yazılmalıdır. Öteki cümlelerde birer yanlış bulunur; doğruları “ara sıra”, “çok da”, “pazartesi günü” ve “illaki”dir.',
     ),
     # düzey 2
     '0060': patch(

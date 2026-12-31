@@ -154,29 +154,29 @@ _PATCHES = {
     ),
     # düzey 2
     '0010': patch(
-        'Aşağıdakilerin hangisinde ünsüz benzeşmesi yoktur?',
+        'Aşağıdaki cümlelerin hangisinde ünsüz benzeşmesi (sertleşmesi) yoktur?',
         {
-            'A': 'sokakta',
-            'B': 'yurttaş',
-            'C': 'kitapçı',
-            'D': 'evde',
-            'E': 'seçtik',
+            'A': 'Sokakta oynayan çocukların sesi üçüncü kattaki odama geliyordu.',
+            'B': 'Dolaptan çıkardığı eski mektupları okuyup yeniden yerine koydu.',
+            'C': 'Balıkçılar sabaha karşı kıyıya döndüğünde hava henüz karanlıktı.',
+            'D': 'Yaşlı adam, bahçedeki gülleri budarken eski günlerden söz ederdi.',
+            'E': 'Genç kadın, bir süre bekledikten sonra sessizce yerinden kalktı.',
         },
         'D',
-        "Sert ünsüzle biten sözcüklere gelen eklerin ilk ünsüzü sertleşir: kitap-çı, yurt-taş, seç-tik, sokak-ta. 'Evde' sözcüğünde sertleşme yoktur.",
+        '“Bahçedeki, günlerden, ederdi” sözcüklerinde ekler yumuşak ünsüzle başlar; bu cümlede sertleşme yoktur. “Balıkçılar, karanlıktı”, “dolaptan”, “sokakta, kattaki”, “bekledikten, kalktı” sözcüklerinde ise c ve d ile başlayan ekler sert ünsüzden sonra ç ve t olmuştur.',
     ),
     # düzey 2
     '0011': patch(
-        "'Haberi duyunca çok sevinmiş.' cümlesindeki yüklemin kipi aşağıdakilerden hangisidir?",
+        'Aşağıdaki cümlelerin hangisinde altı çizili söz, ötekilerden farklı bir ögedir?',
         {
-            'A': 'Gelecek zaman',
-            'B': 'Duyulan geçmiş zaman',
-            'C': 'Görülen geçmiş zaman',
-            'D': 'Şimdiki zaman',
-            'E': 'Geniş zaman',
+            'A': 'Yeni gelenler, **kütüphanedeki rafların düzenini** ilk gün öğrenir.',
+            'B': 'Toplantının sonunda **üyelerin imzaladığı tutanak** dosyaya kaldırıldı.',
+            'C': 'Çocuklar, **dedelerinin anlattığı masalları** can kulağıyla dinlerdi.',
+            'D': '**Bahçedeki ceviz ağacının dallarını** geçen hafta budamışlar.',
+            'E': 'Köylüler, **sel sularının yıktığı köprüyü** kendi olanaklarıyla onardı.',
         },
         'B',
-        "'-miş' eki eylemin başkasından duyulduğunu ya da sonradan fark edildiğini bildirir; duyulan (öğrenilen) geçmiş zamandır.",
+        '“Kaldırıldı” yüklemi edilgendir; “kaldırılan ne?” sorusuna yanıt veren “üyelerin imzaladığı tutanak” sözde öznedir. “Masalları”, “köprüyü”, “dallarını” ve “düzenini” sözcükleriyle biten öbekler ise belirtme durumu eki almış belirtili nesnelerdir.',
     ),
     # düzey 2
     '0012': patch(
@@ -258,16 +258,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0018': patch(
-        'Aşağıdaki cümlelerin hangisi devrik bir cümledir?',
+        '“Ne güzeldi çocukluğumuzun o uzun yaz akşamları!”\n\nAşağıdaki cümlelerden hangisi, yükleminin türü ve yeri bakımından bu cümleyle özdeştir?',
         {
-            'A': 'Yarın sabah erkenden yola çıkacağız.',
-            'B': 'Kardeşim her gün parkta yürüyüş yapar.',
-            'C': 'Unutmadım o günü hâlâ.',
-            'D': 'Bu kitabı herkese tavsiye ederim.',
-            'E': 'O günü hâlâ unutmadım.',
+            'A': 'Çocukluğumun en güzel günleri bu eski evde geçti.',
+            'B': 'Göl kıyısı bu mevsimde her zamankinden daha sessizdir.',
+            'C': 'Bambaşka bir dünyaydı dedemin küçük marangoz atölyesi.',
+            'D': 'Bir türlü unutamadım o kasabanın taş döşeli sokaklarını.',
+            'E': 'Yavaş yavaş dağılıyordu meydanı dolduran kalabalık.',
         },
         'C',
-        "Yüklemi sonda olmayan cümle devrik cümledir. 'Unutmadım o günü hâlâ.' cümlesinde yüklem başta yer alır.",
+        'Verilen cümlenin yüklemi (“ne güzeldi”) isim soyludur ve sonda değildir; yani devrik bir isim cümlesidir. “Bambaşka bir dünyaydı” yüklemi de aynı özelliktedir. “Unutamadım” ve “dağılıyordu” devrik eylem cümlelerinin, “geçti” kurallı eylem cümlesinin, “daha sessizdir” kurallı isim cümlesinin yüklemidir.',
     ),
     # düzey 2
     '0019': patch(
@@ -297,16 +297,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0021': patch(
-        'Aşağıdaki sözcüklerin hangisi büyük ünlü uyumuna uymaz?',
+        '“Söylenenleri dinledi ama **ağzını** açıp tek söz söylemedi.”\n\nBu cümledeki altı çizili sözcükte görülen ses olayı, aşağıdakilerin hangisinde altı çizili sözcükte de vardır?',
         {
-            'A': 'kitap',
-            'B': 'masa',
-            'C': 'dağlar',
-            'D': 'çocuk',
-            'E': 'evler',
+            'A': '**Omzunda** ağır bir çanta taşıyan gence yol verdik.',
+            'B': 'Dedem, her akşam aynı saatte haberleri **dinliyor**.',
+            'C': 'Çocuk, **kanadı** kırılan serçeyi avuçlarının arasına aldı.',
+            'D': 'İlk damlalar düşünce **sokakta** toprak kokusu yayıldı.',
+            'E': 'Bu haksızlığı içinde **hissedenler** bile susmayı yeğledi.',
         },
         'A',
-        "Büyük ünlü uyumunda bir sözcüğün ünlüleri ya hep kalın ya hep ince olur. 'Kitap' sözcüğünde ince 'i' ile kalın 'a' bir aradadır; uyuma uymaz.",
+        '“Ağız” sözcüğü ünlüyle başlayan ek alınca “ağzını”, “omuz” sözcüğü de “omzunda” olmuş, ikinci hecedeki dar ünlü düşmüştür. “Kanadı”nda ünsüz yumuşaması (kanat), “hissedenler”de ünsüz türemesi (his), “dinliyor”da ünlü daralması (dinle-), “sokakta”da ünsüz benzeşmesi vardır.',
     ),
     # düzey 2
     '0022': patch(
@@ -336,16 +336,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0024': patch(
-        '“Haberi aldığı gibi hastaneye koştu.”\n\nAşağıdaki cümlelerin hangisinde “gibi” sözcüğü yukarıdaki cümledeki anlamıyla kullanılmıştır?',
+        'Aşağıdaki cümlelerin hangisinde belirtili nesne yoktur?',
         {
-            'A': 'Kızı da tıpkı annesi gibi yavaş ve tatlı konuşuyordu.',
-            'B': 'Bütün gün koşturan bebek akşam bir melek gibi uyuyordu.',
-            'C': 'Eve girdiği gibi doğruca mutfağa koştu.',
-            'D': 'Kardeşim, ağabeyi gibi doktor olmak istiyor.',
-            'E': 'Unutulan ekmek iki günde taş gibi sertleşmişti.',
+            'A': 'Yağmur dinince çocuklar bahçedeki salıncağı yeniden kurdu.',
+            'B': 'Köyün en yaşlısı, selin geldiği geceyi bugün bile anlatır.',
+            'C': 'Törenin sonunda genç sanatçıya sedef kakmalı bir saz armağan ettiler.',
+            'D': 'Yaşlı usta, önüne konan parçayı uzun uzun inceledi.',
+            'E': 'Kimse, işin bu kadar kısa sürede biteceğini beklemiyordu.',
         },
         'C',
-        "'Girdiği gibi' sözünde 'gibi', 'girer girmez' anlamında zaman bildirir. Diğerlerinde benzerlik anlamı vardır.",
+        '“Sedef kakmalı bir saz” sözü belirtme durumu eki almadığı için belirtisiz nesnedir. “Bahçedeki salıncağı”, “önüne konan parçayı”, “işin bu kadar kısa sürede biteceğini” ve “selin geldiği geceyi” ise -ı/-i ekiyle belirtili nesne olmuştur.',
     ),
     # düzey 3
     '0025': patch(
@@ -388,16 +388,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0028': patch(
-        'Aşağıdaki sözcüklerin hangisinde ünsüz türemesi vardır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözcükte birden çok ses olayı vardır?',
         {
-            'A': 'gidiyor',
-            'B': 'kitabı',
-            'C': 'burnu',
-            'D': 'başlıyor',
-            'E': 'hakkı',
+            'A': 'Masanın üstündeki **kitabı** alıp pencerenin önüne oturdu.',
+            'B': 'Yazar, geçen ay yayımlanan son romanında çocukluğunun geçtiği **şehri** anlatmış.',
+            'C': 'En yakın arkadaşının o gün söylediklerini hiç **affetmedi**.',
+            'D': 'Rüzgâr, ağaçların son yapraklarını da yere **döktü**.',
+            'E': 'Kalabalıkta **kaybolan** çocuk, görevlilerin yardımıyla ailesine kavuştu.',
         },
         'E',
-        "'Hak' sözcüğü ünlüyle başlayan ek alınca sondaki ünsüz ikizleşir: hak + ı → hakkı (ünsüz türemesi). 'Kitabı, gidiyor' yumuşama; 'burnu' ünlü düşmesi; 'başlıyor' ünlü daralmasıdır.",
+        '“Kaybolan” sözcüğünde (kayıp + olmak) hem ünlü düşmüş hem de p, b’ye dönüşerek yumuşamıştır. “Şehri”nde yalnız ünlü düşmesi (şehir), “affetmedi”de yalnız ünsüz türemesi (af), “döktü”de yalnız ünsüz benzeşmesi, “kitabı”nda yalnız ünsüz yumuşaması vardır.',
     ),
     # düzey 2
     '0029': patch(
@@ -427,16 +427,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0031': patch(
-        'Aşağıdaki sözcüklerin hangisi yapı bakımından ötekilerden farklıdır?',
+        'Aşağıdaki cümlelerin hangisinde zarf tümleci kullanılmamıştır?',
         {
-            'A': 'kitaplık',
-            'B': 'gözlük',
-            'C': 'hanımeli',
-            'D': 'yolcu',
-            'E': 'denizci',
+            'A': 'Uzaktan uzağa tren sesleri duyulurdu geceleri bu evde.',
+            'B': 'Komşumuz, emekli olunca doğup büyüdüğü köye yerleşti.',
+            'C': 'Sahildeki çay bahçesinin yeni sahibi bize taze simit ikram etti.',
+            'D': 'Kardeşim, sınavda kendisine sorulan bütün soruları hiç duraksamadan yanıtladı.',
+            'E': 'Müzeyi gezenler, fotoğraf çekmek için avluda toplandı.',
         },
         'C',
-        "'Gözlük, kitaplık, yolcu, denizci' yapım eki almış türemiş sözcüklerdir. 'Hanımeli' iki sözcüğün birleşmesiyle oluşmuş birleşik sözcüktür.",
+        'İkram edenlerle ilgili cümle özne (sahildeki çay bahçesinin yeni sahibi), dolaylı tümleç (bize), nesne (taze simit) ve yüklemden (ikram etti) oluşur. “Hiç duraksamadan” durum, “geceleri” ve “emekli olunca” zaman, “fotoğraf çekmek için” amaç bildiren zarf tümleçleridir.',
     ),
     # düzey 2
     '0032': patch(
@@ -531,16 +531,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0039': patch(
-        '“Bu yıl kardeşim de üniversite sınavına girecek.”\n\nAşağıdaki cümlelerin hangisinde “de” yukarıdaki cümledeki göreviyle kullanılmıştır?',
+        'Aşağıdaki cümlelerin hangisinde özne, cümlede yer almamış, yüklemdeki kişiden anlaşılmaktadır?',
         {
-            'A': 'Bu akşam sen de bize gel, birlikte yemek yiyelim.',
-            'B': 'Sınav başlayınca sınıfta herkes sessizce bekledi.',
-            'C': 'Kapıyı çaldık ama evde kimse yoktu.',
-            'D': 'Dünkü toplantıda önemli kararlar alındı.',
-            'E': 'Kitabını okuldaki masada unutmuş.',
+            'A': 'Bütün kışı bu küçük odada, eski defterleri karıştırarak geçirdi.',
+            'B': 'Gece yarısı karşı kıyıdaki evlerden boğuk bir köpek havlaması duyuldu.',
+            'C': 'Masanın üstünde yarım bırakılmış bir mektup vardı.',
+            'D': 'Günlerdir aklımdan çıkmıyor onun o son bakışı.',
+            'E': 'O yolun sonunda bizi neyin beklediği bilinmiyordu.',
         },
         'A',
-        "'Sen de' sözündeki 'de', 'dahi' anlamında bağlaçtır ve ayrı yazılır. Diğerlerinde '-da/-de' bulunma durumu ekidir.",
+        '“Geçirdi” yükleminin öznesi (o) cümlede söylenmemiştir; gizli özne vardır. Öteki cümlelerde özne yer alır: “boğuk bir köpek havlaması”, “yarım bırakılmış bir mektup”, “onun o son bakışı” ve “o yolun sonunda bizi neyin beklediği”.',
     ),
     # düzey 3
     '0040': patch(
@@ -609,16 +609,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0045': patch(
-        '“Akşam eve geldi mi önce bahçeyi sular.”\n\nBu cümlede “mi” eki soru anlamı taşımamaktadır. Aşağıdaki cümlelerden hangisinde de soru eki bu biçimde kullanılmıştır?',
+        'Aşağıdaki cümlelerden hangisi ögelerine yanlış ayrılmıştır?',
         {
-            'A': 'Sınav zor muydu?',
-            'B': 'Eve geldi mi hemen yatağa uzanır.',
-            'C': 'Bu kitabı okudun mu?',
-            'D': 'Kapıyı kim açtı?',
-            'E': 'Yarın bize gelecek misin?',
+            'A': 'Dedem / babasından kalan eski radyosunu / her akşam / aynı rafa / koyardı.',
+            'B': 'Çocukların / yıllarca oynadığı arsaya / büyük bir okul / yapılıyor.',
+            'C': 'Toplantıya katılanlar / yeni öneriyi / oy birliğiyle / kabul etti.',
+            'D': 'Kar yağdığı için / köye giden minibüs / yarı yoldan / döndü.',
+            'E': 'Uzun süren kuraklık / bölgedeki çiftçileri / derinden / etkiledi.',
         },
         'B',
-        "'Geldi mi' sözündeki 'mi' burada soru değil koşul anlamı katar ('gelince, gelirse'). Diğer cümleler gerçek soru cümleleridir.",
+        '“Çocukların yıllarca oynadığı arsaya” sözü tek bir öbektir ve bütünüyle dolaylı tümleçtir; “çocukların” sözcüğü ondan ayrılamaz. Öteki cümlelerde tamlamalar, fiilimsi öbekleri ve birleşik eylem bölünmeden ögelere ayrılmıştır.',
     ),
     # düzey 2
     '0046': patch(
@@ -700,29 +700,29 @@ _PATCHES = {
     ),
     # düzey 2
     '0052': patch(
-        'Aşağıdaki sözcüklerin hangisinde yapım eki yoktur?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözcükte, ayraç içinde verilen ses olayı yoktur?',
         {
-            'A': 'sevgi',
-            'B': 'kalemler',
-            'C': 'yazar',
-            'D': 'tuzlu',
-            'E': 'gözlükçü',
+            'A': 'Bu sözleri neden söylediğini kimse **anlamıyor**. (ünlü daralması)',
+            'B': 'Kapıyı **açtığında** karşısında ablasını buldu. (ünlü düşmesi)',
+            'C': 'Her sabah aynı yoldan işine **gidiyor**. (ünsüz yumuşaması)',
+            'D': 'Kurul, başvurumuzu gerekçesiz **reddetti**. (ünsüz türemesi)',
+            'E': 'Çocuğun **burnu** soğuktan kıpkırmızı olmuştu. (ünlü düşmesi)',
         },
         'B',
-        "'Kalemler' sözcüğündeki '-ler' çoğul (çekim) ekidir. 'Gözlükçü, yazar, sevgi, tuzlu' yapım eki almıştır.",
+        '“Açtığında” sözcüğünde ünsüz benzeşmesi (aç-dık > açtık) ve ünsüz yumuşaması (açtık > açtığı) vardır, ünlü düşmesi yoktur. “Burnu” (burun), “gidiyor” (git-), “anlamıyor” (anlama-) ve “reddetti” (ret) sözcüklerinde ayraç içindeki ses olayları görülür.',
     ),
     # düzey 2
     '0053': patch(
-        'Aşağıdaki cümlelerin hangisinde dönüşlülük zamiri vardır?',
+        'Aşağıdaki cümlelerin hangisinde ünlü düşmesine uğramış bir sözcük yoktur?',
         {
-            'A': 'Toplantıda konuşulanları artık herkes biliyor.',
-            'B': 'Yurt dışına giden oğlunu yıllardır çok özlemişti.',
-            'C': 'Masadaki şu kalın kitabı bana uzatır mısın?',
-            'D': 'Vitrindeki ayakkabılardan hangisini almak istersin?',
-            'E': 'Yaptığı hatadan sonra kendini suçlu hissediyordu.',
+            'A': 'Göğsündeki madalyayı her bayram sabahı özenle parlatır, sonra yeniden takardı.',
+            'B': 'Saatler süren yolculuk boyunca aklımdan hep aynı soru geçip durdu.',
+            'C': 'Karnı doyan kedi, sobanın yanındaki mindere kıvrıldı.',
+            'D': 'Haberi hemen vermek yerine akşama kadar sabretti.',
+            'E': 'Ağacın gövdesine kazınmış yazılar, yıllar geçtikçe okunmaz olmuştu.',
         },
         'E',
-        "'Kendi' sözcüğü ek alarak (kendini) dönüşlülük zamiri olur. 'Herkes' belgisiz, 'hangisini' soru zamiridir; 'şu kalın kitap' sözündeki 'şu' ise işaret sıfatıdır.",
+        '“Göğsündeki” (göğüs), “aklımdan” (akıl), “karnı” (karın) ve “sabretti” (sabır + etmek) sözcüklerinde ikinci hecedeki dar ünlü düşmüştür. Ağaçla ilgili cümlede “ağacın” sözcüğünde ünsüz yumuşaması vardır ama ünlü düşmesi yoktur.',
     ),
     # düzey 2
     '0054': patch(

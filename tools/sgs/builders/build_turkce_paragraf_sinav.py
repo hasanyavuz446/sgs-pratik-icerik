@@ -44,16 +44,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0002': patch(
-        'Muhasebe yazılımlarının yaygınlaşması, defter tutmayı eskisine göre çok daha hızlı hâle getirdi. Fişlerin elle deftere geçirildiği, toplamların defalarca kontrol edildiği günler artık geride kaldı. Ancak bu hız, meslek mensubunun sorumluluğunu azaltmadı; tersine, yanlış girilen bir verinin saniyeler içinde bütün raporlara yayılması, dikkatli olmanın önemini artırdı. Bugün iyi bir muhasebeci, kayıt yapmakla yetinmeyip rakamların arkasındaki işlemleri sorgulayan kişidir.\n\nBu parçaya göre aşağıdakilerden hangisi söylenemez?',
+        '(I) Kasabanın eski tren garı, uzun yıllar kendi hâline bırakıldı. (II) Rayların arasını otlar bürüdü, perondaki saat durdu. (III) Birkaç yıl önce gençler, burayı bir kültür evine dönüştürmeyi önerdi. (IV) Öneri, kasabalıların neredeyse tamamınca benimsendi. (V) Şimdi garın bekleme salonunda her hafta bir yazar, okurlarıyla başbaşa sohbet ediyor.\n\nBu parçada numaralanmış cümlelerin hangisinde yazım yanlışı vardır?',
         {
-            'A': 'İyi bir muhasebeci rakamların dayandığı işlemleri de sorgular.',
-            'B': 'Muhasebe yazılımları kayıt işlemlerini hızlandırmıştır.',
-            'C': 'Hatalı bir veri kısa sürede birçok raporu etkileyebilir.',
-            'D': 'Geçmişte toplamlar elle ve tekrar tekrar denetlenirdi.',
-            'E': 'Yazılımlar, muhasebecinin sorumluluğunu önemli ölçüde hafifletmiştir.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'E',
-        'Parçada hızın meslek mensubunun sorumluluğunu azaltmadığı, tersine dikkatin önemini artırdığı açıkça belirtiliyor. Sorumluluğun hafiflediği yargısı bu nedenle söylenemez; diğer yargıların hepsi parçada yer alıyor.',
+        '“Baş başa” ikilemesi ayrı yazılır; beşinci cümledeki “başbaşa” yanlıştır. Öteki cümlelerde “hâline”, “birkaç”, “kültür evi” ve “neredeyse” sözleri doğru yazılmıştır.',
     ),
     # düzey 2
     '0003': patch(
@@ -161,16 +161,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0011': patch(
-        '(I) Bu yüzden ilk başta yalnızca birkaç bilim insanının ilgisini çekmişti. (II) İnternet, ilk ortaya çıktığında üniversiteler arasında bilgi paylaşmak için geliştirilmiş bir ağdı. (III) Bugün ise milyarlarca insanın her gün kullandığı bir iletişim aracına dönüştü. (IV) Ağa bağlanan bilgisayarların sayısı arttıkça kullanım alanları da genişledi. (V) Kısa sürede e-posta, haber siteleri ve alışveriş platformları ortaya çıktı.\n\nNumaralanmış cümlelerle anlamlı bir paragraf oluşturulursa paragrafın ilk cümlesi hangisi olur?',
+        '(I) Zeytin ağacı, sabırlı insanların ağacıdır. (II) Dikildikten sonra bol ürün vermesi yıllar alır; bu yüzden onu diken, çoğu zaman kendinden çok çocuklarını düşünür. (III) Zeytinin yağa dönüşmesi ise başlı başına bir iştir. (IV) Toplanan taneler çok bekletilmez; çünkü bekleyen zeytinin yağı kokusunu da tadını da yitirir. (V) Yağhanede taneler yıkanır, ezilir, hamuru yavaşça yoğrulur. (VI) Elde edilen yağ, ışık almayan kaplarda saklanır.\n\nBu parça iki paragrafa ayrılmak istense ikinci paragraf numaralanmış cümlelerin hangisiyle başlar?',
         {
-            'A': 'I',
-            'B': 'II',
-            'C': 'III',
-            'D': 'IV',
-            'E': 'V',
+            'A': 'II',
+            'B': 'III',
+            'C': 'IV',
+            'D': 'V',
+            'E': 'VI',
         },
         'B',
-        "Doğru sıra II-I-IV-V-III'tür. Konuyu tanıtan ve başka bir cümleye bağlanmayan II. cümle paragrafın girişidir; I. cümledeki 'Bu yüzden' ifadesi öncesinde bir cümle bulunmasını gerektirir.",
+        'İlk iki cümlede zeytin ağacı ve onu dikenin sabrı anlatılır. Üçüncü cümleyle zeytinin yağa dönüşmesine geçilir; sonraki cümleler bu işin aşamalarını verir. Bu nedenle ikinci paragraf üçüncü cümleyle başlar.',
     ),
     # düzey 3
     '0012': patch(
@@ -187,20 +187,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0013': patch(
-        'Arıların önemi, çoğu zaman bal üretimiyle sınırlıymış gibi düşünülür. Oysa meyve ve sebzelerin önemli bir bölümü, verim için arılar başta olmak üzere tozlaştırıcı böceklere ihtiyaç duyar. Tarım ilaçlarının bilinçsiz kullanımı ve yaşam alanlarının daralması, son yıllarda arı kolonilerini zayıflatmaktadır. Bu durum arıcılarla birlikte sofrasına meyve ve sebze gelen herkesi ilgilendirir.\n\nBu parçaya göre aşağıdakilerden hangisi söylenemez?',
-        {
-            'A': 'Yaşam alanlarının daralması arıları olumsuz etkileyen etkenlerdendir.',
-            'B': 'Arı kolonilerindeki zayıflama, arıcılar dışında kimseyi doğrudan ilgilendirmez.',
-            'C': 'Arıların önemi çoğu zaman bal üretimiyle sınırlı görülür.',
-            'D': 'Pek çok meyve ve sebzenin verimi tozlaştırıcı böceklere bağlıdır.',
-            'E': 'Tarım ilaçlarının bilinçsiz kullanımı arı kolonilerine zarar vermektedir.',
-        },
-        'B',
-        'Parçanın son cümlesi sorunun arıcılarla birlikte meyve ve sebze tüketen herkesi ilgilendirdiğini söylüyor; bu nedenle yalnız arıcıları ilgilendirdiği yargısı söylenemez.',
-    ),
-    # düzey 3
-    '0014': patch(
-        '(I) Düzenli uyku, öğrenmenin en çok göz ardı edilen destekçisidir. (II) Kahve, dünyada en çok tüketilen içeceklerden biridir. (III) Gün içinde edinilen bilgiler, uyku sırasında beyinde yeniden düzenlenip kalıcı belleğe aktarılır. (IV) Bu nedenle sınavdan önceki geceyi uykusuz geçiren öğrenci, çalıştığının önemli bir kısmını hatırlamakta zorlanabilir. (V) Kısacası iyi bir uyku, en az çalışmanın kendisi kadar başarıya katkı sağlar.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
+        '(I) Kıyıdaki eski balıkçı barınağında artık pek az tekne kaldı. (II) Barınağı ayakta tutan ustaların bir çoğu, işini çocuklarına devredemeden bıraktı. (III) Haftada bir iki kez denize çıkan birkaç ihtiyar ise ağlarını hâlâ kendi elleriyle onarıyor. (IV) Ne yazık ki hiç kimse onlardan bu işi öğrenmek istemiyor. (V) Oysaki onlara göre deniz, sabretmeyi bilene her şeyi öğretir.\n\nBu parçada numaralanmış cümlelerin hangisinde yazım yanlışı vardır?',
         {
             'A': 'I',
             'B': 'II',
@@ -209,7 +196,20 @@ _PATCHES = {
             'E': 'V',
         },
         'B',
-        'Parça, uykunun öğrenmeye katkısını anlatıyor. II. cümle kahvenin ne kadar tüketildiğinden söz ederek konunun dışına çıkıyor ve I. cümle ile III. cümle arasındaki bağı koparıyor.',
+        '“Birçoğu” sözcüğü bitişik yazılır; ikinci cümledeki “bir çoğu” yanlıştır. “Pek az”, “ne yazık ki”, “hiç kimse” ve “her şey” sözlerinin ayrı, “birkaç” ve “oysaki” sözcüklerinin bitişik yazımı doğrudur.',
+    ),
+    # düzey 3
+    '0014': patch(
+        '(I) Bir kentin sesleri de yapıları gibi zamanla değişir. (II) Gürültü, bugün büyük kentlerde yaşayanların en çok yakındığı sorunların başında gelir. (III) Eskiden sokaklarda sabahları simitçilerin, kış geceleri bozacıların sesi duyulurdu. (IV) Zamanla bunların yerini tramvay çanları, ardından motor uğultusu aldı. (V) Böylece kimse ayrımına varmadan bir dönemin sesleri de eski evlerle birlikte yitip gitti.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
+        {
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
+        },
+        'B',
+        'Parçada kent seslerinin yıllar içinde nasıl değiştiği anlatılır; satıcı seslerinin yerini tramvay ve motor sesleri almıştır. İkinci cümle ise değişimi değil, bugünkü gürültüden duyulan yakınmayı konu edinir ve birinci cümle ile “eskiden” diye başlayan örnek arasındaki bağı keser.',
     ),
     # düzey 2
     '0015': patch(
@@ -265,29 +265,29 @@ _PATCHES = {
     ),
     # düzey 2
     '0019': patch(
-        'Kırk yıllık ustaydı. Tezgâhının başına geçmeden önce aletlerini tek tek siler, sonra sırayla dizerdi. Çırakları bu işi gereksiz bir tören sanır, gülüşürlerdi. Bir gün içlerinden biri nedenini sorunca usta, “Aleti temiz olmayanın işi de temiz olmaz.” dedi. O günden sonra kimse gülmedi. Çıraklar da artık işe başlamadan önce aletlerini özenle temizleyip yerli yerine koyuyordu.\n\nBu parçada asıl vurgulanan düşünce aşağıdakilerden hangisidir?',
+        'Deneme ile makale, aynı konuyu ele alsa bile okura başka kapılar açar. Makale yazarı, savını kanıtlamak zorundadır; denemeci ise düşüncesini kesin bir sonuca bağlamadan paylaşır. Biri okuru inandırmak ister, öteki onunla söyleşmeyi yeğler. Yıllarını denemeye vermiş bir yazarın “Ben okura ders vermem, onunla dertleşirim.” sözü de bu tutumu destekler.\n\nBu parçada düşünceyi geliştirme yollarından hangilerine başvurulmuştur?',
         {
-            'A': 'Kırk yıllık deneyim her sorunu çözmeye yeter.',
-            'B': 'Meslek sırları çıraklardan saklanmalıdır.',
-            'C': 'Ustalar çıraklarına karşı sert davranmalıdır.',
-            'D': 'İyi bir iş, hazırlığa ve özene verilen önemle başlar.',
-            'E': 'Eski çalışma yöntemleri bugün geçerliliğini yitirmiştir.',
+            'A': 'Örneklendirme – tanık gösterme',
+            'B': 'Tanımlama – örneklendirme',
+            'C': 'Tanımlama – sayısal verilerden yararlanma',
+            'D': 'Karşılaştırma – tanık gösterme',
+            'E': 'Karşılaştırma – sayısal verilerden yararlanma',
         },
         'D',
-        'Ustanın sözü ve davranışı, işin niteliğinin aletlere ve hazırlığa gösterilen özenle başladığını anlatıyor; parçanın vurguladığı düşünce budur.',
+        'Deneme ile makale kanıtlama, kesinlik ve okurla ilişki yönünden karşılaştırılmış; bu düşünceyi desteklemek için deneyimli bir yazarın sözü aktarılarak tanık gösterilmiştir. Parçada sayısal veri yoktur. Belirli bir deneme ya da makale örnek olarak verilmediği için örneklendirmeden de söz edilemez.',
     ),
     # düzey 2
     '0020': patch(
-        'Kentte yaşayan bir çocuk, oyun alanını çoğunlukla apartmanın önündeki dar bir bahçeyle sınırlı bulur; oyuncakları satın alınmış, oyun saatleri bellidir. Köyde büyüyen bir çocuk ise derenin kıyısını, ağaçların arasını, tarlanın kenarını oyun alanı bilir; oyuncaklarını çoğu zaman kendisi yapar, akşam olunca eve döner.\n\nBu parçada düşünceyi geliştirmek için ağırlıklı olarak aşağıdakilerden hangisine başvurulmuştur?',
+        'Kentin en eski fırınına girince önce sıcak bir ekmek kokusu karşılar sizi. Duvarlar isten kararmış, tezgâh una bulanmıştır. Usta, çırakken hamur teknesine yetişemediği için bir kasanın üstüne çıktığını, bir gün de tekneye düştüğünü gülerek anlatır. Büyük fırınlar günde on binlerce ekmek çıkarırken o, iki yüz ekmekle yetinir.\n\nBu parçanın anlatımında aşağıdakilerden hangisine başvurulmamıştır?',
         {
-            'A': 'Benzetme',
-            'B': 'Karşılaştırma',
-            'C': 'Tanık gösterme',
-            'D': 'Sayısal verilerden yararlanma',
-            'E': 'Tanımlama',
+            'A': 'Karşılaştırma',
+            'B': 'Tanımlama',
+            'C': 'Betimleme',
+            'D': 'Öyküleme',
+            'E': 'Sayısal verilerden yararlanma',
         },
         'B',
-        'Parça, kentte ve köyde büyüyen çocukların oyun alanlarını, oyuncaklarını ve oyun saatlerini yan yana koyarak aralarındaki farkları gösteriyor; bu karşılaştırmadır.',
+        'Parçada bir kavram ya da varlığın ne olduğu tanımlanmamıştır. Kararmış duvarlar ve una bulanmış tezgâh betimleme, ustanın çıraklık anısı öyküleme ögesidir. Büyük fırınlarla bu fırın, günlük ekmek sayıları verilerek karşılaştırılmıştır.',
     ),
     # düzey 3
     '0021': patch(
@@ -382,7 +382,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0028': patch(
-        '(I) Kış aylarında evlerde tüketilen enerjinin büyük bölümü ısınmaya harcanır. (II) Pencere ve kapılardaki küçük aralıklar bile ısının önemli bir kısmının dışarı kaçmasına yol açar. (III) Bu nedenle yalıtım, hem faturaları düşürmenin hem de enerji tasarrufu sağlamanın etkili yollarından biridir. (IV) Yalıtımlı bir evde aynı sıcaklığa daha az yakıtla ulaşılır. (V) Kış turizmi, son yıllarda kayak merkezlerinin artmasıyla birlikte hızla gelişmektedir.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
+        'Yayıncılar, okuru çekmek için her dönemde yeni yollar aradı. (I) Önce kapaklara renkli resimler koydular. (II) Sonra kitapların yanında küçük armağanlar dağıttılar. (III) Ardından radyoya, televizyona ilan verdiler. (IV) Son yıllarda kısa tanıtım filmleri çektiler. (V) Bugün eski bir kitabı elimize alınca ne ilanını ne de armağanını anımsıyoruz; aklımızda yalnız okuduklarımız kalıyor.\n\n“Oysa bu yolların hiçbiri, kitabın kendisi kadar kalıcı olmadı.” cümlesi, bu parçada numaralanmış yerlerden hangisine getirilmelidir?',
         {
             'A': 'I',
             'B': 'II',
@@ -391,7 +391,7 @@ _PATCHES = {
             'E': 'V',
         },
         'E',
-        'Parça, evlerde ısınma enerjisinin yalıtımla nasıl azaltılabileceğini anlatıyor. V. cümle kış turizmine geçerek konunun dışına çıkıyor.',
+        '“Bu yolların hiçbiri” sözü, sayılan yolların tamamlandığını gösterir; bu yüzden cümle tanıtım filmlerinden sonra gelmelidir. Ardından gelen cümle de ilan ile armağanın unutulup okunanların akılda kaldığını söyleyerek bu yargıyı destekler.',
     ),
     # düzey 2
     '0029': patch(
@@ -408,16 +408,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0030': patch(
-        'Gençliğimde her şeyi bilen biri olmak isterdim. Bir konuda soru sorulduğunda “Bilmiyorum.” demek bana yenilgi gibi gelirdi. Yaş ilerledikçe asıl bilgeliğin, bilmediğini kabul edebilmekte olduğunu gördüm. Bugün en çok güvendiğim insanlar, emin olmadıkları konuda susmayı bilenlerdir.\n\nBu parçanın yazarı için aşağıdakilerden hangisi söylenebilir?',
+        '(I) Ninem, kışlık yiyecekleri ağustos sıcağında hazırlardı. (II) Avluya serilen bezlerin üstünde domatesler, biberler kururdu. (III) Bizim görevimiz, kuşları bu bezlerden uzak tutmaktı. (IV) Akşam olunca kuruyanları toplayıp kilere taşırdık. (V) O kilerin kokusunu bugün bile unutamam.\n\nBu parçada numaralanmış cümlelerden hangisi, yükleminin türü bakımından ötekilerden farklıdır?',
         {
-            'A': 'Yaşlandıkça insanın merakının azaldığını düşünmektedir.',
-            'B': 'Gençliğinde çevresindekilere sık sık danışmıştır.',
-            'C': 'Zamanla bilmediğini kabul etmenin değerini anlamıştır.',
-            'D': 'Bilgili görünmeyi bugün de önemli bulmaktadır.',
-            'E': 'Emin olmadığı konularda da fikir bildirmeyi sürdürmektedir.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'C',
-        'Yazar, yaş ilerledikçe asıl bilgeliğin bilmediğini kabul etmek olduğunu gördüğünü söylüyor; bu, bilmediğini kabul etmenin değerini zamanla anladığını gösterir.',
+        'Üçüncü cümlenin yüklemi, isim-fiil öbeğinin ek eylem almasıyla kurulmuş “kuşları bu bezlerden uzak tutmaktı” sözüdür; bu, isim cümlesidir. “Hazırlardı, kururdu, taşırdık, unutamam” yüklemleri çekimli eylemdir.',
     ),
     # düzey 3
     '0031': patch(
@@ -434,20 +434,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0032': patch(
-        'Akıllı telefonlar, bilgiye ulaşmayı hiç olmadığı kadar kolaylaştırdı. Bir sorunun cevabını öğrenmek için artık kütüphaneye gitmek ya da birine danışmak gerekmiyor. Ancak bu kolaylığın bir bedeli var: Sürekli bildirim alan zihin, bir konuya uzun süre odaklanmakta zorlanıyor. Uzmanlar, gün içinde telefondan uzak kalınan zaman dilimleri belirlemenin dikkati güçlendirdiğini belirtiyor.\n\nBu parçaya göre aşağıdakilerden hangisi söylenemez?',
-        {
-            'A': 'Bir sorunun cevabı artık başkasına danışmadan öğrenilebilmektedir.',
-            'B': 'Sürekli gelen bildirimler, zihnin bir konuya uzun süre odaklanmasını güçleştirebilir.',
-            'C': 'Telefondan uzak geçirilen süreler dikkati olumlu etkileyebilir.',
-            'D': 'Akıllı telefonlar bilgiye ulaşmayı kolaylaştırmıştır.',
-            'E': 'Uzmanlar, telefonun gün boyunca açık ve yakında tutulmasını önermektedir.',
-        },
-        'E',
-        'Uzmanlar telefondan uzak kalınan zaman dilimleri belirlemeyi öneriyor; telefonun gün boyu açık ve yakında tutulmasını önerdikleri yargısı parçayla çelişir.',
-    ),
-    # düzey 3
-    '0033': patch(
-        "(I) Roman, 1950'li yıllarda bir sahil kasabasında geçiyor. (II) Bu, yazarın okunması en keyifli eseri. (III) Karakterler öyle canlı ki insan onları yıllardır tanıyormuş gibi hissediyor. (IV) Son bölüm bence biraz aceleyle yazılmış. (V) Yine de bu kitap, her okurun kitaplığında bulunmayı hak ediyor.\n\nBu parçadaki numaralanmış cümlelerden hangisinde nesnel bir yargı vardır?",
+        'Babam, ilk (I) **fotoğraf** makinesini on beş yaşında almış. O günden sonra (II) **hiçbir** geziye onsuz çıkmamış. Çektiği yüzlerce kareyi (III) **hâlâ** kalın albümlerde saklar. Eve konuk gelince (IV) **birkaç** dakika sohbet eder, sonra (V) **direk** dolaba gidip albümleri ortaya döker.\n\nBu parçada numaralanmış sözcüklerden hangisinin yazımı yanlıştır?',
         {
             'A': 'I',
             'B': 'II',
@@ -455,8 +442,21 @@ _PATCHES = {
             'D': 'IV',
             'E': 'V',
         },
+        'E',
+        '“Doğrudan, hiçbir yere uğramadan” anlamındaki sözcük “direkt” biçiminde yazılır; “direk” ise ağaç ya da demirden uzun destektir. “Fotoğraf”, “hiçbir”, “hâlâ” ve “birkaç” doğru yazılmıştır.',
+    ),
+    # düzey 3
+    '0033': patch(
+        'Kaptan, omzundaki ceketi çıkarıp güverteye bıraktı. Denizin rengi koyulaşmış, rüzgâr sertleşmişti. Fırtınanın yaklaştığını hissedince tayfaları çağırdı. Kimse ağzını açmadı, herkes kendi işinin başına geçti.\n\nBu parçada aşağıdaki ses olaylarından hangisinin örneği yoktur?',
+        {
+            'A': 'Ünlü daralması',
+            'B': 'Ünlü düşmesi',
+            'C': 'Ünsüz türemesi',
+            'D': 'Ünsüz yumuşaması',
+            'E': 'Ünsüz benzeşmesi',
+        },
         'A',
-        'I. cümle romanın geçtiği zamanı ve yeri bildiriyor; doğruluğu kitaba bakılarak denetlenebilir, nesneldir. Diğer cümleler (en keyifli eser, canlı karakterler, aceleyle yazılmış son bölüm, kitaplıkta bulunmayı hak etmek) kişisel değerlendirmedir.',
+        '“Omzundaki” ve “ağzını” sözcüklerinde ünlü düşmesi, “hissedince” sözcüğünde ünsüz türemesi, “yaklaştığını” sözcüğünde ünsüz yumuşaması, “bıraktı” ve “sertleşmişti” sözcüklerinde ünsüz benzeşmesi vardır. Ünlü daralmasına uğramış bir sözcük yoktur.',
     ),
     # düzey 2
     '0034': patch(
@@ -551,16 +551,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0041': patch(
-        "(I) Türk mutfağı, farklı coğrafyaların ürünlerini bir araya getiren zengin bir mirasa sahiptir. (II) Mutfak robotları, son yıllarda evlerde en çok satılan küçük ev aletleri arasına girdi. (III) Ege'nin zeytinyağlıları, Karadeniz'in balık yemekleri ve Güneydoğu'nun kebapları bu zenginliğin örnekleridir. (IV) Her bölgenin yemekleri, o bölgenin iklimini ve tarımını yansıtır. (V) Bu yüzden bir yemeğin tarifi, aynı zamanda bir coğrafyanın da öyküsüdür.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?",
+        'Bir dili öğrenmek, yalnızca sözcüklerini ezberlemek değildir. O dilde neye gülündüğünü, neyin ayıp sayıldığını, hangi sözün kime söylenebileceğini de öğrenmek gerekir. Sözlükteki karşılığını bildiğimiz bir sözcüğün, bir sofrada bambaşka bir anlam kazandığını görürüz. Çünkü ----.\n\nBu parçanın sonuna düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?',
         {
-            'A': 'I',
-            'B': 'II',
-            'C': 'III',
-            'D': 'IV',
-            'E': 'V',
+            'A': 'dil bilgisi kuralları zamanla değişikliğe uğrar',
+            'B': 'dil, onu konuşanların yaşayışıyla birlikte var olur',
+            'C': 'sözcükleri unutmamak için sık sık yinelemek gerekir',
+            'D': 'yabancı bir dile küçük yaşta başlamak yararlıdır',
+            'E': 'her dilin kendine özgü bir ses düzeni vardır',
         },
         'B',
-        "Parça, Türk mutfağının bölgesel zenginliğini ve yemeklerin coğrafyayı yansıtmasını anlatıyor. II. cümle mutfak robotlarının satışına geçerek konunun dışına çıkıyor; III. cümledeki 'bu zenginlik' de I. cümleye bağlanıyor.",
+        'Parçada dilin gülme, ayıp sayma, söz söyleme gibi yaşayışa ilişkin alışkanlıklarla birlikte öğrenildiği anlatılır; bunun gerekçesi dilin, konuşanların yaşayışından ayrılmamasıdır. Yineleme, ses düzeni, başlama yaşı ve kuralların değişmesi parçanın konusu değildir.',
     ),
     # düzey 3
     '0042': patch(
@@ -577,16 +577,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0043': patch(
-        'Gündelik hayatta kullandığımız pek çok buluş, aslında bir rastlantının ürünüdür. Örneğin radar üzerinde çalışan bir mühendis, cebindeki çikolatanın cihazın yanında eridiğini fark etmiş; bu gözlem mikrodalga fırının geliştirilmesine yol açmıştır. Laboratuvarda unutulan bir kültür kabında üreyen küf de penisilinin keşfedilmesini sağlamıştır.\n\nBu parçada düşünceyi geliştirmek için ağırlıklı olarak aşağıdakilerden hangisine başvurulmuştur?',
+        'Eski istasyonun kapısını ittim, menteşeler inledi. İçeride raylara bakan tek bir sıra duruyordu. Kırk yıl önce bu sırada babamla oturmuş, gelmeyen bir treni beklemiştik. Cebinden çıkardığı elmayı uzatıp “Sabırlı ol.” demişti. Şimdi sıranın tahtaları kararmış, duvar saatinin camı kırılmıştı.\n\nBu parçanın anlatımıyla ilgili olarak aşağıdakilerden hangisi söylenemez?',
         {
-            'A': 'Sayısal verilerden yararlanma',
-            'B': 'Benzetme',
-            'C': 'Tanık gösterme',
-            'D': 'Tanımlama',
-            'E': 'Örneklendirme',
+            'A': 'Bir kişinin sözü olduğu gibi aktarılmıştır.',
+            'B': 'İnsana özgü bir eylem cansız bir varlığa yüklenmiştir.',
+            'C': 'Betimleyici ögelerden yararlanılmıştır.',
+            'D': 'Birinci kişili anlatım kullanılmıştır.',
+            'E': 'Olaylar, yaşandıkları sıraya göre verilmiştir.',
         },
         'E',
-        'Buluşların rastlantının ürünü olabileceği yargısı, mikrodalga fırın ve penisilin örnekleriyle somutlaştırılıyor; bu örneklendirmedir.',
+        'Anlatıcı istasyona girişini anlatırken kırk yıl öncesine döner, sonra yeniden bugüne gelir; olaylar yaşandıkları sırayla verilmemiştir. “İttim” birinci kişili anlatımı, “menteşeler inledi” kişileştirmeyi, “Sabırlı ol.” doğrudan aktarılan sözü, kararmış tahtalar ile kırık cam betimlemeyi gösterir.',
     ),
     # düzey 3
     '0044': patch(
@@ -668,7 +668,7 @@ _PATCHES = {
     ),
     # düzey 3
     '0050': patch(
-        '(I) Kooperatifler, üyelerinin ortak ekonomik ihtiyaçlarını karşılamak için kurulan örgütlerdir. (II) Üreticiler bir araya gelerek ürünlerini aracılara bağlı kalmadan daha iyi fiyata satabilir. (III) Kırsal kesimde internet erişimi, son yıllarda belirgin biçimde yaygınlaştı. (IV) Toplu alım yaparak girdi maliyetlerini de düşürebilirler. (V) Böylece küçük üreticiler, büyük işletmelerle rekabet edebilecek bir güce ulaşır.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
+        '(I) Haritalar çoğu zaman yeryüzünün tarafsız bir resmi sanılır. (II) Oysa her harita, neyi gösterip neyi dışarıda bırakacağına karar veren birinin elinden çıkar. (III) Basılı haritaların yerini bugün büyük ölçüde telefonlardaki uygulamalar almıştır. (IV) Bu seçim, haritayı hazırlayanın amacına göre değişir. (V) Gezginler için çizilen bir haritada yollar, maden arayanlarınkinde ise kayaç türleri öne çıkar.\n\nBu parçada numaralanmış cümlelerden hangisi düşüncenin akışını bozmaktadır?',
         {
             'A': 'I',
             'B': 'II',
@@ -677,7 +677,7 @@ _PATCHES = {
             'E': 'V',
         },
         'C',
-        'Parça, kooperatiflerin küçük üreticilere sağladığı satış ve maliyet avantajlarını anlatıyor. III. cümle internet erişimine geçerek konunun dışına çıkıyor; IV. cümle de II. cümlenin devamıdır.',
+        'Parçada haritanın, hazırlayanın seçimlerine dayandığı anlatılır. Dördüncü cümledeki “bu seçim” sözü ikinci cümleye bağlanır. Basılı haritaların yerini uygulamaların aldığını söyleyen üçüncü cümle araya girerek bu bağı koparır.',
     ),
     # düzey 3
     '0051': patch(
@@ -733,16 +733,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0055': patch(
-        'Bir fotoğraf karesi, gerçeğin küçük bir parçasını gösterir. Fotoğrafçı neyi kadrajın içine alacağına, neyi dışarıda bırakacağına karar verirken aslında bize bir bakış açısı sunar. Aynı kalabalığı çeken iki fotoğrafçıdan biri öfkeli yüzleri, öteki gülümseyen çocukları öne çıkarabilir. Bu yüzden bir fotoğrafa bakarken gördüğümüz kadar göremediğimizi de düşünmeliyiz.\n\nBu parçada asıl anlatılmak istenen aşağıdakilerden hangisidir?',
+        'Eski yapıları onarırken iki uç tutumdan da kaçınmak gerekir. Kimi ustalar, yapıdaki bütün izleri silip onu yepyeni gösterir. Kimileri ise ----. Birincisi yapının geçmişini yok eder, ikincisi geleceğini.\n\nBu parçada boş bırakılan yere düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?',
         {
-            'A': 'Fotoğraf makineleri geliştikçe görüntü kalitesi artmaktadır.',
-            'B': 'Fotoğraf, gerçeği çekenin gözüyle yansıtır.',
-            'C': 'İyi bir fotoğrafçı kalabalıkları çekmekten kaçınmalıdır.',
-            'D': 'Fotoğraflar resimden daha gerçekçi bir anlatım sunar.',
-            'E': 'Gülümseyen insanların fotoğrafları daha çok ilgi görür.',
+            'A': 'onarımda eski gereçlerle çağdaş gereçleri birlikte kullanır',
+            'B': 'zarar verme korkusuyla çökmek üzere olan duvara bile dokunmaz',
+            'C': 'solmuş süslemeleri parlak renklerle baştan boyayıp yeniler',
+            'D': 'çalışmaya başlamadan önce yapının tarihini uzun uzun araştırır',
+            'E': 'yapıyı aslına uygun biçimde onarıp yeniden kullanıma açar',
         },
         'B',
-        'Parça, fotoğrafçının kadraj seçimiyle gerçeğin bir bölümünü ve bir bakış açısını sunduğunu anlatıyor; yani fotoğraf gerçeği çekenin gözüyle, onun seçimleriyle sınırlı olarak yansıtır.',
+        'Boşluğa, bütün izleri silmenin karşısındaki uç tutum gelmelidir; bu tutum yapının “geleceğini” yok etmelidir. Çökmek üzere olan duvara dokunmamak yapıyı yıkıma bırakır. Baştan boyamak ilk tutuma benzer; öteki davranışlar ise yapının geleceğini yok etmez.',
     ),
     # düzey 2
     '0056': patch(
@@ -1071,29 +1071,29 @@ _PATCHES = {
     ),
     # düzey 3
     '0081': patch(
-        'Bildirim seslerinin gün boyu bölük pörçük ettiği bir zihin, derin düşünmeye zor geçer. Bir metni okurken ya da bir sorunu çözerken her kesinti, yeniden odaklanmak için ek bir çaba ister. Araştırmalar, bir bildirimden sonra eldeki işe tam olarak geri dönmenin dakikalar sürebildiğini gösteriyor. Bu yüzden telefonu belirli saatlerde sessize almak, verimliliği artırmanın en ucuz yollarından biridir.\n\nBu parçanın ana düşüncesi aşağıdakilerden hangisidir?',
+        '(I) **Çocukluğumun** geçtiği sokağa yıllar sonra uğradım. Bahçedeki (II) **ağaçtan** geriye kuru bir kütük kalmıştı. Kapıyı açan, eski komşumuzun (III) **oğlu** olmalıydı; kim olduğumu söylememi (IV) **bekliyordu**. Evin (V) **pencereleri** bile değişmişti.\n\nBu parçada numaralanmış sözcüklerden hangisinde herhangi bir ses olayı yoktur?',
         {
-            'A': 'Telefonlar insan zihnine kalıcı zarar verir.',
-            'B': 'Okuma alışkanlığı teknolojiyle birlikte azalmaktadır.',
-            'C': 'Sorun çözme becerisi, düzenli çalışmayla gelişir.',
-            'D': 'Bildirim sesleri, kişinin uyku düzenini olumsuz etkileyebilir.',
-            'E': 'Kesintileri azaltmak, odaklanmayı ve verimi artırır.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'E',
-        'Parça kesintilerin odaklanmayı zorlaştırdığını ve telefonu sessize almanın verimi artırdığını savunuyor.',
+        '“Pencereleri” sözcüğünde kök ve ekler değişmeden birleşmiştir. “Çocukluğumun” sözcüğünde ünsüz yumuşaması (çocukluk), “ağaçtan” sözcüğünde ünsüz benzeşmesi, “oğlu” sözcüğünde ünlü düşmesi (oğul), “bekliyordu” sözcüğünde ünlü daralması (bekle-) vardır.',
     ),
     # düzey 3
     '0082': patch(
-        'Lale, Osmanlı kültüründe bir çiçekten öte, zevk ve inceliğin simgesiydi. 18. yüzyılın başlarında lale soğanları yüksek fiyatlarla alınıp satılır, bahçelerde lale şenlikleri düzenlenirdi. Çinilerden kumaşlara kadar pek çok süsleme sanatında da lale motifi sıkça kullanıldı. Bu dönemde lale, şiirlerde ve minyatürlerde de sıkça işlenen bir konu oldu; dönemin adı bile sonradan bu çiçekle anılır hâle geldi.\n\nBu parçaya göre aşağıdakilerden hangisi söylenemez?',
+        '(I) Göçmen kuşların birçoğu, sonbaharda sürüler hâlinde güneye doğru yola çıkar. (II) Yolculuk sırasında sulak alanlarda dinlenir, beslenirler. (III) Bu alanların kuruması, kuşların bütün yolculuğunu alt üst eder. (IV) Konaklayacak yer bulamayan kuşların bir bölümü yolda ölür. (V) Bu nedenle bir gölü korumak, yalnız o yöreyi değil, kıtaları da ilgilendirir.\n\nBu parçada numaralanmış cümlelerin hangisinde yazım yanlışı vardır?',
         {
-            'A': 'Lale soğanları yüksek fiyatlarla alınıp satılmıştır.',
-            'B': 'Bahçelerde lale şenlikleri düzenlendiği olmuştur.',
-            'C': 'Lale motifi süslemede pek kullanılmamıştır.',
-            'D': 'Lale, Osmanlı kültüründe incelik simgesi sayılmıştır.',
-            'E': 'Lale motifine çinilerde de rastlanır.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'C',
-        'Parçada lale motifinin çinilerden kumaşlara kadar pek çok süsleme sanatında sıkça kullanıldığı belirtiliyor; tersi söylenemez.',
+        '“Karmakarışık duruma getirmek” anlamındaki “altüst etmek” sözünde “altüst” bitişik yazılır; üçüncü cümledeki yazım yanlıştır. “Birçoğu”, “hâlinde” ve “sulak alan” sözleri doğru yazılmıştır.',
     ),
     # düzey 3
     '0083': patch(
@@ -1136,16 +1136,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0086': patch(
-        'Ormandaki pek çok ağaç, kökleri çevresinde yaşayan mantarlarla bir ortaklık kurar. Mantarların topraktaki ince ağları, ağacın tek başına ulaşamayacağı su ve mineralleri köklere taşır. Ağaç da fotosentezle ürettiği şekerin bir kısmını mantarlarla paylaşır. Araştırmacılar, bu ağlar sayesinde bazı ağaçların zor durumdaki komşularına besin aktarabildiğini gözlemlemiştir.\n\nBu parçadan aşağıdakilerin hangisi çıkarılabilir?',
+        '(I) Ada vapuru iskeleye ağır ağır yanaştı. (II) Yolcular telaşsız adımlarla kapıya yöneldi. (III) Kıyıdaki kahveci, onları her zamanki yerinde bekliyordu. (IV) Biraz sonra garson, masalara demli çay getirdi. (V) Bu küçük adada zaman, kenttekinden daha yavaş akıyordu.\n\nBu parçada numaralanmış cümlelerin hangisinde belirtisiz nesne vardır?',
         {
-            'A': 'Mantarlar ağaçların köklerine zarar vererek beslenir.',
-            'B': 'Mantarlar fotosentez yaparak kendi şekerini üretir.',
-            'C': 'Bu ortaklık genç fidanlarla sınırlı kalır.',
-            'D': 'Ağaç ve mantar bu ortaklıktan karşılıklı yarar sağlar.',
-            'E': 'Ağaçlar suya köklerinin yardımı olmadan ulaşır.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'D',
-        'Parçada mantarların ağaca su ve mineral taşıdığı, ağacın da ürettiği şekeri mantarlarla paylaştığı anlatılıyor; ilişki iki taraf için de yararlıdır. Diğer seçenekler parçayla çelişiyor ya da parçada dayanağı yok.',
+        'Dördüncü cümlede “garson ne getirdi?” sorusunun yanıtı olan “demli çay”, belirtme durumu eki almadığından belirtisiz nesnedir. Üçüncü cümledeki “onları” belirtili nesnedir. Birinci, ikinci ve beşinci cümlelerde nesne yoktur.',
     ),
     # düzey 3
     '0087': patch(
@@ -1162,16 +1162,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0088': patch(
-        'Antik çağda yazı, kil tabletlere sivri uçlu çubuklarla bastırılarak yazılırdı. Tabletler fırınlandığında binlerce yıl dayanabiliyordu. Bu sayede bugün o dönemin ticari anlaşmalarını, vergi kayıtlarını ve hatta öğrencilerin yazı alıştırmalarını okuyabiliyoruz. Aynı dönemde papirüs gibi daha dayanıksız malzemelere yazılan metinlerin ise çok azı günümüze ulaşabilmiştir.\n\nBu parçadan aşağıdakilerin hangisi çıkarılabilir?',
+        '(I) Göl, sabahın ilk ışıklarıyla ayna gibi parlardı. (II) Kıyıdaki sazların arasında yabani ördekler dolaşırdı. (III) Kürek sesini duyan kuşlar havalanır, sonra yine suya inerdi. (IV) Babam oltasını sessizce hazırlar, saatlerce konuşmadan beklerdi. (V) Öğleye doğru kayıktan iner, balıkları kıyıda pişirirdik.\n\nBu parçada numaralanmış cümlelerin hangisinde ünsüz benzeşmesi (sertleşmesi) vardır?',
         {
-            'A': 'Antik çağda yazı bilenlerin sayısı çok fazlaydı.',
-            'B': 'Kil tabletler devlet kayıtlarıyla sınırlı kalmıştır.',
-            'C': 'Fırınlanmayan tabletler daha uzun dayanmıştır.',
-            'D': 'Antik çağda vergi toplanmamıştır.',
-            'E': 'Yazı malzemesi, kayıtların korunmasını etkilemiştir.',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'E',
-        'Fırınlanan kil tabletlerin binlerce yıl dayanması sayesinde kayıtların bugün okunabildiği belirtiliyor.',
+        'Beşinci cümledeki “kayıktan” sözcüğünde -dan eki, sert ünsüz k’den sonra -tan olmuştur. Öteki cümlelerdeki “parlardı, kıyıdaki, dolaşırdı, inerdi, sessizce, saatlerce, beklerdi” sözcüklerinde ekler yumuşak ünsüzle kalmıştır.',
     ),
     # düzey 3
     '0089': patch(
@@ -1214,16 +1214,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0092': patch(
-        'Bir kentin hafızası binalarında saklıdır. Yıkılan her eski yapıyla birlikte, o yapının çevresinde örülmüş anılar, alışkanlıklar ve ilişkiler de kaybolur.\n\nBu paragraf aşağıdakilerden hangisiyle sürdürülebilir?',
+        '----. Aynı türküyü bir düğünde oynayarak, bir gurbet akşamında ise gözlerimiz dolarak dinleyebiliriz. Ezgi de sözler de aynıdır; değişen, o sırada içinde bulunduğumuz durumdur.\n\nBu parçanın başına düşüncenin akışına göre aşağıdakilerden hangisi getirilmelidir?',
         {
-            'A': 'Yeni binaların depreme dayanıklı olması büyük önem taşır.',
-            'B': 'Kentlerde yeşil alanların payı giderek azalmaktadır.',
-            'C': 'Mimarlık fakülteleri her yıl çok sayıda öğrenci mezun etmektedir.',
-            'D': 'Eski binaların bakımı yüksek maliyetlidir.',
-            'E': 'Bu nedenle eski yapıları korumak, kentin belleğini korumaktır.',
+            'A': 'Düğünlerde daha çok hareketli ezgisi olan türküler seçilir',
+            'B': 'Aynı türkü, farklı yörelerde değişik sözlerle söylenir',
+            'C': 'Türkülerin çoğunu ilk kimin söylediği bugün bilinmemektedir',
+            'D': 'Bir türküyü kalıcı kılan, sözleriyle ezgisinin uyumudur',
+            'E': 'Bir türkünün bize söylediği, onu dinlediğimiz ana göre değişir',
         },
         'E',
-        'Parça eski yapılarla birlikte anıların da kaybolduğunu söylüyor; bu düşünceyi koruma sonucuna bağlayan cümle akışa uygundur.',
+        'Parça, aynı türkünün düğünde ve gurbette farklı duygular uyandırdığını, değişenin dinleyenin durumu olduğunu söyler; giriş cümlesi bu düşünceyi genel olarak vermelidir. Yörelere göre sözlerin değişmesi, “sözler de aynıdır” sözüyle bağdaşmaz; öteki cümleler de parçada açıklanmaz.',
     ),
     # düzey 3
     '0093': patch(
@@ -1266,16 +1266,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0096': patch(
-        "(I) Bu roman, son yılların en sürükleyici eserlerinden biri. (II) Yazarın akıcı dili, okuru ilk sayfadan yakalıyor. (III) Karakterlerin iç dünyaları o kadar ustaca işlenmiş ki her biri gerçek bir insan gibi. (IV) Roman, 1950'li yıllarda bir Ege kasabasında geçiyor. (V) Bence kitabın sonu, okurların çoğunu derinden etkileyecek.\n\nBu parçadaki numaralanmış cümlelerden hangisinde nesnel bir yargı vardır?",
+        'Kapı çaldı ( ) Gelen, mahallenin yeni postacısıydı ( ) Elindeki zarfı uzatırken sordu ( ) “Selim Bey hâlâ bu evde mi oturuyor ( )” Şaşırdım ( ) Selim Bey buradan on yıl önce taşınmıştı.\n\nBu parçada ayraçla gösterilen yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?',
         {
-            'A': 'I',
-            'B': 'II',
-            'C': 'III',
-            'D': 'IV',
-            'E': 'V',
+            'A': '(,) (.) (:) (?) (;)',
+            'B': '(.) (.) (:) (.) (.)',
+            'C': '(;) (.) (,) (?) (:)',
+            'D': '(.) (.) (:) (?) (.)',
+            'E': '(.) (:) (;) (?) (.)',
         },
         'D',
-        'Romanın geçtiği zaman ve yer doğrulanabilir bir bilgidir; IV. cümle nesneldir. Diğer cümleler kişisel beğeni ve tahmin içerir.',
+        'İlk iki yerde cümle tamamlanmış ve yeni cümle büyük harfle başlamıştır; nokta gerekir. “Sordu” sözcüğünden sonra alıntı geldiği için iki nokta, tırnak içindeki soru cümlesinin sonuna soru işareti konur. “Şaşırdım” da tamamlanmış bir cümledir, sonuna nokta getirilir.',
     ),
     # düzey 2
     '0097': patch(
@@ -1292,16 +1292,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0098': patch(
-        'Kardeşim yeni işine **sıcak** bir sabah başladı. İlk gün **ağır** dosyaları arşive taşıdı. Öğle yemeğini iş yerinin **geniş** bahçesinde yedi. Başta çekingen davransa da akşama doğru iş arkadaşlarıyla arasındaki **buzlar** eridi. Eve **yorgun** ama mutlu döndü. Akşam yemeğinde bize ilk iş gününü bütün ayrıntılarıyla anlattı.\n\nBu parçadaki kalın yazılmış sözcüklerden hangisi mecaz anlamıyla kullanılmıştır?',
+        'Evet**,** (I) o yaz hepimiz biraz değişmiştik. Ayşe**,** (II) evin en küçüğü**,** (III) artık kendi odasını istiyordu. Bahçeye domates**,** (IV) biber ve fesleğen ekmiştik. Günler kısaldı**,** (V) havalar serinledi.\n\nBu parçada numaralanmış virgüllerden hangisi, eş görevli sözcükleri ayırmak için kullanılmıştır?',
         {
-            'A': 'sıcak',
-            'B': 'ağır',
-            'C': 'geniş',
-            'D': 'buzlar',
-            'E': 'yorgun',
+            'A': 'I',
+            'B': 'II',
+            'C': 'III',
+            'D': 'IV',
+            'E': 'V',
         },
         'D',
-        "'buzların erimesi' kişiler arasındaki soğukluğun ve çekingenliğin ortadan kalkması anlamında mecazdır; diğer sözcükler gerçek anlamlarıyla kullanılmıştır.",
+        '“Domates, biber ve fesleğen” sözcükleri aynı görevdedir; dördüncü virgül bunları ayırır. Birinci virgül onaylama sözünden sonra, ikinci ve üçüncü virgüller ara sözü ayırmak, beşinci virgül ise sıralı cümleleri ayırmak için kullanılmıştır.',
     ),
     # düzey 2
     '0099': patch(

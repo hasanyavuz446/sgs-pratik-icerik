@@ -37,29 +37,29 @@ def patch(stem, options, answer, solution, ref='Türkçe - sözcükte ve cümled
 _PATCHES = {
     # düzey 3
     '0001': patch(
-        '"Bu ustanın yaptığı türküler, dinleyenin yüreğine **işliyor**." cümlesinde altı çizili sözcüğün kattığı anlam aşağıdakilerden hangisidir?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözle anlatılmak istenen, ayraç içinde yanlış verilmiştir?',
         {
-            'A': 'Sıkça yinelenip durmak',
-            'B': 'İnsanı derinden etkilemek',
-            'C': 'Bir yüzeye oyularak çizilmek',
-            'D': 'Ustalıkla süslenerek bezenmek',
-            'E': 'Yavaş yavaş ilerlemek',
+            'A': 'Ressam, son sergisinde **kendi gölgesini aşmış**. (eski başarısını geçmek)',
+            'B': 'Şair, her sözcüğü **kuyumcu terazisinde tartıyor**. (gösterişli sözler seçmek)',
+            'C': 'Yeni kitabı, ilk romanının **gölgesinde kaldı**. (onun kadar ilgi görmemek)',
+            'D': 'Yönetmen, filmin sonunu **seyircinin eline vermiyor**. (açıkça belirtmemek)',
+            'E': 'Yazar, göçmen ailelerin yaşamına **ayna tutuyor**. (açıkça göstermek)',
         },
         'B',
-        '"İşlemek" sözcüğü burada gerçek anlamıyla (bir yüzeyi oymak, nakış yapmak) değil, mecaz anlamıyla kullanılmıştır: türkünün insanı içten, derinden etkilemesi. Bu yüzden doğru karşılık "insanı derinden etkilemek"tir; diğer seçenekler sözcüğün gerçek anlamına ya da ilgisiz anlamlara yöneliktir.',
+        'Kuyumcu terazisi çok küçük ağırlıkları ölçer; sözcükleri onda tartmak, onları büyük bir titizlikle, ölçüp biçerek seçmektir. Bu sözde gösteriş anlamı yoktur. Öteki cümlelerde ayraç içindeki açıklamalar altı çizili sözlerin anlamına uygundur.',
     ),
     # düzey 2
     '0002': patch(
-        'Aşağıdaki cümlelerin hangisinde altı çizili sözcük terim anlamıyla kullanılmıştır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözcük terim anlamıyla kullanılmamıştır?',
         {
-            'A': 'Geometri dersinde öğretmen, bir üçgenin iç **açıları** toplamının 180 derece olduğunu gösterdi.',
-            'B': 'Sınav sonuçlarını öğrenen çocuğun **yüzü**, kapıdan girer girmez sevinçle aydınlandı.',
-            'C': 'Gece yarısına kadar ders çalışınca yorgunluktan **gözleri** kapanmaya başlamıştı.',
-            'D': 'Annemin bahçeye diktiği **güller**, bu yıl beklenenden çok daha erken açmıştı.',
-            'E': 'Bayram tatilinde ailecek sabah erkenden **yola** çıkıp dedemlerin köyüne gittik.',
+            'A': 'Konuya bir de bu **açıdan** bakınca ustanın neden öfkelendiğini anladık.',
+            'B': 'Çizilen iki **doğru** kesişmediği için öğrenciler başka bir çözüm yolu aradı.',
+            'C': 'Oyunun ikinci **perdesinde** dekor değişmiş, sahneye bir han avlusu kurulmuştu.',
+            'D': 'Bu sözcüğün **kökünü** bulmak için önce aldığı ekleri ayırmak gerekir.',
+            'E': 'Ay, Dünya ile Güneş’in arasına girince gerçekleşen **tutulma** ilgiyle izlendi.',
         },
         'A',
-        'Terim, bir bilim ya da sanat dalına özgü anlamdır. "Açı", geometriye özgü bir kavram olarak kullanıldığından terim anlamı taşır. Diğer seçeneklerdeki sözcükler günlük, gerçek anlamlarıyla geçmiştir.',
+        '“Bu açıdan bakmak” sözünde “açı”, “görüş, bakış yönü” anlamındadır; geometri terimi değildir. “Perde” tiyatro, “kök” dil bilgisi, “doğru” geometri, “tutulma” gök bilimi terimi olarak kullanılmıştır.',
     ),
     # düzey 3
     '0003': patch(
@@ -76,16 +76,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0004': patch(
-        '"Damlaya damlaya göl olur." atasözüyle aşağıdakilerden hangisi anlamca aynı doğrultudadır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili deyim, cümlenin anlamına uygun kullanılmamıştır?',
         {
-            'A': 'Bir elin nesi var, iki elin sesi var.',
-            'B': 'Dost kara günde belli olur.',
-            'C': 'Azar azar öğrenen âlim olur.',
-            'D': 'Bugünün işini yarına bırakma.',
-            'E': 'Ateş düştüğü yeri yakar.',
+            'A': 'Eski evlerinin yıkıldığını görünce **burnunun direği sızladı**, gözleri doldu.',
+            'B': 'Yeni müdür, **ağzından girip burnundan çıkarak** ekibi taşınmaya razı etti.',
+            'C': 'Sırrını ona rahatça açabilirsin; **ağzında bakla ıslanmaz**, kimseye anlatmaz.',
+            'D': 'Küçük bir gecikmeyi günlerce konuşur, her zaman **pireyi deve yapar**.',
+            'E': 'Çocuklarını ablasına bırakınca **gözü arkada kalmadı**, işine rahatça gitti.',
         },
         'C',
-        '"Damlaya damlaya göl olur", küçük birikimlerin zamanla büyük bir bütün oluşturduğunu anlatır. "Azar azar öğrenen âlim olur" da küçük kazanımların birikerek büyük bir sonuca ulaştığını söylediği için aynı doğrultudadır. Diğer atasözleri yardımlaşmayı, dostluğun sınanmasını, işi ertelememeyi ve acıyı en çok yaşayanın hissetmesini anlatır.',
+        '“Ağzında bakla ıslanmamak”, sır saklayamamak demektir; kimseye bir şey anlatmayan, güvenilir biri için kullanılamaz. “Gözü arkada kalmamak” geride bıraktığı için kaygı duymamak, “burnunun direği sızlamak” çok üzülmek, “pireyi deve yapmak” önemsiz bir şeyi büyütmek, “ağzından girip burnundan çıkmak” türlü sözlerle kandırıp razı etmektir.',
     ),
     # düzey 2
     '0005': patch(
@@ -167,16 +167,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0011': patch(
-        '"Sınavı kazanmış; ancak sonucu hâlâ öğrenememişti." cümlesinden kesin olarak çıkarılabilecek yargı aşağıdakilerden hangisidir?',
+        '“Derginin bu sayısında da yalnızca genç öykücülere yer verilmiş.”\n\nBu cümleden aşağıdakilerin hangisi kesin olarak çıkarılabilir?',
         {
-            'A': 'Sonucu başkalarından öğrenecektir.',
-            'B': 'Sonucu öğrenmek için çaba göstermemiştir.',
-            'C': 'Sınav çok zor bir sınavdır.',
-            'D': 'Sınav sonuçları geç açıklanmıştır.',
-            'E': 'Kişi sınavda başarılı olmuştur.',
+            'A': 'Bu sayıda, öyküsü ilk kez yayımlanan yazarlar çoğunluktadır.',
+            'B': 'Dergi, kurulduğundan beri yalnızca genç öykücüleri yayımlamaktadır.',
+            'C': 'Usta öykücüler, bu dergiye öykü göndermeyi bırakmıştır.',
+            'D': 'Derginin bir sonraki sayısında da yalnızca genç öykücüler yer alacaktır.',
+            'E': 'Daha önce de yalnızca genç öykücülere yer verilen bir sayı çıkmıştır.',
         },
         'E',
-        'Cümlede kişinin sınavı kazandığı doğrudan belirtilmiştir; bu, kesin bir bilgidir. Sonucun neden öğrenilemediği, sınavın zorluğu ya da sonucun nasıl öğrenileceği cümlede yer almaz; bunlar çıkarılamaz.',
+        '“Bu sayısında da” sözündeki “da”, aynı durumun daha önce en az bir kez yaşandığını bildirir. Bunun derginin kuruluşundan beri sürdüğü, sonraki sayıda da süreceği, usta öykücülerin tutumu ya da yazarların ilk öykülerinin yayımlandığı cümleden çıkarılamaz.',
     ),
     # düzey 2
     '0012': patch(
@@ -193,16 +193,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0013': patch(
-        'Sevilen ya da yakın bilinen birine, davranışından duyulan kırgınlığı yumuşak bir dille hissettirmeye sitem denir.\n\nAşağıdaki cümlelerin hangisinde sitem yoktur?',
+        'Aşağıdaki cümlelerin hangisinde sitem söz konusudur?',
         {
-            'A': 'Bu güzel hediye için sana ne kadar teşekkür etsem az.',
-            'B': 'Bir telefon edecek kadar da mı vaktin olmadı?',
-            'C': 'Doğum günümü yine unutmuşsun, oysa ben seninkini hep hatırlarım.',
-            'D': 'Bunca yıllık dostluğumuzdan sonra bunu bana nasıl yaparsın?',
-            'E': 'Hastanede yatarken bir kez olsun arayıp sormadın.',
+            'A': 'Bunca yıldır aynı binadayız, bir kez olsun kapımı çalmadın.',
+            'B': 'Bir daha odama habersiz girersen seninle bütün bağımı koparırım.',
+            'C': 'O gün seni dinleseydim bugün bu sıkıntıların hiçbirini yaşamazdım.',
+            'D': 'Üzüleceğini bilseydim o şakayı arkadaşlarının önünde yapmazdım.',
+            'E': 'Bu sokakta akşamları araba koyacak tek bir boşluk kalmıyor.',
         },
         'A',
-        'Sitem, kırgınlığın yakınma yoluyla dile getirilmesidir. Teşekkür bildiren cümlede kırgınlık değil minnet vardır; diğerleri karşıdakinin ilgisizliğinden yakınır.',
+        'Sitem, yakın görülen birine kırgınlığı duyurmaktır; komşusunun hiç uğramadığını yüzüne söyleyen kişi sitem etmektedir. Araba koyacak yer bulamayan kişi durumdan yakınmakta, seni dinleseydim diyen pişmanlığını, şakayı yapmazdım diyen üzüntüsünü bildirmekte, habersiz girilmesini istemeyen kişi ise gözdağı vermektedir.',
     ),
     # düzey 2
     '0014': patch(
@@ -271,16 +271,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0019': patch(
-        '"Sözlerinde en küçük bir abartıya bile yer vermez, hep gördüğünü yazardı." cümlesinde yazarın hangi özelliği anlatılmaktadır?',
+        '“Sanatçı, bu öykülerinde söyleyeceğinin yarısını söyleyip gerisini okura bırakıyor.”\n\nBu cümlede sanatçının hangi özelliği üzerinde durulmaktadır?',
         {
-            'A': 'Gerçekçi ve nesnel bir tutum benimsediği',
-            'B': 'Okurları kolayca etkilediği',
-            'C': 'Eserlerini ağır bir dille yazdığı',
-            'D': 'Kendi yaşamını anlattığı',
-            'E': 'Hayal gücünün çok geniş olduğu',
+            'A': 'Okuru anlamın kurulmasına ortak etmesi',
+            'B': 'Düşüncelerini ayrıntılı biçimde açıklaması',
+            'C': 'Öykülerini yarım bırakıp sonradan tamamlaması',
+            'D': 'Olayları okurun tanıdığı çevrelerde geçirmesi',
+            'E': 'Okurun beğenisine uygun konular seçmesi',
         },
         'A',
-        'Yazarın abartıya yer vermeyip "hep gördüğünü" yazması, gerçeğe bağlı, nesnel bir tutum benimsediğini gösterir. Doğru seçenek bu gerçekçi tutumu belirtir; diğerleri cümlede yer almaz.',
+        '“Gerisini okura bırakmak”, anlatılmayan bölümün okur tarafından tamamlanmasını istemektir; böylece okur anlamın kurulmasına katılır. Cümlede konu seçimi, çevre ya da öykülerin sonradan tamamlanması anlatılmıyor; ayrıntılı açıklama ise söylenenin tersidir.',
     ),
     # düzey 2
     '0020': patch(
@@ -466,16 +466,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0034': patch(
-        '"Çalışkan olduğu kadar da alçakgönüllü bir öğrenciydi." cümlesinden aşağıdakilerden hangisi çıkarılabilir?',
+        '“İyi çevirmen, öteki dile metnin sözcüklerini değil sesini taşır.”\n\nAşağıdakilerden hangisi anlamca bu cümleye en yakındır?',
         {
-            'A': 'Öğrenci çalışkandır ama alçakgönüllü değildir.',
-            'B': 'Öğrenci çalışkan olsa da başarısızdır.',
-            'C': 'Alçakgönüllülüğü çalışkanlığını gölgelemiştir.',
-            'D': 'Öğrenci alçakgönüllü değil, kibirlidir.',
-            'E': 'Öğrenci hem çalışkan hem alçakgönüllüdür.',
+            'A': 'Çevirmen, karşılığını bulamadığı sözcükleri olduğu gibi bırakmalıdır.',
+            'B': 'Sese dayanan metinler, başka bir dile çevrilince değerini yitirir.',
+            'C': 'Çeviri bir metnin dili, asıl metnin dilinden daha akıcı olmalıdır.',
+            'D': 'Çeviri yapmak isteyen kişi, iki dilin de sözcüklerini iyi bilmelidir.',
+            'E': 'Başarılı çeviri, asıl metnin havasını yeni dilde de duyurabilendir.',
         },
         'E',
-        '"Çalışkan olduğu kadar alçakgönüllü" ifadesi, öğrencide bu iki özelliğin birlikte ve dengeli biçimde bulunduğunu anlatır. Doğru çıkarım, her iki niteliğin de var olduğunu belirten seçenektir.',
+        'Cümlede “ses” sözüyle metnin havası, söyleyişi kastedilir; iyi çevirinin sözcük sözcük aktarmak değil bu havayı yeni dilde duyurmak olduğu söylenir. Karşılıksız sözcükler, iki dilin sözcüklerini bilme, çevrilince değer yitirme ve daha akıcı olma cümlede anlatılmaz.',
     ),
     # düzey 2
     '0035': patch(
@@ -492,42 +492,42 @@ _PATCHES = {
     ),
     # düzey 2
     '0036': patch(
-        '"Az konuşan, çok dinleyen biriydi; bu yüzden herkes ona güvenirdi." cümlesinden aşağıdakilerden hangisi çıkarılamaz?',
+        '“Yazar, bu öykü kitabında çocukluğunun geçtiği kasabayı ilk kez konu ediniyor; üstelik önceki öykülerinde hiç yapmadığı biçimde oranın ağzını kullanıyor.”\n\nBu cümleden aşağıdakilerin hangisi çıkarılamaz?',
         {
-            'A': 'Kişi az konuşan biridir.',
-            'B': 'Kişi iyi bir dinleyicidir.',
-            'C': 'Güven, konuşkanlığından kaynaklanır.',
-            'D': 'İnsanlar ona güven duyar.',
-            'E': 'Suskunluğu güven kazanmasında etkilidir.',
+            'A': 'Yazar, bu kitabından önce de öykü yazmıştır.',
+            'B': 'Yazarın önceki öyküleri bu kasabayı konu edinmemiştir.',
+            'C': 'Yazar, çocukluğundan sonra kasabada hiç yaşamamıştır.',
+            'D': 'Yazar, önceki öykülerinde bu ağzı kullanmamıştır.',
+            'E': 'Yazarın çocukluk yılları bir kasabada geçmiştir.',
         },
         'C',
-        'Cümleye göre güven, kişinin az konuşup çok dinlemesinden kaynaklanır; konuşkanlığından değil. "Güven konuşkanlığından kaynaklanır" yargısı cümleyle çelişir ve çıkarılamaz.',
+        'Yazarın çocukluğunun kasabada geçtiği bellidir ama sonraki yıllarda orada yaşayıp yaşamadığı söylenmez. “Önceki öykülerinde” sözü daha önce de öykü yazdığını, “ilk kez konu ediniyor” sözü o öykülerde kasabayı anlatmadığını, “hiç yapmadığı biçimde” sözü de yörenin ağzını önceden kullanmadığını gösterir.',
     ),
     # düzey 2
     '0037': patch(
-        '"Ödevini bitirdikten sonra dışarı çıkabilirsin." cümlesinden aşağıdakilerden hangisi çıkarılır?',
+        'Aşağıdaki cümlelerin hangisinde bir eylemin gerçekleşmesi koşula bağlanmıştır?',
         {
-            'A': 'Dışarı çıkmak yasaktır.',
-            'B': 'Ödev zaten bitirilmiştir.',
-            'C': 'Ödev bitirilse de dışarı çıkılamaz.',
-            'D': 'Dışarı çıkmak ödevin bitmesine bağlıdır.',
-            'E': 'Dışarı çıkmak ödevden önce olmalıdır.',
+            'A': 'Kalabalığa kalmamak üzere sabahın erken saatinde yola çıktılar.',
+            'B': 'Günlerce anlatsa da söylediklerine kimseyi inandıramadı.',
+            'C': 'Köprü onarımda olduğundan ilçeye ancak akşam ulaşabildik.',
+            'D': 'Bu kitabı cuma günü getirmek üzere ödünç alabilirsin.',
+            'E': 'Yağmur başlayınca satıcılar tezgâhlarını aceleyle topladılar.',
         },
         'D',
-        'Cümlede dışarı çıkma izni, ödevin bitirilmesi koşuluna bağlanmıştır. Doğru çıkarım, dışarı çıkmanın ödevin bitirilmesine bağlı olduğunu belirten seçenektir.',
+        'Kitabın ödünç alınması, cuma günü geri getirilmesi koşuluna bağlanmıştır. Erken yola çıkanların cümlesinde “üzere” amaç bildirir. “Başlayınca” zaman, “anlatsa da” karşıtlık, “olduğundan” neden bildirmektedir.',
     ),
     # düzey 2
     '0038': patch(
-        '"Bu şiiri anlamak için birkaç kez okumak gerekir." cümlesinde şiirle ilgili aşağıdakilerden hangisi vurgulanır?',
+        'Aşağıdaki cümlelerin hangisinde bir değişimden söz edilmemektedir?',
         {
-            'A': 'Kolayca anlaşılamayacak kadar kapalı olduğu',
-            'B': 'Sözcüklerinin ezberlenmesinin son derece güç olduğu',
-            'C': 'Yeni yazılmış olduğu',
-            'D': 'Çok uzun olduğu',
-            'E': 'Sesli okunması gerektiği',
+            'A': 'Göl kıyısındaki evlerde kışın kimse oturmuyor.',
+            'B': 'Bu sokağın esnafı son yıllarda birbirini tanımaz oldu.',
+            'C': 'Dedem artık sabah yürüyüşlerine tek başına çıkmıyor.',
+            'D': 'Yazar, ilk kitaplarındaki şiirsel dilden giderek uzaklaşıyor.',
+            'E': 'Kasabanın gençleri bağ bozumuna ilgi göstermez hâle geldi.',
         },
         'A',
-        'Şiiri anlamak için birkaç kez okumanın gerekmesi, onun ilk okuyuşta kolayca çözülemeyen, kapalı bir anlatıma sahip olduğunu gösterir. Doğru seçenek bu kapalılığı belirtir.',
+        'Göl kıyısındaki evlerle ilgili cümle, yinelenen bir durumu bildirir; eskiden farklı olduğunu göstermez. “Tanımaz oldu”, “artık çıkmıyor”, “giderek uzaklaşıyor” ve “göstermez hâle geldi” sözleri ise önceki durumun değiştiğini anlatır.',
     ),
     # düzey 3
     '0039': patch(
@@ -596,16 +596,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0044': patch(
-        '"Ağaç yaşken eğilir." atasözüyle anlatılmak istenen aşağıdakilerden hangisidir?',
+        'Aşağıdaki atasözü çiftlerinden hangisinde, atasözleri birbirine yakın anlamlı değildir?',
         {
-            'A': 'Eğitim küçük yaşta, karakter oturmadan verilmelidir.',
-            'B': 'Acele edilen işten hayır gelmez.',
-            'C': 'Doğa koşulları insanı zorlar.',
-            'D': 'Yardımlaşmak insanı güçlü kılar.',
-            'E': 'Herkes, yaptığı iyi ya da kötü her işin karşılığını mutlaka görür.',
+            'A': 'İyilik eden iyilik bulur. – Merhametten maraz doğar.',
+            'B': 'Üzüm üzüme baka baka kararır. – Körle yatan şaşı kalkar.',
+            'C': 'Bal bal demekle ağız tatlı olmaz. – Lafla peynir gemisi yürümez.',
+            'D': 'Mum dibine ışık vermez. – Terzi kendi söküğünü dikemez.',
+            'E': 'Ak akçe kara gün içindir. – Sakla samanı, gelir zamanı.',
         },
         'A',
-        'Bu atasözü, insanın eğitilip yönlendirilmesinin küçük yaşta, kişilik henüz biçimlenmeden yapılması gerektiğini anlatır. Doğru yorum, erken yaşta eğitimin önemine değinen seçenektir.',
+        '“İyilik eden iyilik bulur.” iyiliğin karşılıksız kalmayacağını, “Merhametten maraz doğar.” ise iyiliğin kimi zaman zarar getireceğini anlatır; bunlar yakın anlamlı değildir. Mum ile terzi, yakınına ya da kendine yararı dokunmamayı; akçe ile saman, ilerisi için biriktirmeyi; bal ile peynir gemisi, sözle iş yürümeyeceğini; üzüm ile kör, birlikte olunan kişilerden etkilenmeyi anlatır.',
     ),
     # düzey 2
     '0045': patch(
@@ -622,16 +622,16 @@ _PATCHES = {
     ),
     # düzey 3
     '0046': patch(
-        '"Bu roman, savaşın insan ruhunda açtığı **derin** yaraları anlatıyor." cümlesindeki "derin" sözcüğünün anlamı aşağıdakilerden hangisidir?',
+        '“Genç yazarlar arasında bu içtenliği **yakalayan** pek az kişi var.”\n\nBu cümledeki “yakalamak” sözcüğü, aşağıdaki cümlelerin hangisinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Kolayca unutulup geçen',
-            'B': 'Herkesçe bilinen, sıradan olan',
-            'C': 'Dibi yüzeyden çok aşağıda olan',
-            'D': 'Etkisi güçlü ve kalıcı olan',
-            'E': 'Yeni ortaya çıkmış olan',
+            'A': 'Düşmek üzere olan çocuğu son anda kolundan **yakaladı**.',
+            'B': 'Öğretmen, yazıdaki iki küçük çelişkiyi daha ilk okuyuşta **yakaladı**.',
+            'C': 'Eski ortağını binadan çıkarken **yakalayıp** borcunu hatırlattı.',
+            'D': 'Orkestra, uzun provaların ardından aradığı uyumu sonunda **yakaladı**.',
+            'E': 'Fırtına, balıkçıları tam kıyıya dönmeye hazırlanırken **yakaladı**.',
         },
         'D',
-        'Burada "derin", fiziksel bir ölçüyü değil, etkisi güçlü ve kalıcı olan anlamını taşır (mecaz). "Dibi yüzeyden aşağıda olan" gerçek anlam olduğu için bağlama uymaz; diğerleri de sözcüğü karşılamaz.',
+        'Verilen cümlede “yakalamak”, istenen bir niteliğe ulaşmak, onu elde etmek anlamındadır; aradığı uyuma ulaşan orkestra için de aynı anlam geçerlidir. Sözcük çelişki için “fark etmek”, fırtına için “ansızın bastırmak”, ortak için “gitmeden önce rastlayıp durdurmak”, çocuk için “tutmak” anlamındadır.',
     ),
     # düzey 2
     '0047': patch(
@@ -674,16 +674,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0050': patch(
-        '"Yıllarca bu konuda **kılı kırk yardı**." cümlesindeki altı çizili deyimin anlamı aşağıdakilerden hangisidir?',
+        '“Usta şair, gençlerin dosyalarını okurken **cetvelini çekmecede bırakır**, her dizede yeni bir ses arardı.”\n\nBu cümlede altı çizili sözle anlatılmak istenen aşağıdakilerden hangisidir?',
         {
-            'A': 'Kolay yoldan sonuç almak',
-            'B': 'Çok ince eleyip titizlikle davranmak',
-            'C': 'Sürekli sözünden dönmek',
-            'D': 'Herkesle didişip durmak',
-            'E': 'Bir işi özensizce, baştan savma biçimde yapıp geçmek',
+            'A': 'Gördüğü eksikleri dosya sahibine söylemekten kaçınmak',
+            'B': 'Değerlendirirken kalıplaşmış ölçütlere bağlı kalmamak',
+            'C': 'Gençlerin deneyimsizliğini hoşgörüyle karşılamak',
+            'D': 'Dosyaları acele etmeden, birkaç kez baştan okumak',
+            'E': 'Yalnızca kendi şiir anlayışına yakın olanları seçmek',
         },
         'B',
-        '"Kılı kırk yarmak", bir işi çok ince ayrıntısına kadar, titizlikle ele almak anlamındadır. Doğru karşılık, incelik ve titizliği belirten seçenektir.',
+        'Cetvel bir ölçme aracıdır; onu çekmecede bırakmak, şiirleri hazır ölçülere vurmadan okumak demektir. “Yeni bir ses arardı” sözü de bunu destekler. Eksikleri gizleme, kendi anlayışına yakın olanı seçme, yeniden okuma ve hoşgörü cümlede anlatılmaz.',
     ),
     # düzey 2
     '0051': patch(
@@ -700,68 +700,68 @@ _PATCHES = {
     ),
     # düzey 2
     '0052': patch(
-        '"Bu kitabı okursan olayları çok daha iyi anlarsın." cümlesinde aşağıdaki anlam ilişkilerinden hangisi vardır?',
+        'Aşağıdaki cümlelerin hangisinde karşılaştırma yapılmamıştır?',
         {
-            'A': 'Beğeni',
-            'B': 'Koşul-sonuç',
-            'C': 'Amaç-sonuç',
-            'D': 'Karşılaştırma',
-            'E': 'Neden-sonuç',
+            'A': 'Yeni evin odaları, eskisininkiler kadar güneş almıyor.',
+            'B': 'Ustanın ne kadar sabırlı olduğunu yanında çalışınca anladım.',
+            'C': 'Kardeşlerin en sakini, çocukluğundan beri ablamdı.',
+            'D': 'Sahil yolu, manzarası bakımından ötekinden üstündür.',
+            'E': 'Bu işi ondan iyi bilen birine bugüne kadar rastlamadım.',
         },
         'B',
-        'Olayları daha iyi anlamanın gerçekleşmesi, kitabın okunması koşuluna bağlanmıştır ("...okursan..."). Bu, koşul-sonuç ilişkisidir; neden ya da amaç bildiren bir yapı yoktur.',
+        '“Ne kadar sabırlı olduğunu” sözü derece bildirir; usta başka biriyle karşılaştırılmaz. “Ondan iyi”, “kardeşlerin en sakini”, “ötekinden üstün” ve “eskisininkiler kadar” sözleri ise karşılaştırma bildirir.',
     ),
     # düzey 2
     '0053': patch(
-        '"Keşke o gün ona o sözleri hiç söylemeseydim." cümlesinde aşağıdaki duygulardan hangisi ağır basar?',
+        'I. Kervan yolu, eskiden bu köyün tam ortasından **geçerdi**.\n\nII. Dedemin adı, o yılların gazetelerinde sık sık **geçiyormuş**.\n\nIII. Bu inatçılık, ona babasından değil dedesinden **geçmiş**.\n\nIV. Sözünü ettiğiniz olay, dönemin hiçbir yayınında **geçmiyor**.\n\nV. Bu eski paralar artık hiçbir ülkede **geçmiyor**.\n\n“Geçmek” sözcüğü, numaralanmış cümlelerin hangilerinde aynı anlamda kullanılmıştır?',
         {
-            'A': 'Özlem',
-            'B': 'Pişmanlık',
-            'C': 'Umut',
-            'D': 'Derin şaşkınlık',
-            'E': 'Öfke',
+            'A': 'I ve III',
+            'B': 'II ve IV',
+            'C': 'II ve V',
+            'D': 'III ve V',
+            'E': 'IV ve V',
         },
         'B',
-        '"Keşke ... söylemeseydim" kalıbı, yapılan bir davranıştan duyulan üzüntüyü, yani pişmanlığı anlatır. Cümlede özlem, şaşkınlık ya da umut sezdiren bir öğe yoktur.',
+        'İkinci ve dördüncü cümlelerde “geçmek”, bir yayında yer almak, sözü edilmek anlamındadır. Birinci cümlede “yol, bir yerin içinden gitmek”, üçüncü cümlede “soya çekim yoluyla görünmek”, beşinci cümlede “kullanımda, geçerli olmak” anlamı vardır.',
     ),
     # düzey 2
     '0054': patch(
-        '"Bu sözler bir yazara değil, ancak yılların ustasına yakışır." cümlesinde aşağıdakilerden hangisi vurgulanmaktadır?',
+        'Aşağıdaki cümlelerin hangisinde karşıt anlamlı sözcükler bir arada kullanılmamıştır?',
         {
-            'A': 'Ustalığın öğrenilemeyeceği',
-            'B': 'Sözlerin yanlış anlaşıldığı',
-            'C': 'Sözlerin sıradan olduğu',
-            'D': 'Yazarlığın kolay bir uğraş olduğu',
-            'E': 'Sözleri söyleyenin çok deneyimli olduğu',
+            'A': 'Kasabanın dar sokakları, çarşının sonunda geniş bir meydana açılırdı.',
+            'B': 'Acı haberi de tatlı haberi de bize aynı sakin sesle verirdi.',
+            'C': 'Eski dostlarını ararken yeni komşularını da ihmal etmezdi.',
+            'D': 'Cömertliğiyle bilinen adamın cimri bir oğlu olmasına şaşırdık.',
+            'E': 'Gelmeyeceğini söylediği toplantıya gelince salondakiler şaşırdı.',
         },
         'E',
-        'Cümlede sözlerin ancak "yılların ustasına" yakışacağı belirtilerek, bunları söyleyenin uzun deneyime sahip, usta biri olduğu vurgulanır. Doğru seçenek, söyleyenin deneyimini öne çıkaran ifadedir.',
+        '“Gelmek” ile “gelmemek” karşıt anlamlı değildir; ikincisi birincinin olumsuzudur. Öteki cümlelerde “acı–tatlı”, “eski–yeni”, “cömert(lik)–cimri” ve “dar–geniş” karşıt anlamlı sözcükler olarak bir arada kullanılmıştır.',
     ),
     # düzey 2
     '0055': patch(
-        '"Ne kadar erken çıkarsak, o kadar rahat ederiz." cümlesinde anlamca aşağıdakilerden hangisi vurgulanır?',
+        'Aşağıdaki cümlelerin hangisinde konuşan kişi bir tahminde bulunmaktadır?',
         {
-            'A': 'Rahat etmenin olanaksız olduğu',
-            'B': 'İki durum arasında doğru orantı bulunduğu',
-            'C': 'Erken çıkmanın gereksiz olduğu',
-            'D': 'Yolculuğun çok uzun süreceği',
-            'E': 'Geç çıkmanın yolculuk için daha uygun olacağı',
+            'A': 'Tren epeyce gecikse de akşamki son vapura yetişmeyi başardık.',
+            'B': 'Işıkları yanmadığına göre komşular yazlıktan henüz dönmemiş olmalı.',
+            'C': 'Çorbaya limon sıkmadan önce tadına bir kez bakman gerekir.',
+            'D': 'Müdürün söylediğine göre sonuçlar haftaya pazartesi açıklanacakmış.',
+            'E': 'Yola çıkmadan önce kapıyı kilitleyip kilitlemediğine bakmalıydın.',
         },
         'B',
-        '"Ne kadar ... o kadar ..." kalıbı, erken çıkma ile rahat etme arasında doğru orantılı bir ilişki kurar: biri arttıkça öteki de artar. Doğru seçenek bu orantıyı belirtir.',
+        'Işıkların yanmamasından yola çıkan kişi, “dönmemiş olmalı” diyerek kesin bilmediği bir durum için tahminde bulunur. Müdürle ilgili cümlede başkasından aktarma, çorbayla ilgili cümlede gereklilik, kapıyla ilgili cümlede eleştiri, trenle ilgili cümlede gerçekleşmiş bir olay vardır.',
     ),
     # düzey 2
     '0056': patch(
-        '"Denemelerinde yalın bir dil kullanır, süslü anlatımdan kaçınır." cümlesinde yazarın hangi yönü belirtilmiştir?',
+        'Aşağıdaki cümlelerin hangisinde yapıtın anlatımıyla ilgili bir değerlendirme yapılmıştır?',
         {
-            'A': 'Yapmacıksız, sade bir anlatımı benimsediği',
-            'B': 'Okurları güldürmeyi amaçladığı',
-            'C': 'Eserlerini çok uzun tuttuğu',
-            'D': 'Şiir türünde de ürünler verdiği',
-            'E': 'Konularını güncel olaylardan seçtiği',
+            'A': 'Kısa, kesik cümleler romanın gerilimini sonuna kadar ayakta tutuyor.',
+            'B': 'Yazar, kahramanlarını çoğunlukla yoksul mahallelerden seçiyor.',
+            'C': 'Kitaptaki olaylar, savaşın bittiği yıl küçük bir liman kentinde geçiyor.',
+            'D': 'Kitap, yayımlandığı yıl iki ayrı kurumdan ödül almayı başardı.',
+            'E': 'Roman, bir miras yüzünden dağılan üç kardeşin hikâyesine dayanıyor.',
         },
         'A',
-        'Cümlede yazarın "yalın bir dil" kullandığı ve "süslü anlatımdan kaçındığı" belirtilir; bu, sade ve yapmacıksız bir anlatımı benimsediğini gösterir. Diğer seçenekler cümlede yer almayan bilgilerdir.',
+        'Cümlelerin kısa ve kesik olduğu söylenip bunun gerilime etkisi belirtilmiştir; bu, anlatımla ilgili bir değerlendirmedir. Üç kardeşin hikâyesi konuyla, savaşın bittiği yıl zaman ve yerle, yoksul mahalleler kişilerle, ödüller ise kitabın gördüğü ilgiyle ilgilidir.',
     ),
     # düzey 2
     '0057': patch(
@@ -778,16 +778,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0058': patch(
-        '"Yalnız bu konuda değil, hemen her konuda titiz davranırdı." cümlesinden aşağıdakilerden hangisi çıkarılır?',
+        'Aşağıdaki cümlelerin hangisinde altı çizili sözcükte belirtilen eylemin gerçekleştiği kesin değildir?',
         {
-            'A': 'Titizliği pek çok alanı kapsar.',
-            'B': 'Kişi titiz biri değildir.',
-            'C': 'Kişi bu konuda özensizdir.',
-            'D': 'Kişi tek bir konuda titizdir.',
-            'E': 'Kişi titizliği sonradan kazanmıştır.',
+            'A': 'Yola çıkmadan önce eski öğretmenine **uğramayı** aklına koymuştu.',
+            'B': 'Kapıyı açık görünce içeriye **bakmaktan** kendini alamadı.',
+            'C': 'Kalabalığa karşın son anda kürsünün önüne **ulaşabildi**.',
+            'D': 'Ne kadar yorgun olursa olsun masasını **toplamadan** yatmadı.',
+            'E': 'Merakına yenilip mektubun kimden geldiğini **sormadan** edemedi.',
         },
         'A',
-        '"Yalnız bu konuda değil, hemen her konuda" ifadesi, kişinin titizliğinin tek bir alanla sınırlı olmayıp geniş bir alanı kapsadığını anlatır. Doğru çıkarım bu yaygınlığı belirten seçenektir.',
+        '“Aklına koymak” niyet bildirir; öğretmene uğranıp uğranmadığı belli değildir. “Sormadan edemedi” sorduğunu, “toplamadan yatmadı” masayı topladığını, “bakmaktan kendini alamadı” baktığını, “ulaşabildi” de kürsünün önüne vardığını kesin olarak bildirir.',
     ),
     # düzey 3
     '0059': patch(
@@ -804,16 +804,16 @@ _PATCHES = {
     ),
     # düzey 2
     '0060': patch(
-        '"Ne yaparsan yap, onu bu kararından döndüremezsin." cümlesinde aşağıdakilerden hangisi vurgulanır?',
+        'Aşağıdaki cümlelerin hangisinde düş kırıklığı söz konusudur?',
         {
-            'A': 'Kişinin kararsız olduğu',
-            'B': 'Kişinin başkalarınca kolayca ikna edilebildiği',
-            'C': 'Kararın henüz verilmediği',
-            'D': 'Kararın yanlış olduğu',
-            'E': 'Kişinin kararında son derece direndiği',
+            'A': 'Herkesin kötülediği otelde umduğumuzdan çok daha iyi ağırlandık.',
+            'B': 'Biletler tükendiği için karşılaşmayı evde izlemeye karar verdik.',
+            'C': 'Yolun uzun süreceğini biliyorduk, yanımıza kitap aldık.',
+            'D': 'Yağmur yağacağını duyunca geziyi bir hafta sonraya erteledik.',
+            'E': 'Günlerce övülen sergide beni etkileyen tek bir tablo bulamadım.',
         },
         'E',
-        '"Ne yaparsan yap ... döndüremezsin" ifadesi, hiçbir çabanın kişiyi kararından vazgeçiremeyeceğini, yani onun kararında kesin bir kararlılıkla direndiğini anlatır. Doğru seçenek bu direnci belirtir.',
+        'Övgüler bir beklenti yaratmış, sergide etkileyici bir tablo bulunamayınca bu beklenti boşa çıkmıştır. Otelle ilgili cümlede de beklenenden farklı bir sonuç vardır ancak bu olumludur. Öteki cümlelerde yalnız bir durum karşısında alınan önlem ya da karar anlatılır.',
     ),
 }
 
